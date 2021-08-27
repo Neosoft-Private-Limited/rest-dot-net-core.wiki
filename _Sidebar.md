@@ -18,6 +18,11 @@
 *  Integration Testing
 *  Unit Testing
 
+### # Separation of Concerns
+* Domain
+* Application
+* Infrastructure
+* User Interface
  
 
 
