@@ -1,4 +1,4 @@
-### [New Page] (https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki)
+### [New Page](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki)
 
 ### [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki)
 
