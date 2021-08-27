@@ -2,7 +2,7 @@
 ### [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki)
 
 ### [.NET Core Web API](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API)
-*  [VIX](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#vix-setup-in-vs2019)
+*  [VIX] 
 *  ProjectSetup 
 *  DB-Setup  
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#swagger-and-api-versioning)
