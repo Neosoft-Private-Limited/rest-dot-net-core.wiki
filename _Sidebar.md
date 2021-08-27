@@ -8,14 +8,14 @@
 *  Authentication 
 *  Logger  
 *  Version-Control
-*  HealthCheck - Ankita
+*  HealthCheck 
 *  Polly
 *  Request-Response
-*  Email - Credentials
-*  N-swag - Nitin
-*  CSV doenwlod
-*  IntegrationTesting
-*  UnitTesting
+*  Email  
+*  N-swag  
+*  CSV doewnload
+*  Integration Testing
+*  Unit Testing
 
  
 
