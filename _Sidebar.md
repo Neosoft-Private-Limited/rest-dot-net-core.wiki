@@ -1,4 +1,4 @@
-Home
+# Home
 *  Motivation
 > *  Learn how to design modular applications
 > *  Explore the .NET Core features
