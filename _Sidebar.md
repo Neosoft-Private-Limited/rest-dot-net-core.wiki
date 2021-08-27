@@ -5,7 +5,7 @@
 
 *  VIX
 *  ProjectSetup 
-*  DB-Setup  - > Identity , APPlication DB 2-3
+*  DB-Setup  
 *  Authentication 
 *  Logger  
 *  Version-Control
