@@ -18,6 +18,10 @@
 *  Integration Testing
 *  Unit Testing
 
+### # Flow of Control
+* Register Flow of Control
+* Get Customer Details Flow of Control
+
 ### # Separation of Concerns
 * Domain
 * Application
