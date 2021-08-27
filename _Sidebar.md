@@ -3,7 +3,7 @@
 
 ### [.NET Core Web API](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API)
 *  VIX
-*  [ProjectSetup]()
+*  [Project Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#clean-architecture-setup)
 *  DB-Setup  
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#swagger-and-api-versioning)
 *  Authentication 
