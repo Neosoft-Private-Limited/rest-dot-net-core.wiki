@@ -5,7 +5,7 @@
 *  VIX
 *  ProjectSetup 
 *  DB-Setup  
-*  Swagger[swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#swagger-and-api-versioning)
+*  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#swagger-and-api-versioning)
 *  Authentication 
 *  Logger  
 *  Version-Control
