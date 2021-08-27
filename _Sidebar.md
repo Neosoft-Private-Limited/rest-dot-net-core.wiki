@@ -31,9 +31,9 @@
 ### Environment Configurations
  
 ### DevOps
-### Running the Application Locally
-### Running the Tests Locally
-### Continuous Integration & Continuous Deployment
+* Running the Application Locally
+* Running the Tests Locally
+* Continuous Integration & Continuous Deployment
 
 
 
