@@ -4,7 +4,7 @@
 ### [.NET Core Web API](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API)
 *  [VSIX](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#vsix-setup)
 *  [Project Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#architecture-setup)
-*  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#database setup)
+*  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#database-setup)
 *  Swagger
 *  Authentication 
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#logger)  
@@ -14,7 +14,7 @@
 *  Request-Response
 *  Email 
 *  N-swag  
-*  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#CSV Download)
+*  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#CSV-Download)
 *  Integration Testing
 *  Unit Testing
 
