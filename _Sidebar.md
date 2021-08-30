@@ -7,7 +7,7 @@
 *  DB-Setup  
 *  Swagger
 *  Authentication 
-*  Logger  
+*  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#logger)  
 *  Version-Control
 *  HealthCheck 
 *  Polly
