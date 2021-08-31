@@ -6,12 +6,12 @@
 *  [Project Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#project-setup)
 *  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#database-setup)
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#swagger)
-*  Authentication 
+*  [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#authentication)
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#logger)  
 *  Version-Control
 *  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#HealthCheck)
 *  Polly
-*  Request-Response
+*  [Request-Response](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Request-Response)
 *  [Email](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#email) 
 *  N-swag  
 *  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#CSV-Download)
