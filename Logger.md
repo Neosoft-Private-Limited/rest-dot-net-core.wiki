@@ -70,6 +70,35 @@ public class Program
     }
 ```
 
+Now, navigate to appsettings.json and update the settings for the sinks. E.g. the Logs will be logged in the logs folder of our application.
+
+```bash
+"AllowedHosts": "*",
+  "Serilog": {
+    "Using": [],
+    "MinimumLevel": {
+      "Default": "Information",
+      "Override": {
+        "Microsoft": "Warning",
+        "System": "Warning"
+      }
+    },
+    "WriteTo": [
+      {
+        "Name": "Console"
+      },
+      {
+        "Name": "File",
+        "Args": {
+          "path": "Logs/log-.txt",
+          "rollingInterval": "Day",
+          "restrictedToMinimumLevel": "Information",
+          "formatter": "Serilog.Formatting.Json.JsonFormatter, Serilog"
+        }
+      }
+    ]
+  }
+```
 
 [![Logger](https://user-images.githubusercontent.com/80381121/131611498-0eb4d2be-d51f-418f-b70b-9ed9384509c8.png)](https://user-images.githubusercontent.com/80381121/131301143-1e7af816-014f-4bce-a2d8-601de3e8c4f8.mp4)
 
