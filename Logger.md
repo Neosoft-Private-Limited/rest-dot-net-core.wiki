@@ -5,12 +5,12 @@ Serilog is a third-party logging library that plugs into the default ILogger of 
 
 
 ### NuGet Packages
-1. Serilog.AspNetCore — Serilog support for ASP.NET Core logging(Main package)
-2. Microsoft.Extensions.Logging.Abstractions - Logging abstractions for Microsoft.Extensions.Logging.
-3. Serilog - Simple .NET logging with fully-structured events
-4. Serilog.Settings.Configuration — Microsoft.Extensions.Configuration (appsettings.json) support for Serilog
-3. Serilog.Sinks.File — Write Serilog events to text files in plain or JSON format.
-6. Serilog.Extensions.Logging - Low-level Serilog provider for Microsoft.Extensions.Logging
+1. **Serilog.AspNetCore** — Serilog support for ASP.NET Core logging(Main package)
+2. **Microsoft.Extensions.Logging.Abstractions** - Logging abstractions for Microsoft.Extensions.Logging.
+3. **Serilog** - Simple .NET logging with fully-structured events
+4. **Serilog.Settings.Configuration** — Microsoft.Extensions.Configuration (appsettings.json) support for Serilog
+3. **Serilog.Sinks.File** — Write Serilog events to text files in plain or JSON format.
+6. **Serilog.Extensions.Logging** - Low-level Serilog provider for Microsoft.Extensions.Logging
 
 
 ### Code Snippet
