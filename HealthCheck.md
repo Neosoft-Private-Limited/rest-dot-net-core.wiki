@@ -8,11 +8,11 @@ Health checks are a set of checks that you perform in order to tell whether an a
 * *AspNetCore.HealthChecks.UI.Client*
 
 HealthChecks UI offers several storage providers, available as different nuget packages.
-* _ AspNetCore.HealthChecks.UI.InMemory.Storage_
-* _ AspNetCore.HealthChecks.UI.SqlServer.Storage_
-* _ AspNetCore.HealthChecks.UI.SQLite.Storage_
-* _ AspNetCore.HealthChecks.UI.PostgreSQL.Storage_
-* _ AspNetCore.HealthChecks.UI.MySql.Storage_
+* _AspNetCore.HealthChecks.UI.InMemory.Storage_
+* _AspNetCore.HealthChecks.UI.SqlServer.Storage_
+* _AspNetCore.HealthChecks.UI.SQLite.Storage_
+* _AspNetCore.HealthChecks.UI.PostgreSQL.Storage_
+* _AspNetCore.HealthChecks.UI.MySql.Storage_
 
 ### HealthChecks packages include health checks for:
 * Sql Server
