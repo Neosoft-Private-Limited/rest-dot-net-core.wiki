@@ -13,8 +13,12 @@ Serilog is a third-party logging library that plugs into the default ILogger of 
 6. **Serilog.Extensions.Logging** - Low-level Serilog provider for Microsoft.Extensions.Logging
 
 Now, we will need to configure Serilog at the entry point of our Application, ie, the Program.cs file. Navigate to Program.cs and make the following changes,
-```bash
 
+![Logger1](https://user-images.githubusercontent.com/80381121/131666779-ad20050c-f450-4353-84db-591c3c9763b4.png)
+
+![Logger2](https://user-images.githubusercontent.com/80381121/131666787-e2f9ab34-9237-4b2d-8f44-4b8a619f33ea.png)
+
+```bash
 public class Program
     {
         public async static Task Main(string[] args)
@@ -64,8 +68,6 @@ public class Program
     }
 ```
 
-### Code Snippet
-Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
 
 [![Logger](https://user-images.githubusercontent.com/80381121/131611498-0eb4d2be-d51f-418f-b70b-9ed9384509c8.png)](https://user-images.githubusercontent.com/80381121/131301143-1e7af816-014f-4bce-a2d8-601de3e8c4f8.mp4)
 
