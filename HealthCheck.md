@@ -50,11 +50,15 @@ HealthChecks UI offers several storage providers, available as different nuget p
 * ArangoDB
 * Gremlin
 
+### Code Snippet
+
 Now we need to configure *AddHealthcheckExtensionService* to service in Startup.cs class. Please refer to the below snippet which is required to set up HealthChecks UI.
+
 ![HealthCheck1](https://user-images.githubusercontent.com/80381121/131675764-590c4146-2561-4a73-9387-a833b4b218a3.png)
 ```bash
 services.AddHealthcheckExtensionService(Configuration);
 ```
+
 
 By default HealthChecks returns a simple Status Code (200 or 503) without the HealthReport data. If you want that HealthCheck-UI shows the HealthReport data from your HealthCheck you can enable it adding an specific ResponseWriter.
 ![HealthCheck2](https://user-images.githubusercontent.com/80381121/131675779-a3587c63-9a46-4d82-9594-ed9e01a27795.png)
@@ -70,9 +74,8 @@ app.UseEndpoints(endpoints =>
             });
 ```
 
-### Code Snippet
-Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
 
+### Video
 [![HealthCheck](https://user-images.githubusercontent.com/80381121/131614116-278b0caa-e280-4fe8-a274-e4c96ef2d69f.png)](https://user-images.githubusercontent.com/80381121/131440657-c25ab68a-22eb-40d3-9759-d1cdc2234da0.mp4)
 
 
