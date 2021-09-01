@@ -50,6 +50,7 @@ HealthChecks UI offers several storage providers, available as different nuget p
 * ArangoDB
 * Gremlin
 
+Now we need to configure *AddHealthcheckExtensionService* to service in Startup.cs class. Please refer to the below snippet which is required to set up HealthChecks UI.
 
 
 ### Code Snippet
