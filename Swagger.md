@@ -15,8 +15,6 @@ Now we need to configure *AddSwaggerExtension* and *AddSwaggerGen* to service in
 
 ![Swagger_2](https://user-images.githubusercontent.com/80381121/131657420-31f4019c-2ca5-4213-adca-792fafaee399.png)
 
-Swagger UI Page will look like as below, 
-![Swagger](https://user-images.githubusercontent.com/80381121/131624965-8348c7f3-d37c-41ef-9903-bdbd2e5c7ceb.PNG)
 
 We need to write extension service code for *AddSwaggerExtension* as below,
 ```bash
@@ -57,6 +55,11 @@ public static void AddSwaggerExtension(this IServiceCollection services)
             });
         }
 ```
+
+
+Swagger UI Page will look like as below, 
+
+![Swagger](https://user-images.githubusercontent.com/80381121/131624965-8348c7f3-d37c-41ef-9903-bdbd2e5c7ceb.PNG)
 
 ### Video
 [![Swagger](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/80381121/131336267-27fe6895-547f-4dbb-b53a-36ba565cd133.mp4)
