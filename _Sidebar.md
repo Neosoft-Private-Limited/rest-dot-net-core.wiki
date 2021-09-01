@@ -10,7 +10,7 @@
 *  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Refresh-Token)
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Logger#logger)  
 *  [Version-Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Version-Control)
-*  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#HealthCheck)
+*  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/HealthCheck#HealthCheck)
 *  Polly
 *  [Request-Response](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Request-Response)
 *  [Email](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#email) 
