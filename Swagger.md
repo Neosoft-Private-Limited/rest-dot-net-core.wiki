@@ -7,7 +7,7 @@
 Swagger UI works in the latest versions of Chrome, Safari, Firefox, and Edge.
 
 ### NuGet Packages
-We need to install **Swashbuckle.AspNetCore** and *Swashbuckle.AspNetCore.Swagger* packages from NuGet package Manager.
+We need to install **Swashbuckle.AspNetCore** and **Swashbuckle.AspNetCore.Swagger** packages from NuGet Package Manager.
 
 ### Code Snippet
 
