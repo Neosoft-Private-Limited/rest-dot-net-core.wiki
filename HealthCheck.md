@@ -74,6 +74,34 @@ app.UseEndpoints(endpoints =>
             });
 ```
 
+We need to write extension service code for *AddHealthcheckExtensionService* as below,
+
+```bash
+public static class HealthcheckExtensionRegistration
+    {
+        public static IServiceCollection AddHealthcheckExtensionService(this IServiceCollection services, IConfiguration configuration)
+        {
+            services.AddHealthChecks()
+            .AddSqlServer(configuration["ConnectionStrings:IdentityConnectionString"], tags: new[] {
+                "db",
+                "all"})
+            .AddUrlGroup(new Uri("http://localhost:61948/healthz"), tags: new[] {
+                "weatherApi",
+                "all"
+            });
+
+            //adding healthchecks UI
+            services.AddHealthChecksUI(opt =>
+            {
+                opt.SetEvaluationTimeInSeconds(15); //time in seconds between check
+                opt.MaximumHistoryEntriesPerEndpoint(60); //maximum history of checks
+                opt.SetApiMaxActiveRequests(1); //api requests concurrency
+                opt.AddHealthCheckEndpoint("API", "/healthz"); //map health check api
+            }).AddSqlServerStorage(configuration["ConnectionStrings:HealthCheckConnectionString"]);
+            return services;
+        }
+    }
+```
 
 ### Video
 [![HealthCheck](https://user-images.githubusercontent.com/80381121/131614116-278b0caa-e280-4fe8-a274-e4c96ef2d69f.png)](https://user-images.githubusercontent.com/80381121/131440657-c25ab68a-22eb-40d3-9759-d1cdc2234da0.mp4)
