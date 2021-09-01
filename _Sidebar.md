@@ -7,6 +7,7 @@
 *  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#database-setup)
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#swagger)
 *  [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#authentication)
+*  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Refresh-Token)
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#logger)  
 *  [Version-Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Version-Control)
 *  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#HealthCheck)
@@ -17,7 +18,7 @@
 *  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#CSV-Download)
 *  Integration Testing
 *  Unit Testing
-*  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Refresh-Token)
+
 
 ###  Flow of Control
 * Register Flow of Control
