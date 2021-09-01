@@ -12,9 +12,10 @@ Serilog is a third-party logging library that plugs into the default ILogger of 
 3. **Serilog.Sinks.File** — Write Serilog events to text files in plain or JSON format.
 6. **Serilog.Extensions.Logging** - Low-level Serilog provider for Microsoft.Extensions.Logging
 
-Now, we will need to configure Serilog at the entry point of our Application, ie, the Program.cs file. Navigate to Program.cs and make the following changes,
 
 ### Code Snippet
+
+Now, we will need to configure Serilog at the entry point of our Application, ie, the Program.cs file. Navigate to Program.cs and make the following changes,
 
 ![Logger1](https://user-images.githubusercontent.com/80381121/131666779-ad20050c-f450-4353-84db-591c3c9763b4.png)
 
