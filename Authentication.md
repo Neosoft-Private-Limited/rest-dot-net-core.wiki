@@ -3,6 +3,10 @@
 We have used **JWT(JSON Web Token)** Authentication. JWT is an open standard used for securely transmitting information between parties as a JSON object. JSON Web Tokens are very useful for various scenarios like authorization purposes or Information exchange using digitally signed key-value pairs.
 
 
+### NuGet Packages
+*Microsoft.AspNetCore.Authentication.JwtBearer*
+*System.IdentityModel.Tokens.Jwt*
+
 ### Code Snippet
 Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
 
