@@ -15,6 +15,37 @@ Serilog is a third-party logging library that plugs into the default ILogger of 
 
 ### Code Snippet
 
+Navigate to appsettings.json and update the settings for the sinks. E.g. the Logs will be logged in the logs folder of our application.
+
+```bash
+"AllowedHosts": "*",
+  "Serilog": {
+    "Using": [],
+    "MinimumLevel": {
+      "Default": "Information",
+      "Override": {
+        "Microsoft": "Warning",
+        "System": "Warning"
+      }
+    },
+    "WriteTo": [
+      {
+        "Name": "Console"
+      },
+      {
+        "Name": "File",
+        "Args": {
+          "path": "Logs/log-.txt",
+          "rollingInterval": "Day",
+          "restrictedToMinimumLevel": "Information",
+          "formatter": "Serilog.Formatting.Json.JsonFormatter, Serilog"
+        }
+      }
+    ]
+  }
+```
+
+
 Now, we will need to configure Serilog at the entry point of our Application, ie, the Program.cs file. Navigate to Program.cs and make the following changes,
 
 ![Logger1](https://user-images.githubusercontent.com/80381121/131789383-6878e9b6-cfa4-4825-99c3-e8e9fa165f61.png)
@@ -71,35 +102,7 @@ public class Program
     }
 ```
 
-Now, navigate to appsettings.json and update the settings for the sinks. E.g. the Logs will be logged in the logs folder of our application.
 
-```bash
-"AllowedHosts": "*",
-  "Serilog": {
-    "Using": [],
-    "MinimumLevel": {
-      "Default": "Information",
-      "Override": {
-        "Microsoft": "Warning",
-        "System": "Warning"
-      }
-    },
-    "WriteTo": [
-      {
-        "Name": "Console"
-      },
-      {
-        "Name": "File",
-        "Args": {
-          "path": "Logs/log-.txt",
-          "rollingInterval": "Day",
-          "restrictedToMinimumLevel": "Information",
-          "formatter": "Serilog.Formatting.Json.JsonFormatter, Serilog"
-        }
-      }
-    ]
-  }
-```
 
 ### Video
 
