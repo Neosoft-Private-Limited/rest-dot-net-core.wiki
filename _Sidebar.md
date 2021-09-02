@@ -7,7 +7,7 @@
 *  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#database-setup)
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Swagger#swagger)
 *  [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#authentication)
-*  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Refresh-Token)
+*  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Refresh-Token)
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Logger#logger)  
 *  [Version-Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Version-Control)
 *  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/HealthCheck#HealthCheck)
