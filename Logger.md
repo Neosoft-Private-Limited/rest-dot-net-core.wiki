@@ -104,7 +104,9 @@ public class Program
 
 
 
-### Video
+### Demo
+
+Demo video to get the clear result view of above implemented module.
 
 [![Logger](https://user-images.githubusercontent.com/80381121/131611498-0eb4d2be-d51f-418f-b70b-9ed9384509c8.png)](https://user-images.githubusercontent.com/80381121/131301143-1e7af816-014f-4bce-a2d8-601de3e8c4f8.mp4)
 
