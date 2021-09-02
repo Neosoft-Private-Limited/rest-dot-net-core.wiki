@@ -12,14 +12,8 @@ We need to install **Swashbuckle.AspNetCore** and **Swashbuckle.AspNetCore.Swagg
 
 ### Code Snippet
 
-Now we need to configure *AddSwaggerExtension* and *AddSwaggerGen* to service in Startup.cs class. Please refer to the below snippet which is required to set up Swagger UI.
 
-![Swagger_1](https://user-images.githubusercontent.com/80381121/131788871-f4183899-60a9-4dd1-91b9-f15264bef2e6.png)
-
-![Swagger_2](https://user-images.githubusercontent.com/80381121/131657420-31f4019c-2ca5-4213-adca-792fafaee399.png)
-
-
-We need to write extension service code for *AddSwaggerExtension* as below,
+We need to write extension service class code for *AddSwaggerExtension* as below,
 ```bash
 public static void AddSwaggerExtension(this IServiceCollection services)
         {
@@ -58,6 +52,13 @@ public static void AddSwaggerExtension(this IServiceCollection services)
             });
         }
 ```
+
+Now we need to configure *AddSwaggerExtension* and *AddSwaggerGen* to service in Startup.cs class. Please refer to the below snippet which is required to set up Swagger UI.
+
+![Swagger_1](https://user-images.githubusercontent.com/80381121/131788871-f4183899-60a9-4dd1-91b9-f15264bef2e6.png)
+
+![Swagger_2](https://user-images.githubusercontent.com/80381121/131657420-31f4019c-2ca5-4213-adca-792fafaee399.png)
+
 
 
 Swagger UI Page will look like as below, 
