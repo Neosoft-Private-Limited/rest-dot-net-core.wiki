@@ -6,7 +6,7 @@
 *  [Project Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#project-setup)
 *  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#database-setup)
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Swagger)
-*  [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#authentication)
+*  [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Authentication)
 *  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Refresh-Token)
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Logger)  
 *  [Version-Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Version-Control)
