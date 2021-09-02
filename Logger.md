@@ -17,9 +17,9 @@ Serilog is a third-party logging library that plugs into the default ILogger of 
 
 Now, we will need to configure Serilog at the entry point of our Application, ie, the Program.cs file. Navigate to Program.cs and make the following changes,
 
-![Logger1](https://user-images.githubusercontent.com/80381121/131666779-ad20050c-f450-4353-84db-591c3c9763b4.png)
+![Logger1](https://user-images.githubusercontent.com/80381121/131789383-6878e9b6-cfa4-4825-99c3-e8e9fa165f61.png)
 
-![Logger2](https://user-images.githubusercontent.com/80381121/131666787-e2f9ab34-9237-4b2d-8f44-4b8a619f33ea.png)
+![Logger2](https://user-images.githubusercontent.com/80381121/131789390-ba001c47-5ec6-44bf-823f-93f097d73ecb.png)
 
 ```bash
 public class Program
