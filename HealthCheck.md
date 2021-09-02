@@ -1,4 +1,3 @@
-## HealthCheck
 
 ### Description
 Health checks are a set of checks that you perform in order to tell whether an application/service is up, running & healthy or not. Health checks are very useful especially when your application depends on other things like a database or even other services.
