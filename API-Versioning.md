@@ -11,9 +11,7 @@ There are several ways to version a RESTful API. we are going to use **URL based
 ### Code Snippet
 
 
-```bash
-services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>());
-```
+
 
 ```bash
 app.UseSwagger();
@@ -26,6 +24,62 @@ app.UseSwaggerUI(
        }
      });
 ```
+
+The next changes ensure that we have swagger doc pages created.
+
+```bash
+ public void Configure(SwaggerGenOptions options)
+   {
+      foreach (var description in _provider.ApiVersionDescriptions)
+       {
+          options.SwaggerDoc(description.GroupName, CreateInfoForApiVersion(description));
+       }
+   }
+```
+
+The next task is to tell Swagger how to differentiate one version of a controller apart from another. For that we must create a convention.
+
+With a convention we inform Swagger about our architecture. This way we can control how Swagger generates the Swagger document, and therefore, the UI.
+
+Create the following class:
+
+```bash
+public class SwaggerDefaultValues : IOperationFilter
+    {
+        public void Apply(OpenApiOperation operation, OperationFilterContext context)
+        {
+            var apiDescription = context.ApiDescription;
+            operation.Deprecated |= apiDescription.IsDeprecated();
+
+            if (operation.Parameters == null)
+                return;
+
+            foreach (var parameter in operation.Parameters)
+            {
+                var description = apiDescription.ParameterDescriptions.First(p => p.Name == parameter.Name);
+                if (parameter.Description == null)
+                {
+                    parameter.Description = description.ModelMetadata?.Description;
+                }
+
+                if (parameter.Schema.Default == null && description.DefaultValue != null)
+                {
+                    parameter.Schema.Default = new OpenApiString(description.DefaultValue.ToString());
+                }
+
+                parameter.Required |= description.IsRequired;
+            }
+        }
+    }
+```
+
+
+Then we need to tell Swashbuckle about it
+
+```bash
+services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>());
+```
+
 
 ### Demo
 
