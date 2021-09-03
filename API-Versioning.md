@@ -105,6 +105,24 @@ Then we need to tell Swashbuckle about it, navigate to startup.cs file and make 
 services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>());
 ```
 
+To use _URL based Versioning_ add the **ApiVersion** attribute to the controller / action method. Along with this, we need to modify the **Route** attribute as well, so that the ASP.NET Core can route the requests.
+
+```bash
+namespace Api.Controllers  
+{  
+    [ApiVersion("1")]
+    [Route("api/v{version:apiVersion}/[controller]")]
+    [ApiController]
+    public class CategoryController : ControllerBase  
+    {  
+        [HttpGet]  
+        public IActionResult Get()  
+        {  
+            return new OkObjectResult("Categories from v1 controller");  
+        }  
+    }  
+} 
+```
 
 ### Demo
 
