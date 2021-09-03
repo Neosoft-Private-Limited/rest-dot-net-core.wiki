@@ -23,13 +23,8 @@ public static void AddSwaggerVersionedApiExplorer(this IServiceCollection servic
             });
 
             services.AddVersionedApiExplorer(options =>
-            {
-                // add the versioned api explorer, which also adds IApiVersionDescriptionProvider service  
-                // note: the specified format code will format the version as "'v'major[.minor][-status]"  
-                options.GroupNameFormat = "'v'VVV";
-
-                // note: this option is only necessary when versioning by url segment. the SubstitutionFormat  
-                // can also be used to control the format of the API version in route templates  
+            { 
+                options.GroupNameFormat = "'v'VVV"; 
                 options.SubstituteApiVersionInUrl = true;
             });
 
@@ -37,20 +32,20 @@ public static void AddSwaggerVersionedApiExplorer(this IServiceCollection servic
 
 ```
 
-Setting up the versioning is in Startup.cs
+Setting up the versioning is in Startup.cs file,
 
-img Configure
+![Versioning1](https://user-images.githubusercontent.com/80381121/131978375-68e2005f-1ff0-4b81-907d-343e081612d5.png)
 
 ```bash
 app.UseSwagger();
 app.UseSwaggerUI(
-    options =>
+   options =>
     {
        foreach (var description in provider.ApiVersionDescriptions)
        {
           options.SwaggerEndpoint($"/swagger/{description.GroupName}/swagger.json", description.GroupName.ToUpperInvariant());
        }
-     });
+    });
 ```
 
 The next changes ensure that we have swagger doc pages created.
@@ -102,7 +97,9 @@ public class SwaggerDefaultValues : IOperationFilter
 ```
 
 
-Then we need to tell Swashbuckle about it
+Then we need to tell Swashbuckle about it, navigate to startup.cs file and make changes as shown below,
+
+![Versioning2](https://user-images.githubusercontent.com/80381121/131978400-0c51daf3-b20b-4a71-a2b8-efa91f5b1af4.png)
 
 ```bash
 services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>());
