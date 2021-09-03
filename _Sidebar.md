@@ -12,7 +12,7 @@
 *  [Api-Versioning](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Api-Versioning)
 *  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/HealthCheck)
 *  Polly
-*  [Request-Response](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Request-Response)
+*  [Request-Response](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Request-Response)
 *  [Email](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#email) 
 *  N-swag  
 *  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#CSV-Download)
