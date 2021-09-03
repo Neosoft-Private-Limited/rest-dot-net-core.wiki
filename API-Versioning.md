@@ -48,7 +48,7 @@ app.UseSwaggerUI(
     });
 ```
 
-The next changes ensure that we have swagger doc pages created.
+The next changes ensure that we have swagger doc pages created. For that let’s create a helper class that’ll get used later on.
 
 ```bash
  public void Configure(SwaggerGenOptions options)
@@ -60,11 +60,11 @@ The next changes ensure that we have swagger doc pages created.
    }
 ```
 
-The next task is to tell Swagger how to differentiate one version of a controller apart from another. For that we must create a convention.
+The next task is to tell Swagger how to differentiate one version of a controller apart from another. For that we must create a **convention**.
 
 With a convention we inform Swagger about our architecture. This way we can control how Swagger generates the Swagger document, and therefore, the UI.
 
-Create the following class:
+Create the following helper class:
 
 ```bash
 public class SwaggerDefaultValues : IOperationFilter
