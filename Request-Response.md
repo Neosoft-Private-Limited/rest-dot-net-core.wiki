@@ -8,7 +8,7 @@ An API specification needs to specify the responses for all API operations. Each
 An API can respond with various media types. JSON is the most common format for data exchange, but not the only one possible. It contains
 * **HTTP Status Codes** -Under responses, each response definition starts with a status code, such as 200 or 404. An operation typically returns one successful status code and one or more error statuses.
 * **Response Body** - The schema keyword is used to describe the response body.
-Here response body defines Success Status, Message, Error(if any) and Data.
+Here response body defines _Success Status_, _Message_, _Error(if any)_ and _Data_.
 
 Response img
 
