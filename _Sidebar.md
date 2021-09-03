@@ -9,7 +9,7 @@
 *  [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Authentication)
 *  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Refresh-Token)
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Logger)  
-*  [API Version](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#API Version)
+*  [Api-Versioning](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#REST-api-versioning)
 *  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/HealthCheck)
 *  Polly
 *  [Request-Response](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#Request-Response)
