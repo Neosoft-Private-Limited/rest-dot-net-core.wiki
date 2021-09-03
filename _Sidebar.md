@@ -18,7 +18,9 @@
 *  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#CSV-Download)
 *  Integration Testing
 *  Unit Testing
-
+###  Automated test
+*  Integration Testing
+*  Unit Testing
 
 ###  Flow of Control
 * Register Flow of Control
