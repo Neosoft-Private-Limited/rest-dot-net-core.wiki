@@ -32,7 +32,7 @@ public static void AddSwaggerVersionedApiExplorer(this IServiceCollection servic
 
 ```
 
-Setting up the versioning is in Startup.cs file,
+Setting up the versioning is in Startup.cs file.
 
 ![Versioning1](https://user-images.githubusercontent.com/80381121/131978375-68e2005f-1ff0-4b81-907d-343e081612d5.png)
 
