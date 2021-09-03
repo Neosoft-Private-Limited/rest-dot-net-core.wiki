@@ -12,6 +12,9 @@ Here response body defines _Success Status_, _Message_, _Error(if any)_ and _Dat
 
 ![RequestResponse1](https://user-images.githubusercontent.com/80381121/131999166-a313c858-7c08-450b-930b-2768395b30f1.png)
 
+**Response That Returns a File** - An API operation can return a file, such as an image or PDF.
+
+![RequestResponse3](https://user-images.githubusercontent.com/80381121/132000154-ac154a79-e785-4706-b587-b2671212daf6.png)
 
 **Describing Request Body**
 
