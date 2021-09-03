@@ -18,13 +18,13 @@ services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>(
 ```bash
 app.UseSwagger();
 app.UseSwaggerUI(
-            options =>
-            {
-                foreach (var description in provider.ApiVersionDescriptions)
-                {
-                    options.SwaggerEndpoint($"/swagger/{description.GroupName}/swagger.json", description.GroupName.ToUpperInvariant());
-                }
-            });
+    options =>
+    {
+       foreach (var description in provider.ApiVersionDescriptions)
+       {
+          options.SwaggerEndpoint($"/swagger/{description.GroupName}/swagger.json", description.GroupName.ToUpperInvariant());
+       }
+     });
 ```
 
 ### Demo
