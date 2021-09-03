@@ -26,7 +26,17 @@
 * Register Flow of Control
 * Get Customer Details Flow of Control
 
-###  Separation of Concerns
+### Architectural principles
+* Separation of concerns
+* Encapsulation
+* Dependency inversion
+* Explicit dependencies
+* Single responsibility
+* Don't repeat yourself(DRY)
+* Persistence ignorance
+* Bounded contexts
+
+### Clean Architecture Layers(Design constructs)
 * Domain
 * Application
 * Infrastructure
