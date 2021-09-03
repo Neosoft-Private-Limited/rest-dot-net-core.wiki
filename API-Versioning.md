@@ -11,8 +11,21 @@ There are several ways to version a RESTful API. we are going to use **URL based
 ### Code Snippet
 
 
+```bash
+services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>());
+```
 
-
+```bash
+app.UseSwagger();
+app.UseSwaggerUI(
+            options =>
+            {
+                foreach (var description in provider.ApiVersionDescriptions)
+                {
+                    options.SwaggerEndpoint($"/swagger/{description.GroupName}/swagger.json", description.GroupName.ToUpperInvariant());
+                }
+            });
+```
 
 ### Demo
 
