@@ -110,8 +110,8 @@ To use _URL based Versioning_ add the **ApiVersion** attribute to the controller
 ```bash
 namespace Api.Controllers  
 {  
-    _[ApiVersion("1")]_
-    _[Route("api/v{version:apiVersion}/[controller]")]_
+    **[ApiVersion("1")]**
+    **[Route("api/v{version:apiVersion}/[controller]")]**
     [ApiController]
     public class CategoryController : ControllerBase  
     {  
