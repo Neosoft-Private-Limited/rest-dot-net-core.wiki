@@ -38,7 +38,7 @@ Then create a model class for JwtSettings,
 Run below command in Package manager console,
 
 ```bash
-add-migration initial -Context migrationname
+add-migration initial -Context migration_name
 ```
 
 
