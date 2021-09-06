@@ -34,6 +34,14 @@ Then create a model class for JwtSettings,
     }
 ```
 
+
+Run below command in Package manager console,
+
+```bash
+add-migration initial -Context migrationname
+```
+
+
 Now, create a authentication service class named _AuthenticationService_ as below,
 
 
