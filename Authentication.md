@@ -22,7 +22,7 @@ appsettings.json file has specified the values for the issuer, the audience, the
   }
 ```
 
-Then create model classes for _JwtSettings_, _AuthenticationRequest_ and _AuthenticationResponse_ at Core/ProjetName.Application/Models location as below, 
+Then create model classes for _JwtSettings_, _AuthenticationRequest_ and _AuthenticationResponse_ at location Core/ProjetName.Application/Models as below, 
 
 ```bash
   public class JwtSettings
