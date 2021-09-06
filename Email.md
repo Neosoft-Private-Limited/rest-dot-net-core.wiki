@@ -90,7 +90,73 @@ public class EmailService : IEmailService
     }
 ```
 
+Configure this in _InfrastructureServiceRegistration_ at same location as below,
 
+```bash
+public static class InfrastructureServiceRegistration
+    {
+        public static IServiceCollection AddInfrastructureServices(this IServiceCollection services, IConfiguration configuration)
+        {
+            services.Configure<EmailSettings>(configuration.GetSection("EmailSettings"));
+            services.AddTransient<IEmailService, EmailService>();
+
+            return services;
+        }
+    }
+```
+
+
+Then, create a event handler named _CreateEventCommandHandler_ at location Core/ProjectName.Application/Features/Events/Commands/CreateEvent,
+
+```bash
+public class CreateEventCommandHandler : IRequestHandler<CreateEventCommand, Response<Guid>>
+    {
+        private readonly IEventRepository _eventRepository;
+        private readonly IMapper _mapper;
+        private readonly IEmailService _emailService;
+        private readonly ILogger<CreateEventCommandHandler> _logger;
+
+
+        public CreateEventCommandHandler(IMapper mapper, IEventRepository eventRepository, IEmailService emailService, ILogger<CreateEventCommandHandler> logger)
+        {
+            _mapper = mapper;
+            _eventRepository = eventRepository;
+            _emailService = emailService;
+            _logger = logger;
+        }
+
+        public async Task<Response<Guid>> Handle(CreateEventCommand request, CancellationToken cancellationToken)
+        {
+            var validator = new CreateEventCommandValidator(_eventRepository);
+            var validationResult = await validator.ValidateAsync(request);
+
+            if (validationResult.Errors.Count > 0)
+                throw new Exceptions.ValidationException(validationResult);
+
+            var @event = _mapper.Map<Event>(request);
+
+            @event = await _eventRepository.AddAsync(@event);
+
+            //Sending email notification to admin address
+            var email = new Email() { To = "", Body = $"A new event was created: {request}", Subject = "A new event was created" };
+
+            try
+            {
+                await _emailService.SendEmail(email);
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError($"Mailing about event {@event.EventId} failed due to an error with the mail service: {ex.Message}");
+            }
+
+            var response = new Response<Guid>(@event.EventId, "Inserted successfully ");
+
+
+
+            return response;
+        }
+    }
+```
 
 
 ### Demo
