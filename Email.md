@@ -6,9 +6,22 @@ It’s a best practice to confirm the email of a newly registered event. So, adm
 ### NuGet Packages
 We need to install **SendGrid** package from NuGet Package Manager.
 
-
 ### Code Snippet
-Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+
+appsettings.json file has specified the values for the _FromAddress_, the _ApiKey_, and the _FromName _as key-value pairs.
+` "EmailSettings": {
+    "FromAddress": "apoorvrane@gmail.com", //gill@test.com
+    "ApiKey": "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", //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
+    "FromName": "Gill" //Gill
+  },`
+
+```bash
+ "EmailSettings": {
+    "FromAddress": "apoorvrane@gmail.com", //gill@test.com
+    "ApiKey": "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", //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
+    "FromName": "Gill" //Gill
+  },
+```
 
 
 ### Demo
