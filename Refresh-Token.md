@@ -44,8 +44,20 @@ add-migration initial -Context IdentityDbContext
 update-database -Context IdentityDbContext
 ```
 
-
-// AuthenticationResponse class update 
+Update the _AuthenticationResponse_ class as below,
+```bash
+public class AuthenticationResponse
+    {
+        public string Message { get; set; }
+        public bool IsAuthenticated { get; set; }
+        public string Id { get; set; }
+        public string UserName { get; set; }
+        public string Email { get; set; }
+        public string Token { get; set; }
+        public string RefreshToken { get; set; }
+        public DateTime? RefreshTokenExpiration { get; set; }
+    }
+```
 
 Then create model classes for _RefreshTokenRequest_ and _RefreshTokenResponse_ at location Core/ProjetName.Application/Models as below, 
 
@@ -70,7 +82,7 @@ public class RefreshTokenResponse
     }
 ```
 
-Now, update authentication service interface named _IAuthenticationService_ and implement that interface as below,
+Now, update authentication service interface named _IAuthenticationService_ and implement that interface in _AuthenticationService_ service class as below,
 
 ```bash
 public interface IAuthenticationService
