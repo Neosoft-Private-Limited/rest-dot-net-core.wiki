@@ -92,7 +92,7 @@ public interface IAuthenticationService
     }
 ```
 
-**Note** : _AuthenticateAsync_ method in _AuthenticationService_ service class got updated.
+**Note** : _AuthenticateAsync_ method in _AuthenticationService_ class got updated.
 
 ```bash
 public class AuthenticationService: IAuthenticationService
