@@ -92,6 +92,7 @@ public interface IAuthenticationService
     }
 ```
 
+**Note** : _AuthenticateAsync_ method in _AuthenticationService_ service class got updated.
 
 ```bash
 public class AuthenticationService: IAuthenticationService
@@ -112,6 +113,51 @@ public class AuthenticationService: IAuthenticationService
             _context = context;
         }
 
+        public async Task<AuthenticationResponse> AuthenticateAsync(AuthenticationRequest request)
+        {
+            var user = await _userManager.FindByEmailAsync(request.Email);
+            AuthenticationResponse response = new AuthenticationResponse();
+
+            if (user == null)
+            {
+                response.IsAuthenticated = false;
+                response.Message = $"No Accounts Registered with {request.Email}.";
+                return response;
+            }
+
+            var result = await _signInManager.PasswordSignInAsync(user.UserName, request.Password, false, lockoutOnFailure: false);
+
+            if (!result.Succeeded)
+            {
+                throw new Exception($"Credentials for '{request.Email} aren't valid'.");
+            }
+
+            JwtSecurityToken jwtSecurityToken = await GenerateToken(user);
+
+            if (user.RefreshTokens.Any(a => a.IsActive))
+            {
+                var activeRefreshToken = user.RefreshTokens.Where(a => a.IsActive == true).FirstOrDefault();
+                response.RefreshToken = activeRefreshToken.Token;
+                response.RefreshTokenExpiration = activeRefreshToken.Expires;
+            }
+            else
+            {
+                var refreshToken = GenerateRefreshToken();
+                response.RefreshToken = refreshToken.Token;
+                response.RefreshTokenExpiration = refreshToken.Expires;
+                user.RefreshTokens.Add(refreshToken);
+                _context.Update(user);
+                _context.SaveChanges();
+            }
+
+            response.IsAuthenticated = true;
+            response.Id = user.Id;
+            response.Token = new JwtSecurityTokenHandler().WriteToken(jwtSecurityToken);
+            response.Email = user.Email;
+            response.UserName = user.UserName;
+
+            return response;
+        }
 
         private RefreshToken GenerateRefreshToken()
         {
