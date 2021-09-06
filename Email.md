@@ -9,17 +9,12 @@ We need to install **SendGrid** package from NuGet Package Manager.
 ### Code Snippet
 
 appsettings.json file has specified the values for the _FromAddress_, the _ApiKey_, and the _FromName _as key-value pairs.
-` "EmailSettings": {
-    "FromAddress": "apoorvrane@gmail.com", //gill@test.com
-    "ApiKey": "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", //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
-    "FromName": "Gill" //Gill
-  },`
 
 ```bash
  "EmailSettings": {
-    "FromAddress": "apoorvrane@gmail.com", //gill@test.com
-    "ApiKey": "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", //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
-    "FromName": "Gill" //Gill
+    "FromAddress": "", //Sender's Email Address
+    "ApiKey": "", //ApiKey
+    "FromName": "" //Sender's Name
   },
 ```
 
