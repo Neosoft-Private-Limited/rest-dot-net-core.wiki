@@ -151,8 +151,6 @@ public class CreateEventCommandHandler : IRequestHandler<CreateEventCommand, Res
 
             var response = new Response<Guid>(@event.EventId, "Inserted successfully ");
 
-
-
             return response;
         }
     }
