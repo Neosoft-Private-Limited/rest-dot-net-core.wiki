@@ -52,6 +52,83 @@ public interface IAuthenticationService
 ```
 
 
+```bash
+public class AuthenticationService: IAuthenticationService
+    {
+        private readonly UserManager<ApplicationUser> _userManager;
+        private readonly SignInManager<ApplicationUser> _signInManager;
+        private readonly JwtSettings _jwtSettings;
+        private readonly IdentityDbContext _context;
+
+        public AuthenticationService(UserManager<ApplicationUser> userManager,
+            IOptions<JwtSettings> jwtSettings,
+            SignInManager<ApplicationUser> signInManager,
+            IdentityDbContext context)
+        {
+            _userManager = userManager;
+            _jwtSettings = jwtSettings.Value;
+            _signInManager = signInManager;
+            _context = context;
+        }
+
+
+        private RefreshToken GenerateRefreshToken()
+        {
+            var randomNumber = new byte[32];
+            using (var generator = new RNGCryptoServiceProvider())
+            {
+                generator.GetBytes(randomNumber);
+                return new RefreshToken
+                {
+                    Token = Convert.ToBase64String(randomNumber),
+                    Expires = DateTime.UtcNow.AddDays(10),
+                    Created = DateTime.UtcNow
+                };
+            }
+        }
+
+        public async Task<RefreshTokenResponse> RefreshTokenAsync(RefreshTokenRequest request)
+        {
+            var response = new RefreshTokenResponse();
+            var user = _context.Users.SingleOrDefault(u => u.RefreshTokens.Any(t => t.Token == request.Token));
+            if (user == null)
+            {
+                response.IsAuthenticated = false;
+                response.Message = $"Token did not match any users.";
+                return response;
+            }
+
+            var refreshToken = user.RefreshTokens.Single(x => x.Token == request.Token);
+
+            if (!refreshToken.IsActive)
+            {
+                response.IsAuthenticated = false;
+                response.Message = $"Token Not Active.";
+                return response;
+            }
+
+            //Revoke Current Refresh Token
+            refreshToken.Revoked = DateTime.UtcNow;
+
+            //Generate new Refresh Token and save to Database
+            var newRefreshToken = GenerateRefreshToken();
+            user.RefreshTokens.Add(newRefreshToken);
+            _context.Update(user);
+            await _context.SaveChangesAsync();
+
+            //Generates new jwt
+            response.IsAuthenticated = true;
+            JwtSecurityToken jwtSecurityToken = await GenerateToken(user);
+            response.Token = new JwtSecurityTokenHandler().WriteToken(jwtSecurityToken);
+            response.Email = user.Email;
+            response.UserName = user.UserName;
+            response.RefreshToken = newRefreshToken.Token;
+            response.RefreshTokenExpiration = newRefreshToken.Expires;
+            return response;
+        }
+    }
+```
+
 [![Refresh Token](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](
 https://user-images.githubusercontent.com/80381121/131802049-5f4c8263-505a-4343-aa9b-0527d6899a61.mp4)
 
