@@ -17,6 +17,34 @@ Now, we are going to introduce the refresh token to our authentication workflow:
 9. Once the refresh token expires, the client needs to authenticate with the authentication server once again and the flow repeats from step 1.
 
 ### Code Snippet
+
+First create a model class for _RefreshToken_ at location Infrastructure/ProjetName.Identity/Models as below,
+```bash
+public class RefreshToken
+    {
+        public string Token { get; set; }
+        public DateTime Expires { get; set; }
+        public bool IsExpired => DateTime.UtcNow >= Expires;
+        public DateTime Created { get; set; }
+        public DateTime? Revoked { get; set; }
+        public bool IsActive => Revoked == null && !IsExpired;
+    }
+```
+
+Then creata a list of type _RefreshToken_ in _ApplicationUser_ class,
+
+code snippet
+
+
+Run below commands in Package manager console,
+
+```bash
+add-migration initial -Context IdentityDbContext
+
+update-database -Context IdentityDbContext
+```
+
+
 // AuthenticationResponse class update 
 
 Then create model classes for _RefreshTokenRequest_ and _RefreshTokenResponse_ at location Core/ProjetName.Application/Models as below, 
