@@ -44,6 +44,12 @@ add-migration initial -Context IdentityDbContext
 
 Now, create a authentication service class named _AuthenticationService_ as below,
 
+```bash
+ public interface IAuthenticationService
+    {
+        Task<AuthenticationResponse> AuthenticateAsync(AuthenticationRequest request);
+    }
+```
 
 ```bash
 public class AuthenticationService : IAuthenticationService
