@@ -19,7 +19,7 @@ Now, we are going to introduce the refresh token to our authentication workflow:
 ### Code Snippet
 // AuthenticationResponse class update 
 
-Then create model classes for _RefreshTokenRequest_ and _RefreshTokenResponse_ at Core/ProjetName.Application/Models location as below, 
+Then create model classes for _RefreshTokenRequest_ and _RefreshTokenResponse_ at location Core/ProjetName.Application/Models as below, 
 
 ```bash
 public class RefreshTokenRequest
