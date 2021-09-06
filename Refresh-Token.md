@@ -33,8 +33,9 @@ public class RefreshToken
 
 Then creata a list of type _RefreshToken_ in _ApplicationUser_ class,
 
-code snippet
-
+```bash
+public List<RefreshToken> RefreshTokens { get; set; }
+```
 
 Run below commands in Package manager console,
 
