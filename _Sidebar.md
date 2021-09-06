@@ -15,7 +15,7 @@
 *  [Request-Response](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Request-Response)
 *  [Email](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Email) 
 *  N-swag  
-*  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/.NET-Core-Web-API#CSV-Download)
+*  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/CSV-Download)
 
 ###  Automated test
 *  Unit Testing
