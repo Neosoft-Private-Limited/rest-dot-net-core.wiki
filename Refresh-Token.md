@@ -18,7 +18,7 @@ Now, we are going to introduce the refresh token to our authentication workflow:
 
 ### Code Snippet
 
-First create a model class for _RefreshToken_ at location Infrastructure/ProjetName.Identity/Models as below,
+First create a model class for _RefreshToken_ at location Infrastructure/ProjetName.Identity/Models to create a RefreshToken Table in database as below,
 ```bash
 public class RefreshToken
     {
