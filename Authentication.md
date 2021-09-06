@@ -59,7 +59,7 @@ add-migration initial -Context IdentityDbContext
 ```
 
 
-Now, create a authentication service interface named _IAuthenticationService_ and implement that interface as below,
+Now, create a authentication service interface named _IAuthenticationService_ and implement that interface in _AuthenticationService_ service class as below,
 
 ```bash
  public interface IAuthenticationService
