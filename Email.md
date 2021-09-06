@@ -8,7 +8,7 @@ We need to install **SendGrid** package from NuGet Package Manager.
 
 ### Code Snippet
 
-appsettings.json file has specified the values for the _FromAddress_, the _ApiKey_, and the _FromName _as key-value pairs.
+appsettings.json file has specified the values for the _FromAddress_, the _ApiKey_, and the _FromName_ as key-value pairs.
 
 ```bash
  "EmailSettings": {
