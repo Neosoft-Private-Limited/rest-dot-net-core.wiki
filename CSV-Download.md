@@ -50,7 +50,7 @@ public static class InfrastructureServiceRegistration
     }
 ```
 
-Then, create a event handler named CreateEventCommandHandler at location Core/ProjectName.Application/Features/Events/Queries/GetEventsExport,
+Then, create a event handler named _CreateEventCommandHandler_ at location Core/ProjectName.Application/Features/Events/Queries/GetEventsExport,
 
 ```bash
 public class GetEventsExportQueryHandler : IRequestHandler<GetEventsExportQuery, EventExportFileVm>
