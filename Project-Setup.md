@@ -1,8 +1,6 @@
 ### Description
 
-
-### Code Snippet
-
+Create a project using **Neosoft Clean Architecture** project template in visual studio as shown in demo video.
 
 
 ### Demo
