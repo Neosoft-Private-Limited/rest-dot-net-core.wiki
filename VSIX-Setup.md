@@ -1,6 +1,6 @@
 ### Description
 
-Need to download given extension folder for VSIX Setup in out project.
+Need to download given extension folder for VSIX Setup in our project.
 
 
 ### Demo
