@@ -12,11 +12,11 @@ In Clean architecture, the **Domain** and **Application** layers remain at the c
 
 ### Domain
 
-The domain layer contains enterprise logic, entities, enums, exceptions, interfaces. Enterprise logic can be shared across many systems.
+The **Domain** layer contains enterprise logic, entities, enums, exceptions, interfaces. Enterprise logic can be shared across many systems.
 
 ### Application
 
-the Application layer contains business logic and types. The business logic will typically only be used within the system.
+The **Application** layer contains business logic and types. The business logic will typically only be used within the system.
 
 **Core** should not be dependent on data access and other infrastructure concerns so those dependencies are inverted. This is achieved by adding interfaces or abstractions within **Core** that are implemented by layers outside of Core. For example, if you wanted to implement the _Repository_ pattern you would do so by adding an _interface_ within **Core** and adding the _implementation_ within **Infrastructure**.
 
@@ -24,5 +24,9 @@ All dependencies flow _inwards_ and Core has no dependency on any other layer. I
 
 ### Infrastructure
 
+The **Infrastructure** layer contains classes for accessing external resources such as file systems, web services, SMTP, and so on. These classes should be based on interfaces defined within the Application layer.
+
 
 ### WebUI
+
+The **WebUI** layer represents the Presentation layer. This project is a _SPA (single page app)_ based on ASP.NET Core. This layer depends on both the **Application** and **Infrastructure** layers. The dependency on Infrastructure is only to support dependency injection. Therefore _Startup.cs_ should include the only reference to Infrastructure.
