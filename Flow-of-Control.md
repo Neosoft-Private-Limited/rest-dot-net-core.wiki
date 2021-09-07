@@ -1,1 +1,1 @@
-Flow of Control
+The flow of control begins at the controller, moves through the use case, and then winds up executing the presenter.
