@@ -3,6 +3,14 @@
 
 Run below commands in Package manager console,
 
+To add migration and update database for _Persistance_ layer,
+* **add-migration initial -Context ApplicationDbContext**
+* **update-database -Context ApplicationDbContext**
+
+To add migration and update database for _Identity_ layer,
+* **add-migration initial -Context IdentityDbContext**
+* **update-database -Context IdentityDbContext**
+
 
 ### Demo
 
