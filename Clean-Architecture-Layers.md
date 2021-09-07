@@ -4,7 +4,7 @@ There are four layers of clean architecture,
 * **Domain**
 * **Application**
 * **Infrastructure**
-* **User Interface**
+* **WebUI**
 
 ![Cleanarch](https://user-images.githubusercontent.com/80381121/132321466-f08ab7f0-d129-4a86-8970-20174bf27800.png)
 
@@ -23,4 +23,6 @@ the Application layer contains business logic and types. The business logic will
 All dependencies flow _inwards_ and Core has no dependency on any other layer. Infrastructure and Presentation depend on Core, but not on one another.
 
 ### Infrastructure
-### User Interface
+
+
+### WebUI
