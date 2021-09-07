@@ -11,10 +11,8 @@
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Logger)  
 *  [Api-Versioning](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Api-Versioning)
 *  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/HealthCheck)
-*  Polly
 *  [Request-Response](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Request-Response)
 *  [Email](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Email) 
-*  N-swag  
 *  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/CSV-Download)
 
 ###  Automated test
