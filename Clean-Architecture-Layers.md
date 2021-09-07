@@ -8,7 +8,19 @@ There are four layers of clean architecture,
 
 ![Cleanarch](https://user-images.githubusercontent.com/80381121/132321466-f08ab7f0-d129-4a86-8970-20174bf27800.png)
 
+In Clean architecture, the **Domain** and **Application** layers remain at the center of the design which is known as the **Core** of the system.
+
 ### Domain
+
+The domain layer contains enterprise logic, entities, enums, exceptions, interfaces. Enterprise logic can be shared across many systems.
+
 ### Application
+
+the Application layer contains business logic and types. The business logic will typically only be used within the system.
+
+**Core** should not be dependent on data access and other infrastructure concerns so those dependencies are inverted. This is achieved by adding interfaces or abstractions within **Core** that are implemented by layers outside of Core. For example, if you wanted to implement the _Repository_ pattern you would do so by adding an _interface_ within **Core** and adding the _implementation_ within **Infrastructure**.
+
+All dependencies flow _inwards_ and Core has no dependency on any other layer. Infrastructure and Presentation depend on Core, but not on one another.
+
 ### Infrastructure
 ### User Interface
