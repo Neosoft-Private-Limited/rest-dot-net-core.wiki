@@ -30,3 +30,5 @@ The **Infrastructure** layer contains classes for accessing external resources s
 ### WebUI
 
 The **WebUI** layer represents the Presentation layer. This project is a _SPA (single page app)_ based on ASP.NET Core. This layer depends on both the **Application** and **Infrastructure** layers. The dependency on Infrastructure is only to support dependency injection. Therefore _Startup.cs_ should include the only reference to Infrastructure.
+
+The key concept of Clean Architecture is that the inner layer should not know about the outer layer but the outer layer should know about the inner layer. So, Core will have no project reference. But, infrastructure will know about Core. And, API will know about all three layers.
