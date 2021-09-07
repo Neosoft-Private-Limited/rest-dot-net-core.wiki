@@ -34,7 +34,7 @@
 * Persistence ignorance
 * Bounded contexts
 
-### [Clean Architecture Layers(Design constructs)](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers(Design-constructs))
+### [Clean Architecture Layers(Design constructs)](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers)
 * Domain
 * Application
 * Infrastructure
