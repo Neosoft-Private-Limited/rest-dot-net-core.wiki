@@ -11,9 +11,13 @@ The flow of control begins at the controller, moves through the use case, and th
 1. Objects delegate their interaction to a mediator object instead of interacting with each other directly.
 1. It should be possible to change the interaction between a set of objects independently.
 
-![MediatorPattern](https://user-images.githubusercontent.com/80381121/132456808-2efdceba-5728-4291-92d7-b9b1e9e314c1.png)
 
 * The _GetAllCategories_ use case asks the repositories about the Catogories. It will call the query _GetCategoriesListQueryHandler_.
 
 * Then the HTTP response message will be build by Base Response.
 * The _CategoryController_ asks the presenter for the current response.
+
+
+The flow of control can be understood by following diagram, 
+
+![FlowControl](https://user-images.githubusercontent.com/80381121/132497893-72bc4f94-0290-4a72-b211-d8549570c216.png)
