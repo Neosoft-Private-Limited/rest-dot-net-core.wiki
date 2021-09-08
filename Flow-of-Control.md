@@ -1,4 +1,4 @@
-The flow of control begins at the controller, moves through the use case, and then winds up executing the presenter.
+The **Flow of Control** begins at the **controller**, moves through the **use case**, and then winds up executing the **presenter**.
 
 The flow of control can be understood by following diagram, 
 
