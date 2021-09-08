@@ -4,3 +4,11 @@ The flow of control begins at the controller, moves through the use case, and th
 
 A request is received by the CategoryController then the GetAllCategories action is invoked.
 
+The flow of control begins at the controller, moves through the use case, and then winds up executing the presenter(In _Clean Architecture_ terms, the _WebUI_ would be the _presentation layer_).
+
+Then the Use Case(Application-specific business rules) needs to call the presenter by using a great design pattern, **Mediator**. It has two great benefits that fit really well with the Clean Architecture:
+
+* Objects delegate their interaction to a mediator object instead of interacting with each other directly.
+* It should be possible to change the interaction between a set of objects independently.
+
+![MediatorPattern](https://user-images.githubusercontent.com/80381121/132456808-2efdceba-5728-4291-92d7-b9b1e9e314c1.png)
