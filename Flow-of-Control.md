@@ -1,5 +1,9 @@
 The flow of control begins at the controller, moves through the use case, and then winds up executing the presenter.
 
+The flow of control can be understood by following diagram, 
+
+![FlowControl](https://user-images.githubusercontent.com/80381121/132497893-72bc4f94-0290-4a72-b211-d8549570c216.png)
+
 ### Get All Categories Flow of Control
 
 * A request is received by the _CategoryController_ then the _GetAllCategories_ action is invoked.
@@ -18,6 +22,4 @@ The flow of control begins at the controller, moves through the use case, and th
 * The _CategoryController_ asks the presenter for the current response.
 
 
-The flow of control can be understood by following diagram, 
 
-![FlowControl](https://user-images.githubusercontent.com/80381121/132497893-72bc4f94-0290-4a72-b211-d8549570c216.png)
