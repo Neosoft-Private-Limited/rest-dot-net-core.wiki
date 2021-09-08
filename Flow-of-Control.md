@@ -2,7 +2,7 @@ The **Flow of Control** begins at the **controller**, moves through the **use ca
 
 The flow of control can be understood by following diagram, 
 
-![FlowControl](https://user-images.githubusercontent.com/80381121/132497893-72bc4f94-0290-4a72-b211-d8549570c216.png)
+![FlowControl](https://user-images.githubusercontent.com/80381121/132514242-452bfc15-700a-49db-8151-1c6857a2b23b.png)
 
 ### Get All Categories Flow of Control
 
