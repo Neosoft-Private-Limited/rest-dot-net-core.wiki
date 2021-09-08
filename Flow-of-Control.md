@@ -12,8 +12,8 @@ The flow of control can be understood by following diagram,
 
 * Then the _Use Case(Application-specific business rules)_ needs to call the _presenter_ by using a great design pattern, **Mediator**. It has two great benefits that fit really well with the Clean Architecture:
 
-1. Objects delegate their interaction to a mediator object instead of interacting with each other directly.
-1. It should be possible to change the interaction between a set of objects independently.
+   1. Objects delegate their interaction to a mediator object instead of interacting with each other directly.
+   1. It should be possible to change the interaction between a set of objects independently.
 
 
 * The _GetAllCategories_ use case asks the repositories about the Catogories. It will call the query _GetCategoriesListQueryHandler_.
