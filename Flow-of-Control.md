@@ -15,5 +15,5 @@ Then the _Use Case(Application-specific business rules)_ needs to call the _pres
 
 The _GetAllCategories_ use case asks the repositories about the Catogories. It will call the query _GetCategoriesListQueryHandler_.
 
-Then the HTTP response message will be build.
+Then the HTTP response message will be build by Base Response.
 The _CategoryController_ asks the presenter for the current response.
