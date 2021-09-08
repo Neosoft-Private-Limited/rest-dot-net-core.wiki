@@ -7,9 +7,7 @@ There are four layers of clean architecture,
 * [**Infrastructure**](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Infrastructure)
 * [**WebUI**](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#WebUI)
 
-
 In Clean architecture, the **Domain** and **Application** layers remain at the center of the design which is known as the **Core** of the system.
-
 <br/>
 <img align="right" width="300" height="300" src="https://user-images.githubusercontent.com/80381121/132321466-f08ab7f0-d129-4a86-8970-20174bf27800.png" />  
 
