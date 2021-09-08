@@ -21,8 +21,8 @@
 *  Functional tests
 
 ###  [Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control)
+* [Get All Categories Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control#Get-All-Categories-Flow-of-Control)
 * Register Flow of Control
-* Get Customer Details Flow of Control
 
 ### Architectural principles
 * Separation of concerns
