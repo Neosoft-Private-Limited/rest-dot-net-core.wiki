@@ -1,6 +1,17 @@
 
 ### [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki)
 
+### [Clean Architecture Layers(Design constructs)](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers)
+* [Domain](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Domain)
+* [Application](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Application)
+* [Infrastructure](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Infrastructure)
+* [WebUI](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#WebUI)
+
+
+###  [Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control)
+* [Get All Categories Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control#Get-All-Categories-Flow-of-Control)
+
+
 ### [.NET Core Web API](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/VSIX-Setup)
 *  [VSIX](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/VSIX-Setup)
 *  [Project Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup)
@@ -15,13 +26,15 @@
 *  [Email](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Email) 
 *  [CSV download](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/CSV-Download)
 
+
+### [Environment Configurations](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Environment-Configurations)
+
+
 ###  Automated test
 *  Unit Testing
 *  Integration Testing
 *  Functional tests
 
-###  [Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control)
-* [Get All Categories Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control#Get-All-Categories-Flow-of-Control)
 
 ### Architectural principles
 * Separation of concerns
@@ -33,13 +46,8 @@
 * Persistence ignorance
 * Bounded contexts
 
-### [Clean Architecture Layers(Design constructs)](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers)
-* [Domain](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Domain)
-* [Application](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Application)
-* [Infrastructure](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Infrastructure)
-* [WebUI](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#WebUI)
 
-### [Environment Configurations](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Environment-Configurations)
+
  
 ### DevOps
 * Running the Application Locally
