@@ -13,7 +13,7 @@ There are two ways to run a test case;
 
 ![UnitTest1](https://user-images.githubusercontent.com/80381121/132644449-b189505d-8757-4411-ab99-5203f4620b92.png)
 
-1. Select **Test** in toolbar then select **Run All Tests** to run all test cases or **Test Explorer** to run individual test case.
+2. Select **Test** in toolbar then select **Run All Tests** to run all test cases or **Test Explorer** to run individual test case.
 
 ![UnitTest2](https://user-images.githubusercontent.com/80381121/132644462-e2be87f0-5d9b-4769-8443-238b3028495b.png)
 
