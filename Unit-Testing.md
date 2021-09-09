@@ -17,7 +17,7 @@ There are two ways to run a test case;
 
 ![UnitTest2](https://user-images.githubusercontent.com/80381121/132644462-e2be87f0-5d9b-4769-8443-238b3028495b.png)
 
-Then run the **_GetCategoriesListTest_** test case, and the result will be shown as below,
+This will display the list of test case methods. Then right-click on the **_GetCategoriesListTest_** method and click Run, and the result will be shown as below,
 
 ![UnitTest4](https://user-images.githubusercontent.com/80381121/132666884-3905c65c-6a2e-49ed-abcd-b57bdbc7ea17.png)
 
