@@ -19,7 +19,7 @@ There are two ways to run a test case;
 
 Then run the **_GetCategoriesListTest_** test case, and the result will be shown as below,
 
-![UnitTest4](https://user-images.githubusercontent.com/80381121/132644495-1d150a4e-830d-4925-8c1a-d940063d3262.png)
+![UnitTest4](https://user-images.githubusercontent.com/80381121/132666884-3905c65c-6a2e-49ed-abcd-b57bdbc7ea17.png)
 
 The **[Fact]** attribute will be green as test case is passed.  **[Fact]** attribute, which is used by the **xUnit** framework, marking them as the actual testing methods.
 
