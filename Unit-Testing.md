@@ -25,7 +25,7 @@ The **[Fact]** attribute will be green as test case is passed.  **[Fact]** attri
 
 ![UnitTest6(Fact)](https://user-images.githubusercontent.com/80381121/132644526-53121074-50d6-461f-927a-0bee5b0e8e1a.png)
 
-We have integrated it with CiBuild in github and results is as shown below,
+CI Build Result,
 
 ![UnitTest7(CiBuild)](https://user-images.githubusercontent.com/80381121/132665200-f6575c58-bb9c-4619-bde2-0abf38d4276b.png)
 
