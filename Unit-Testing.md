@@ -25,6 +25,10 @@ The **[Fact]** attribute will be green as test case is passed.  **[Fact]** attri
 
 ![UnitTest6(Fact)](https://user-images.githubusercontent.com/80381121/132644526-53121074-50d6-461f-927a-0bee5b0e8e1a.png)
 
+We have integrated it with CiBuild in github and results is as shown below,
+
+![UnitTest7(CiBuild)](https://user-images.githubusercontent.com/80381121/132665200-f6575c58-bb9c-4619-bde2-0abf38d4276b.png)
+
 We have also integrated it with **sonarCloud**. Code coverage is 100% for this unit test case.
 
 ![UnitTest8(SonarCloudCode)](https://user-images.githubusercontent.com/80381121/132665221-d94930b4-989e-4d03-9fb5-0b49ed48d1a6.png)
@@ -33,5 +37,5 @@ We have also integrated it with **sonarCloud**. Code coverage is 100% for this u
 
 ![UnitTest5(FullCode)](https://user-images.githubusercontent.com/80381121/132644514-d210b05b-4f5f-44f1-bb1a-bd500861818c.png)
 
-![UnitTest7(CiBuild)](https://user-images.githubusercontent.com/80381121/132665200-f6575c58-bb9c-4619-bde2-0abf38d4276b.png)
+
 
