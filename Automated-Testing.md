@@ -18,8 +18,7 @@ The purposes of unit testing are:
 * To easily identify the defects in an application since unit testing data is closed to production.
 * To verify the accuracy of each program unit.
 
-
-
+We have used **xUnit Test Project** template for testing. The **xUnit** is an open-source unit testing tool for the .NET framework that simplifies the testing process.
 
 ### Steps to run Test Cases
 There are two ways to run a test case;
