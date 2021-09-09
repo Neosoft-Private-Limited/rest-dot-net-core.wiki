@@ -1,7 +1,6 @@
 ### Description
 
-Need to download given extension folder for VSIX Setup in our project.
-
+You can download **_Neosoft Clean Architecture_** extension either from [this link](https://marketplace.visualstudio.com/) or [click here](https://marketplace.visualstudio.com/) to get extension folder.
 
 ### Demo
 
