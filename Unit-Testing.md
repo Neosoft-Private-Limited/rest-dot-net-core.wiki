@@ -21,7 +21,7 @@ Then run the **_GetCategoriesListTest_** test case, and the result will be shown
 
 ![UnitTest4](https://user-images.githubusercontent.com/80381121/132644495-1d150a4e-830d-4925-8c1a-d940063d3262.png)
 
-The **[Fact] ** attribute will be green as test case is passed.  **[Fact]** attribute, which is used by the **xUnit** framework, marking them as the actual testing methods.
+The **[Fact]** attribute will be green as test case is passed.  **[Fact]** attribute, which is used by the **xUnit** framework, marking them as the actual testing methods.
 
 ![UnitTest6(Fact)](https://user-images.githubusercontent.com/80381121/132644526-53121074-50d6-461f-927a-0bee5b0e8e1a.png)
 
