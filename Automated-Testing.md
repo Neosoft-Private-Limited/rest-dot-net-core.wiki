@@ -20,6 +20,10 @@ The purposes of unit testing are:
 
 We have used **xUnit Test Project** template for testing. The **xUnit** is an open-source unit testing tool for the .NET framework that simplifies the testing process.
 
+### NuGet Packages
+
+We need to install **xunit** and **xunit.runner.visualstudio** packages from NuGet Package Manager.
+
 ### Steps to run Test Cases
 There are two ways to run a test case;
 1. Right click on Test case application and **Run Tests** as shown below,
