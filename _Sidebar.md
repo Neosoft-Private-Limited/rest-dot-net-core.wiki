@@ -28,8 +28,8 @@
 
 ### [Environment Configurations](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Environment-Configurations)
 
-###  [Automated test](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Unit-Testing)
-*  [Unit Testing](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Unit-Testing)
+###  [Automated Testing](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Automated-Testing)
+*  [Unit Testing](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Automated-Testing#Unit-Testing)
 *  Integration Testing
 *  Functional tests
 
