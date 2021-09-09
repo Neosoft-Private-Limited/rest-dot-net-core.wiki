@@ -17,9 +17,12 @@ There are two ways to run a test case;
 
 ![UnitTest2](https://user-images.githubusercontent.com/80381121/132644462-e2be87f0-5d9b-4769-8443-238b3028495b.png)
 
+Then run the **_GetCategoriesListTest_** test case, and the result will be shown as below,
+
+![UnitTest4](https://user-images.githubusercontent.com/80381121/132644495-1d150a4e-830d-4925-8c1a-d940063d3262.png)
 
 ### Code Snippet
-![UnitTest3](https://user-images.githubusercontent.com/80381121/132644482-155c41d6-380a-4e9b-91de-ec282d61ba60.png)
-![UnitTest4](https://user-images.githubusercontent.com/80381121/132644495-1d150a4e-830d-4925-8c1a-d940063d3262.png)
+
+
 ![UnitTest5(FullCode)](https://user-images.githubusercontent.com/80381121/132644514-d210b05b-4f5f-44f1-bb1a-bd500861818c.png)
 ![UnitTest6(Fact)](https://user-images.githubusercontent.com/80381121/132644526-53121074-50d6-461f-927a-0bee5b0e8e1a.png)
