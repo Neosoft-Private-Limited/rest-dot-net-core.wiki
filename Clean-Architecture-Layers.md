@@ -26,7 +26,7 @@ All dependencies flow _inwards_ and Core has no dependency on any other layer. I
 ### Infrastructure
 
 The **Infrastructure** layer contains classes for accessing external resources such as file systems, web services, SMTP, and so on. These classes should be based on interfaces defined within the Application layer.
-Whenever there is a requirement to communicate with an external source, we implement it on the Infrastructure Layer. For example, Database or other Services will be included here
+Whenever there is a requirement to communicate with an external source, we implement it on the Infrastructure Layer. For example, Database or other Services will be included here.
 
 
 ### WebUI
