@@ -16,6 +16,10 @@ We need to installthese packages from NuGet Package Manager,
 * **AspNetCore.Mvc.Testing** – this package provides the TestServer and an important class WebApplicationFactory to help us bootstrap our app in-memory
 * **Microsoft.EntityFrameworkCore.InMemory** – In-memory database provider
 
+
+We need to download **Docker** platform to run integartion test cases. [Click here](https://docs.docker.com/desktop/windows/install/) to download it.
+Docker is an open source _containerization_ platform. It enables developers to package applications into containers—standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment.
+
 ### Steps to run Test Cases
 
 Run below command in cmd 
