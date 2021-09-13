@@ -52,6 +52,6 @@ The **[Fact]** attribute will be green as test case is passed. **[Fact]** attrib
 
 CI Build Result,
 
-![IntegrationTest8(build)](https://user-images.githubusercontent.com/80381121/133093973-58998fca-269b-4f7d-9491-e273c415baf3.png)
+![IntegrationTest8(CiBuild)](https://user-images.githubusercontent.com/80381121/133094269-fbba8560-a6ee-402c-9403-713f08c79d59.png)
 
 ![IntegrationTest7(build)](https://user-images.githubusercontent.com/80381121/133089485-a4a1d9c8-f1a4-4cb0-b176-335038353d62.png)
