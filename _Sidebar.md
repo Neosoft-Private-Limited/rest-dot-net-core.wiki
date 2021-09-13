@@ -17,6 +17,7 @@
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Swagger)
 *  [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Authentication)
 *  [Refresh Token](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Refresh-Token)
+*  [Encoding Decoding](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Encoding-Decoding)
 *  [Logger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Logger)  
 *  [Api-Versioning](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Api-Versioning)
 *  [HealthCheck](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/HealthCheck)
