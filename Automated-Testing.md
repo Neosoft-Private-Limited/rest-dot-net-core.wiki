@@ -26,7 +26,7 @@ We need to install **xunit** and **xunit.runner.visualstudio** packages from NuG
 
 ### Steps to run Test Cases
 There are two ways to run a test case;
-1. Right click on Test case application and **Run Tests** as shown below,
+1. Right click on Test case application and click on **Run Tests** as shown below,
 
 ![UnitTest1](https://user-images.githubusercontent.com/80381121/132644449-b189505d-8757-4411-ab99-5203f4620b92.png)
 
