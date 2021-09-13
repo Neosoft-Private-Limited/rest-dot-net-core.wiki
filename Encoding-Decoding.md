@@ -6,8 +6,13 @@ The data-protection system is a set of cryptography APIs used by ASP.NET Core to
 **Encoding** is the process of putting a sequence of characters such as letters, numbers and other special characters into a specialized format for efficient transmission.
 
 **Decoding** is the process of converting an encoded format back into the original sequence of characters. 
-
 Encoding and decoding are used in data communications and storage.
+
+**Encryption** is a process of converting a plain text into an encrypted or cipher text.
+
+**Decryption** is a process of converting the encrypted or cipher text into plain text.
+
+Encryption needs a Key to encrypt data, but here, key is created and maintained by API itself, these keys are generated with the default lifespan of 90 days and stored at a secrete (maybe we call it as suitable) location. This Key is temporary, the data protection API is designed to secure short term data like Querystring, cookies etc.
 
 ### NuGet Packages
 
@@ -43,7 +48,44 @@ public class EventVmCustomMapper : ITypeConverter<Event, EventListVm>
     }
 ```
 
- (To use protect() method we need to create data protector using data protection provider) that's it.
-
+To decode the data we need to use **Unprotect()** method as shown below,
 
 ![Security2](https://user-images.githubusercontent.com/80381121/133088161-498a8444-a693-4f9f-98ff-499f79f8d251.png)
+
+```bash
+public class GetEventDetailQueryHandler : IRequestHandler<GetEventDetailQuery, Response<EventDetailVm>>
+    {
+        private readonly IAsyncRepository<Event> _eventRepository;
+        private readonly IAsyncRepository<Category> _categoryRepository;
+        private readonly IMapper _mapper;
+
+        private readonly IDataProtector _protector;
+        public GetEventDetailQueryHandler(IMapper mapper, IAsyncRepository<Event> eventRepository, 
+            IAsyncRepository<Category> categoryRepository, IDataProtectionProvider provider)
+        {
+            _mapper = mapper;
+            _eventRepository = eventRepository;
+            _categoryRepository = categoryRepository;
+            _protector = provider.CreateProtector("");
+        }
+
+        public async Task<Response<EventDetailVm>> Handle(GetEventDetailQuery request, CancellationToken cancellationToken)
+        {           
+            string id = _protector.Unprotect(request.Id);
+
+            var @event = await _eventRepository.GetByIdAsync(new Guid(id));
+            var eventDetailDto = _mapper.Map<EventDetailVm>(@event);
+
+            var category = await _categoryRepository.GetByIdAsync(@event.CategoryId);
+
+            if (category == null)   
+            {
+                throw new NotFoundException(nameof(Event), request.Id);
+            }
+            eventDetailDto.Category = _mapper.Map<CategoryDto>(category);
+
+            var response = new Response<EventDetailVm>(eventDetailDto);         
+            return response;
+        }
+    }
+```
