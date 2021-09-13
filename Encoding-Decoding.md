@@ -13,3 +13,32 @@ Encoding and decoding are used in data communications and storage.
 
 * **Microsoft.AspNetCore.DataProtection.Abstractions** - it is the core namespace.
 * **Microsoft.AspNetCore.DataProtection.Extensions** - it is used to take advantages of additional APIs that which is not belong to core packages.
+
+### Code Snippet
+
+Use of Data protection is really simple, we just need to import **AspNetCore.DataProtection** namesapce, and to protect the data we need to use **Protect()** method as shown below,
+
+ ```bash
+public class EventVmCustomMapper : ITypeConverter<Event, EventListVm>
+    {
+        private readonly IDataProtector _protector;
+
+        public EventVmCustomMapper(IDataProtectionProvider provider)
+        {
+            _protector = provider.CreateProtector("");
+        }
+        public EventListVm Convert(Event source, EventListVm destination, ResolutionContext context)
+        {
+            EventListVm dest = new EventListVm()
+            {
+                EventId = _protector.Protect(source.EventId.ToString()),
+                Name = source.Name,
+                ImageUrl = source.ImageUrl,
+                Date = source.Date
+            };
+            return dest;
+        }
+    }
+```
+
+ (To use protect() method we need to create data protector using data protection provider) that's it.
