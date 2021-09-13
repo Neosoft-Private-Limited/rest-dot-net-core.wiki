@@ -30,7 +30,7 @@
 
 ###  [Automated Testing](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Automated-Testing)
 *  [Unit Testing](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Automated-Testing#Unit-Testing)
-*  Integration Testing
+*  [Integration Testing](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Automated-Testing#Integration-Testing)
 *  Functional tests
 
 
