@@ -1,4 +1,4 @@
-### [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki)
+### [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers)
 
 ### [Clean Architecture Layers(Design constructs)](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers)
 * [Domain](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Domain)
@@ -8,7 +8,6 @@
 
 
 ###  [Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control)
-* [Get All Categories Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control#Get-All-Categories-Flow-of-Control)
 
 
 ### [.NET Core Web API](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/VSIX-Setup)
