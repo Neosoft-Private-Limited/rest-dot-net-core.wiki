@@ -49,3 +49,7 @@ All integration test cases,
 The **[Fact]** attribute will be green as test case is passed. **[Fact]** attribute, which is used by the **xUnit** framework, marking them as the actual testing methods.
 
 ![IntegrationTest6(fact)](https://user-images.githubusercontent.com/80381121/133075978-ad39b06f-5e73-46ed-a4b7-42a97ec19175.png)
+
+CI Build Result,
+
+![IntegrationTest7(build)](https://user-images.githubusercontent.com/80381121/133089485-a4a1d9c8-f1a4-4cb0-b176-335038353d62.png)
