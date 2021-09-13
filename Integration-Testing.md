@@ -10,6 +10,8 @@ ASP.NET Core supports integration tests using a unit test framework with a test 
 We have used **xUnit Test Project** template for integration testing purpose.
 
 ### NuGet Packages
-We need to installthese package from NuGet Package Manager,
+We need to installthese packages from NuGet Package Manager,
+* **xunit**
+* **xunit.runner.visualstudio**
 * **AspNetCore.Mvc.Testing** – this package provides the TestServer and an important class WebApplicationFactory to help us bootstrap our app in-memory
 * **Microsoft.EntityFrameworkCore.InMemory** – In-memory database provider
