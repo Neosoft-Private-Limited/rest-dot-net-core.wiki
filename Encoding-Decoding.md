@@ -12,7 +12,7 @@ Encoding and decoding are used in data communications and storage.
 
 **Decryption** is a process of converting the encrypted or cipher text into plain text.
 
-Encryption needs a Key to encrypt data, but here, key is created and maintained by API itself, these keys are generated with the default lifespan of 90 days and stored at a secrete (maybe we call it as suitable) location. This Key is temporary, the data protection API is designed to secure short term data like Querystring, cookies etc.
+Encryption needs a Key to encrypt data, but here, _key is created and maintained by API itself_, these keys are generated with the default _lifespan of 90 days and stored at a secrete location_. This Key is temporary, the data protection API is designed to secure short term data like Querystring, cookies etc.
 
 ### NuGet Packages
 
