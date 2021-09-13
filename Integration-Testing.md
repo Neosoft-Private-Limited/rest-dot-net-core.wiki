@@ -15,3 +15,28 @@ We need to installthese packages from NuGet Package Manager,
 * **xunit.runner.visualstudio**
 * **AspNetCore.Mvc.Testing** – this package provides the TestServer and an important class WebApplicationFactory to help us bootstrap our app in-memory
 * **Microsoft.EntityFrameworkCore.InMemory** – In-memory database provider
+
+### Steps to run Test Cases
+
+Run below command in cmd 
+```bash
+docker-compose up 
+```
+_This command builds, (re)creates, starts, and attaches to containers for a service_.
+![IntegrationTest5(cmd)](https://user-images.githubusercontent.com/80381121/133066061-243052b3-91ce-475f-9f0b-90e47def664c.png)
+
+Right click on Test case application and click on **Run Tests** as shown below,
+
+![IntegrationTest1](https://user-images.githubusercontent.com/80381121/133065904-4a72785e-1755-4d62-aee9-1361d59db06a.png)
+
+Select **Test** in toolbar then select **Run All Tests** to run all test cases or **Test Explorer**.
+
+![IntegrationTest2](https://user-images.githubusercontent.com/80381121/133066041-6c77d01d-7732-4278-943f-a0adc958e6fd.png)
+
+This will display the list of test case methods. Then right click on the **_Get_CategoriesList_ReturnsSuccessResult_** method and click Run, and the result will be shown as below,
+
+![IntegrationTest3](https://user-images.githubusercontent.com/80381121/133066047-110a09f2-773f-450c-ba9d-c0611f8a2b32.png)
+
+This is all integration test cases,
+
+![IntegrationTest4](https://user-images.githubusercontent.com/80381121/133066051-95a39061-5cde-4dfb-946b-71360948a2dd.png)
