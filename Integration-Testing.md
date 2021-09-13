@@ -37,6 +37,9 @@ This will display the list of test case methods. Then right click on the **_Get_
 
 ![IntegrationTest3](https://user-images.githubusercontent.com/80381121/133066047-110a09f2-773f-450c-ba9d-c0611f8a2b32.png)
 
-This is all integration test cases,
+All integration test cases,
 
 ![IntegrationTest4](https://user-images.githubusercontent.com/80381121/133066051-95a39061-5cde-4dfb-946b-71360948a2dd.png)
+
+The **[Fact]** attribute will be green as test case is passed. **[Fact]** attribute, which is used by the **xUnit** framework, marking them as the actual testing methods.
+
