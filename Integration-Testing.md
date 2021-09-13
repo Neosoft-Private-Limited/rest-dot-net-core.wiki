@@ -22,7 +22,7 @@ Docker is an open source _containerization_ platform. It enables developers to p
 
 ### Steps to run Test Cases
 
-We have a _docker-compose.yml_ file at the root of our repository which starts a SQL Server container for us. Now run below command in cmd,
+We have a _docker-compose.yml_ file at the root of our repository which starts a SQL Server container for us. Now execute the below command at the root of repository,
 
 ```bash
 docker-compose up 
