@@ -14,4 +14,4 @@ To run **All Test Cases** or **Individual Test Case**, use top left corner icons
 
 Demo video to get the clear result view of above implemented module.
 
-[![Swagger](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/80381121/133250570-8f819ded-caca-4ed3-939b-102fa154bc48.mp4)
+[![DevOps](https://user-images.githubusercontent.com/80381121/133252159-0779c0c9-e78a-4326-bba4-4254a4b44121.png)](https://user-images.githubusercontent.com/80381121/133250570-8f819ded-caca-4ed3-939b-102fa154bc48.mp4)
