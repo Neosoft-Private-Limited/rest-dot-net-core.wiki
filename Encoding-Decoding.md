@@ -100,7 +100,6 @@ public class GetEventDetailQueryHandler : IRequestHandler<GetEventDetailQuery, R
 
 We need to add **EncryptionDecryption** helper class in our project for encryption decryption use as below,
 
-
 ```bash
 public static class EncryptionDecryption
     {
@@ -154,3 +153,7 @@ public static class EncryptionDecryption
         }
     }
 ```
+
+The **EnvironmentVariable** which defines **EncryptionKey** can be changed. To do so right click on _Project API_ and then click on _Properties_, then go to _Debug_ section as shown below,
+
+![Security3](https://user-images.githubusercontent.com/80381121/133202362-6a6f8340-c20e-4db1-8212-1415a56af97c.png)
