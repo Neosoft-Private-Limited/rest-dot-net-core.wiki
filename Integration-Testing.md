@@ -54,9 +54,9 @@ CI Build Result,
 
 Here docker-compose will start a SQL Server container for us.
 
-![IntegrationTest(Build1)](https://user-images.githubusercontent.com/80381121/133205737-90bd2284-df6b-407e-bf32-c2aea93d4298.png)
+![IntegrationTest(Build1)](https://user-images.githubusercontent.com/80381121/133247975-a247154e-d47e-4e34-969b-64da2b1d042c.png)
 
 These are total integration test cases in project and the test result which is passed.
 
-![IntegrationTest(Build2)](https://user-images.githubusercontent.com/80381121/133205745-48380555-e98d-43cd-a36d-78cce9cb4023.png)
+![IntegrationTest(Build2)](https://user-images.githubusercontent.com/80381121/133247986-e957621b-d486-4a42-adec-9eaa69f4cdb1.png)
 
