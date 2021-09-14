@@ -46,7 +46,9 @@ CI Build Result,
 
 ![UnitTest7(CiBuild)](https://user-images.githubusercontent.com/80381121/132665200-f6575c58-bb9c-4619-bde2-0abf38d4276b.png)
 
-We have also integrated it with **sonarCloud**. Code coverage is 100% for this unit test case.
+We have also integrated it with **sonarCloud**. [Click here](https://sonarcloud.io/dashboard?id=NeoSOFT-Technologies_rest-dot-net-core)  to **sign-in(through github account credentials)** to sonarCloud and go to **Coverage**.
+
+Code coverage is 100% for this unit test case.
 
 ![UnitTest8(SonarCloudCode)](https://user-images.githubusercontent.com/80381121/132665221-d94930b4-989e-4d03-9fb5-0b49ed48d1a6.png)
 
