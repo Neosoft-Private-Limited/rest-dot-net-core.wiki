@@ -52,6 +52,11 @@ The **[Fact]** attribute will be green as test case is passed. **[Fact]** attrib
 
 CI Build Result,
 
-![IntegrationTest8(CiBuild)](https://user-images.githubusercontent.com/80381121/133094269-fbba8560-a6ee-402c-9403-713f08c79d59.png)
+Here docker-compose will start a SQL Server container for us.
 
-![IntegrationTest7(build)](https://user-images.githubusercontent.com/80381121/133089485-a4a1d9c8-f1a4-4cb0-b176-335038353d62.png)
+![IntegrationTest(Build1)](https://user-images.githubusercontent.com/80381121/133205737-90bd2284-df6b-407e-bf32-c2aea93d4298.png)
+
+These are total integration test cases in project and the test result which is passed.
+
+![IntegrationTest(Build2)](https://user-images.githubusercontent.com/80381121/133205745-48380555-e98d-43cd-a36d-78cce9cb4023.png)
+
