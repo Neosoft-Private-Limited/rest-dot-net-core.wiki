@@ -5,3 +5,7 @@ Right click on Test case application and click on **Run Tests** as shown below,
 Select Test in toolbar then select **Run All Tests** to run all test cases or **Test Explorer**.
 
 ![IntegrationTest2](https://user-images.githubusercontent.com/80381121/133066041-6c77d01d-7732-4278-943f-a0adc958e6fd.png)
+
+You
+
+![DevOpsTest](https://user-images.githubusercontent.com/80381121/133241274-16eb679d-7d5c-4d37-bf0c-974d6511f55b.png)
