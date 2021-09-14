@@ -46,10 +46,10 @@
 
 
  
-### DevOps
-* Running the Application Locally
-* Running the Tests Locally
-* Continuous Integration & Continuous Deployment
+### [DevOps](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/DevOps)
+* [Running the Application Locally]
+* [Running the Tests Locally]
+* [Continuous Integration & Continuous Deployment]
 
 
 
