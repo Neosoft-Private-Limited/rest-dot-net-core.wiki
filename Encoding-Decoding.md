@@ -19,6 +19,14 @@ Encryption needs a Key to encrypt data, but here, **_key is created and maintain
 * **Microsoft.AspNetCore.DataProtection.Abstractions** - it is the core namespace.
 * **Microsoft.AspNetCore.DataProtection.Extensions** - it is used to take advantages of additional APIs that which is not belong to core packages.
 
+### Use case of Encoding
+The goal is _not_ to keep information secret, but rather to ensure that it’s able to be properly consumed. If you want to transform data _temporarily_ then use encoding, e.g. encoding order or event Id, or viewing special characters on a web page.
+
+
+### Use case of Encryption
+The purpose of encryption is to transform data in order to keep it secret from others. If you want to transform data _permanently_ then use encryption, e.g. securely sending a password over the internet or storing it in database.
+
+
 ### Code Snippet
 
 We need to add **EncryptionDecryption** helper class in our project as below,
