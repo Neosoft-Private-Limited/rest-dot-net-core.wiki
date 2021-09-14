@@ -48,7 +48,13 @@ CI Build Result,
 
 We have also integrated it with **sonarCloud**. [Click here](https://sonarcloud.io/dashboard?id=NeoSOFT-Technologies_rest-dot-net-core)  to **sign-in(through github account credentials)** to sonarCloud and go to **Coverage**.
 
-Code coverage is 100% for this unit test case.
+![UnitTest9(SonarCloudPage)](https://user-images.githubusercontent.com/80381121/133204897-fe0226af-bc7d-40b0-a298-4a37682d3fb4.png)
+
+Then select particular test case as shown below,
+
+![UnitTest10(SonarCloudList)](https://user-images.githubusercontent.com/80381121/133204906-570ce667-0994-4ae8-bffd-5a861cf318db.png)
+
+It will show code coverage for that test case. Code coverage is 100% for this unit test case.
 
 ![UnitTest8(SonarCloudCode)](https://user-images.githubusercontent.com/80381121/132665221-d94930b4-989e-4d03-9fb5-0b49ed48d1a6.png)
 
