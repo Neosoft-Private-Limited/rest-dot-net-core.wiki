@@ -6,6 +6,6 @@ Select Test in toolbar then select **Run All Tests** to run all test cases or **
 
 ![IntegrationTest2](https://user-images.githubusercontent.com/80381121/133066041-6c77d01d-7732-4278-943f-a0adc958e6fd.png)
 
-You
+To run **All Test Cases** or **Individual Test Case**, use top left corner icons. Or you can also select a particular test case and **Run** or **Debug** it as shown below,
 
 ![DevOpsTest](https://user-images.githubusercontent.com/80381121/133241274-16eb679d-7d5c-4d37-bf0c-974d6511f55b.png)
