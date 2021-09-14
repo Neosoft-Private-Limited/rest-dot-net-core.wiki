@@ -1,1 +1,7 @@
-Running the Tests Locally
+Right click on Test case application and click on **Run Tests** as shown below,
+
+![IntegrationTest1](https://user-images.githubusercontent.com/80381121/133065904-4a72785e-1755-4d62-aee9-1361d59db06a.png)
+
+Select Test in toolbar then select Run All Tests to run all test cases or Test Explorer.
+
+![IntegrationTest2](https://user-images.githubusercontent.com/80381121/133066041-6c77d01d-7732-4278-943f-a0adc958e6fd.png)
