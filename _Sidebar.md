@@ -48,7 +48,7 @@
 ### [DevOps](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/DevOps)
 * [Running the Application Locally](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/DevOps#Running-the-Application-Locally)
 * [Running the Tests Locally](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Running-the-Tests-Locally)
-* [Continuous Integration](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Continuous Integration)
+* [Continuous Integration](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Continuous-Integration)
 
 
 
