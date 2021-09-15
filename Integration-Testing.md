@@ -64,7 +64,7 @@ These are total integration test cases in project and the test result which is p
 
 Demo video to get the clear result view of above implemented module.
 
-[![DevOps](https://user-images.githubusercontent.com/80381121/133252159-0779c0c9-e78a-4326-bba4-4254a4b44121.png)](https://user-images.githubusercontent.com/80381121/133377797-d2c95245-d2c3-4e3d-ae9d-65dc77ea1b41.mp4)
+[![IntegrationTestThumbnail](https://user-images.githubusercontent.com/80381121/133378350-a688960f-cc2e-425e-90c0-35a9f9fd2701.png)](https://user-images.githubusercontent.com/80381121/133377797-d2c95245-d2c3-4e3d-ae9d-65dc77ea1b41.mp4)
 
 
 ### Reference Links 
