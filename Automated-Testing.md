@@ -3,8 +3,8 @@
 The test pyramid illustrates that you should have a few _UI tests_, many _Integration tests_, and even more _Unit tests_.
 
 * **UI Testing** — Tests that span the complete system of microservices and are usually implemented through the GUI.
-* **Integration Testing** — Tests that work against one, but only one, complete microservice.
-* **Unit Testing** — Tests that test one small piece of functionality in a microservice.
+* **Integration Testing** — These tests ensure that component interactions work as expected against external artifacts like databases and file system.
+* **Unit Testing** — These tests ensure that individual components of the application work as expected.
 
 ## Unit Testing 
 **Unit testing** plays a very important role in making the software more maintainable. Unit tests involve **_testing a part of an application in isolation from its infrastructure and dependencies_**. It tests one small piece of functionality in a microservice. The unit represents a unit of work – usually a single method in our code.
