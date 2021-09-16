@@ -5,6 +5,9 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 * Build
 * Sonar Cloud
 * Test(Integration)
+
+
+CD
 * Release
 * Deploy
 
