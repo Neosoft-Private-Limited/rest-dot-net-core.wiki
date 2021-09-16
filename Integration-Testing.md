@@ -20,6 +20,8 @@ We need to installthese packages from NuGet Package Manager,
 We need to download **Docker** platform to run the integartion test cases. [Click here](https://docs.docker.com/desktop/windows/install/) to download it.
 Docker is an open source _containerization_ platform. It enables developers to package applications into containers—standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment.
 
+![IntegrationTestWorkflow](https://user-images.githubusercontent.com/80381121/133588771-ce11a689-03fa-4aac-a4f0-98b9697bf771.png)
+
 ### Steps to run Test Cases
 
 We have a _docker-compose.yml_ file at the root of our repository which starts a SQL Server container for us. Now execute the below command at the root of repository,
