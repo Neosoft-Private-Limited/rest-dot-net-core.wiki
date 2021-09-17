@@ -3,7 +3,7 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 ### Stages of a CI pipeline
 * Check-in/Source Code
 * Build
-* Sonar Cloud
+* SonarQube
 * Test(Integration)
 
 
