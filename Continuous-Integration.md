@@ -7,6 +7,12 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 * Test(Integration)
 
 
+**SonarQube** is an Open Source tool for continuous inspection of code quality. SonarQube has a collection of rules to analyze source code at compile time to identify potential vulnerabilities, bugs, anti-patterns, refactoring and poor coding practices. 
+
+
+**Quality Gates** are the set of conditions a project must meet before it should be pushed to further environments. It is combination of various conditions, against which SonarQube server measures project quality thresholds. Quality Gates considers all of the quality metrics for a project and assigns a passed or failed designation for that project.
+
+
 CD
 * Release
 * Deploy
