@@ -6,6 +6,11 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 * SonarQube
 * Test(Integration)
 
+### CI Pipeline Workflow
+
+![CiPipelineWorkflow](https://user-images.githubusercontent.com/80381121/133959927-f5df7b57-d412-460e-8f76-13c41df6e15d.png)
+
+
 **Check-in/Source Code** - In the source stage, CI pipeline is triggered by a code repository. Any change in the program triggers a notification to the CI tool that runs an equivalent pipeline.
 
 **Build** - The stage where the application is compiled. This is the second stage of the CI/CD Pipeline in which you merge the source code and its dependencies. It is done mainly to build a runnable instance of software.
@@ -18,23 +23,4 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 **Test** - Test Stage includes the execution of automated tests to validate the correctness of code and the behaviour of the software. This stage prevents easily reproducible bugs from reaching the clients. 
 
 
-CD
-* Release
-* Deploy
 
-***
-
-Three Pipelines,
-1. Ci.yml
-1. Build.yml
-1. Integration
-
-
-* GIT Hub action
-* Code checkin 
-* Pull request
-* Work flow trigger
-* Reviewer ==> approval
-* Main Branch 
-* Work flow  
-![CiPipelineWorkflow](https://user-images.githubusercontent.com/80381121/133959927-f5df7b57-d412-460e-8f76-13c41df6e15d.png)
