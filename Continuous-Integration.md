@@ -41,6 +41,9 @@ These are the _All Workflows_,
 ![CI_QG](https://user-images.githubusercontent.com/80381121/133997917-f2c12cac-5c15-455b-b7ce-c7b70115aaaa.png)
 
 ### 5. **Docker-Compose**
+
+Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services.
+
 ### 6. **Test(Integration)**
 **Integration Test** - Test Stage includes the execution of integration tests to validate the correctness of code and the behaviour of the software. This stage prevents easily reproducible bugs from reaching the clients. 
 
