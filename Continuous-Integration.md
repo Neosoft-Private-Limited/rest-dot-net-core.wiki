@@ -1,6 +1,6 @@
 A **Continuous Integration(CI)** pipeline is a series of steps that must be performed in order to deliver a new version of software. **Continuous Integration** is a software development method where members of the team can integrate their work at least once a day. In this method, every integration is checked by an automated build to search the error.
 
-### Stages of a CI pipeline
+### Stages of a CI Pipeline
 * **Check-in/Source Code**
 * **Build and Unit Test**
 * **SonarQube**
