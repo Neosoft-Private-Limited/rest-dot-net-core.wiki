@@ -37,3 +37,4 @@ Three Pipelines,
 * Reviewer ==> approval
 * Main Branch 
 * Work flow  
+![CiPipelineWorkflow](https://user-images.githubusercontent.com/80381121/133959927-f5df7b57-d412-460e-8f76-13c41df6e15d.png)
