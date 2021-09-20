@@ -10,7 +10,7 @@
 ###  [Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Flow-of-Control)
 
 
-### [Web API Features](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/VSIX-Setup)
+### [Module/Feature](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/VSIX-Setup)
 *  [VSIX](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/VSIX-Setup)
 *  [Project Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup)
 *  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Database-Setup)
