@@ -24,7 +24,7 @@ These are the All Workflows,
 
 **SonarQube** is an Open Source tool for continuous inspection of code quality. SonarQube has a collection of rules to analyze source code at compile time to identify potential vulnerabilities, bugs, anti-patterns, refactoring and poor coding practices. 
 
-![CI_StagesSQ1](https://user-imag![CI_StagesSQ2](https://user-images.githubusercontent.com/80381121/133996725-158851f2-2f28-432a-b64f-aba3f1097ad8.png)
+![CI_StagesSQ1](https://user-images.githubusercontent.com/80381121/133997390-44b9611b-0a9a-4d0c-899c-a687fb329896.png)
 ![CI_StagesSQ2](https://user-images.githubusercontent.com/80381121/133996859-2263a56d-c863-4cd1-aa51-b96df9fb5282.png)
 
 
