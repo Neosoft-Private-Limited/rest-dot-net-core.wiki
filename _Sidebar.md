@@ -32,15 +32,6 @@
 *  [Integration Testing](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Integration-Testing)
 
 
-### Architectural principles
-* Separation of concerns
-* Encapsulation
-* Dependency inversion
-* Explicit dependencies
-* Single responsibility
-* Don't repeat yourself(DRY)
-* Persistence ignorance
-* Bounded contexts
 
 
 
