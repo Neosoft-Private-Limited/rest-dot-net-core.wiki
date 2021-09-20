@@ -42,7 +42,11 @@ These are the _All Workflows_,
 
 ### 5. **Docker-Compose**
 
-Compose is a tool for defining and running multi-container Docker applications. We have a docker-compose.yml file at the root of our repository which starts a SQL Server container for us. This builds, (re)creates, starts, and attaches to containers for a service.
+Compose is a tool for defining and running multi-container Docker applications. We have a docker-compose.yml file at the root of our repository which starts a SQL Server container for us. 
+```bash
+docker-compose up 
+```
+_This command builds, (re)creates, starts, and attaches to containers for a service_.
 
 ### 6. **Test(Integration)**
 **Integration Test** - Test Stage includes the execution of integration tests to validate the correctness of code and the behaviour of the software. This stage prevents easily reproducible bugs from reaching the clients. 
