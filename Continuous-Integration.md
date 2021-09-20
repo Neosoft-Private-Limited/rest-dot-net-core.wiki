@@ -10,13 +10,14 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 
 ![CiPipelineWorkflow](https://user-images.githubusercontent.com/80381121/133959927-f5df7b57-d412-460e-8f76-13c41df6e15d.png)
 
-### 1. ### **Check-in/Source Code**
+### 1. **Check-in/Source Code**
 **Check-in/Source Code** - In the source stage, CI pipeline is triggered by a code repository. Any change in the program triggers a notification to the CI tool that runs an equivalent pipeline.
 
 These are the _All Workflows_, 
 
 ![CI_Stages1](https://user-images.githubusercontent.com/80381121/133996661-96fff99a-559f-41c5-b818-8cf3aad49b2a.png)
-1. **Build and Unit Test**
+
+### 2. **Build and Unit Test**
 **Build** - The stage where the application is compiled. This is the second stage of the CI/CD Pipeline in which you merge the source code and its dependencies. It is done mainly to build a runnable instance of software.
 
 **Build running steps -**
