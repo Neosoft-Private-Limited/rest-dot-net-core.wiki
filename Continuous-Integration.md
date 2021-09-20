@@ -36,7 +36,7 @@ These are the _All Workflows_,
 **Sonar Scan running steps -** 
 ![CI_StagesSQ1](https://user-images.githubusercontent.com/80381121/133997390-44b9611b-0a9a-4d0c-899c-a687fb329896.png)
 
-**SonarScan Passed Result - **
+**SonarScan Passed Result -**
 ![CI_StagesSQ2](https://user-images.githubusercontent.com/80381121/133996859-2263a56d-c863-4cd1-aa51-b96df9fb5282.png)
 
 
@@ -46,9 +46,7 @@ These are the _All Workflows_,
 
 **Integration Test** - Test Stage includes the execution of integration tests to validate the correctness of code and the behaviour of the software. This stage prevents easily reproducible bugs from reaching the clients. 
 
-**Integration Test running steps - **
-![CI_StagesCQ1](https://user-images.githubusercontent.com/80381121/133996687-9571b6c8-eeae-4f96-a555-c4929cc98515.png)
-
+**Integration Test running steps -**
 
 ![CI_StagesIT1](https://user-images.githubusercontent.com/80381121/133996709-d31491e2-5d4f-458e-9487-fd36f258572d.png)
 
@@ -56,4 +54,4 @@ These are total integration test cases in project and the test result which is p
 
 ![IntegrationTest(Build2)](https://user-images.githubusercontent.com/80381121/133247986-e957621b-d486-4a42-adec-9eaa69f4cdb1.png)
 
-
+![CI_StagesCQ1](https://user-images.githubusercontent.com/80381121/133996687-9571b6c8-eeae-4f96-a555-c4929cc98515.png)
