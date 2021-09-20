@@ -13,9 +13,19 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 
 **Check-in/Source Code** - In the source stage, CI pipeline is triggered by a code repository. Any change in the program triggers a notification to the CI tool that runs an equivalent pipeline.
 
+These are the All Workflows, 
+
+![CI_Stages1](https://user-images.githubusercontent.com/80381121/133996661-96fff99a-559f-41c5-b818-8cf3aad49b2a.png)
+
 **Build** - The stage where the application is compiled. This is the second stage of the CI/CD Pipeline in which you merge the source code and its dependencies. It is done mainly to build a runnable instance of software.
 
+![CI_StagesBuild1](https://user-images.githubusercontent.com/80381121/133996677-8789a6b7-8926-4bb8-9d19-ef043dd221c3.png)
+![CI_StagesBuild2](https://user-images.githubusercontent.com/80381121/133996681-9fe5cfaf-c5c5-4459-9207-595c5c96019d.png)
+
 **SonarQube** is an Open Source tool for continuous inspection of code quality. SonarQube has a collection of rules to analyze source code at compile time to identify potential vulnerabilities, bugs, anti-patterns, refactoring and poor coding practices. 
+
+![CI_StagesSQ1](https://user-imag![CI_StagesSQ2](https://user-images.githubusercontent.com/80381121/133996725-158851f2-2f28-432a-b64f-aba3f1097ad8.png)
+![CI_StagesSQ2](https://user-images.githubusercontent.com/80381121/133996859-2263a56d-c863-4cd1-aa51-b96df9fb5282.png)
 
 
 **Quality Gates** are the set of conditions a project must meet before it should be pushed to further environments. It is combination of various conditions, against which SonarQube server measures project quality thresholds. Quality Gates considers all of the quality metrics for a project and assigns a passed or failed designation for that project.
@@ -23,11 +33,7 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 **Test** - Test Stage includes the execution of automated tests to validate the correctness of code and the behaviour of the software. This stage prevents easily reproducible bugs from reaching the clients. 
 
 
-![CI_Stages1](https://user-images.githubusercontent.com/80381121/133996661-96fff99a-559f-41c5-b818-8cf3aad49b2a.png)
-![CI_StagesBuild1](https://user-images.githubusercontent.com/80381121/133996677-8789a6b7-8926-4bb8-9d19-ef043dd221c3.png)
-![CI_StagesBuild2](https://user-images.githubusercontent.com/80381121/133996681-9fe5cfaf-c5c5-4459-9207-595c5c96019d.png)
 ![CI_StagesCQ1](https://user-images.githubusercontent.com/80381121/133996687-9571b6c8-eeae-4f96-a555-c4929cc98515.png)
 ![CI_StagesIT1](https://user-images.githubusercontent.com/80381121/133996709-d31491e2-5d4f-458e-9487-fd36f258572d.png)
-![CI_StagesSQ1](https://user-imag![CI_StagesSQ2](https://user-images.githubusercontent.com/80381121/133996725-158851f2-2f28-432a-b64f-aba3f1097ad8.png)
-![CI_StagesSQ2](https://user-images.githubusercontent.com/80381121/133996859-2263a56d-c863-4cd1-aa51-b96df9fb5282.png)
+
 
