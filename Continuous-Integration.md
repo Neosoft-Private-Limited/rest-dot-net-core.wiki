@@ -53,7 +53,7 @@ docker-compose up
 ```
 _This command builds, (re)creates, starts, and attaches to containers for a service_.
 
-### 6. **Test(Integration)**
+### 6. **Integration Test**
 **Integration Test** - Test Stage includes the execution of integration tests to validate the correctness of code and the behaviour of the software. This stage prevents easily reproducible bugs from reaching the clients. 
 
 **Integration Test running steps -**
