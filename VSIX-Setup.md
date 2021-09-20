@@ -2,6 +2,8 @@
 
 You can download **_Neosoft Clean Architecture_** extension either from [this link](https://marketplace.visualstudio.com/) or [click here](https://marketplace.visualstudio.com/) to get extension folder.
 
+[NeoCTWizard.zip](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7196013/NeoCTWizard.zip)
+
 ### Demo
 
 Demo video to get the clear result view of above implemented module.
