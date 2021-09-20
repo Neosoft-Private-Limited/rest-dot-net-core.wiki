@@ -8,7 +8,7 @@ A **Continuous Integration(CI)** pipeline is a series of steps that must be perf
 
 ### CI Pipeline Workflow
 
-![CiPipelineWorkflow](https://user-images.githubusercontent.com/80381121/133959927-f5df7b57-d412-460e-8f76-13c41df6e15d.png)
+![CiPipelineUpdated](https://user-images.githubusercontent.com/80381121/134003217-4461220f-56ee-4549-82e2-c65b88f93b87.png)
 
 ### 1. **Check-in/Source Code**
 **Check-in/Source Code** - In the source stage, CI pipeline is triggered by a code repository. Any change in the program triggers a notification to the CI tool that runs an equivalent pipeline.
