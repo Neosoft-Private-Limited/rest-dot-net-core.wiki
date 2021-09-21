@@ -16,6 +16,11 @@ Now, we are going to introduce the refresh token to our authentication workflow:
 8. Steps 3 through 7 keeps on repeating until the refresh token expires.
 9. Once the refresh token expires, the client needs to authenticate with the authentication server once again and the flow repeats from step 1.
 
+
+### NuGet Packages
+
+We need to install **Microsoft.AspNetCore.Authentication.JwtBearer** and **System.IdentityModel.Tokens.Jwt** packages from NuGet Package Manager.
+
 ### Code Snippet
 
 First create a model class for _RefreshToken_ at location Infrastructure/ProjetName.Identity/Models to create a RefreshToken Table in database as below,
