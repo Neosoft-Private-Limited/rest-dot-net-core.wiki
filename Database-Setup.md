@@ -1,6 +1,16 @@
 
 ### Description
 
+First of all we need to add Connection Strings in **secrets.json** file. For that right click on _Project API_ and go to **Manage User Secrets** and add the connectionStrings as given below,
+
+```bash
+"ConnectionStrings": {
+	"ApplicationConnectionString": "Server=DESKTOP-EMQ1HS5\\SQLEXPRESS;Database=Demo.ApplicationDb;Trusted_Connection=True;", //Server=ServerName;Database=CT.ApplicationDb;Trusted_Connection=True;
+	"IdentityConnectionString": "Server=DESKTOP-EMQ1HS5\\SQLEXPRESS;Database=Demo.IdentityDb;Trusted_Connection=True;", //ServerServerName;Database=CT.IdentityDb;Trusted_Connection=True;
+	"HealthCheckConnectionString": "Server=DESKTOP-EMQ1HS5\\SQLEXPRESS;Database=Demo.HealtchCheckDb;Trusted_Connection=True;", //Server=ServerName;Database=CT.HealtchCheckDb;Trusted_Connection=True;
+}
+```
+
 Run below commands in Package manager console,
 
 To add migration and update database for _Persistance_ layer,
