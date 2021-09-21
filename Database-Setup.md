@@ -11,6 +11,9 @@ First of all we need to add Connection Strings in **secrets.json** file. For tha
 }
 ```
 
+**NOTE :** _Change the Server Name with your Server Name. Also you can change the default Database name._
+
+
 Run below commands in Package manager console,
 
 To add migration and update database for _Persistance_ layer,
