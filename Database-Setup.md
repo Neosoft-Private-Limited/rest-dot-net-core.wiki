@@ -22,13 +22,9 @@ To update database for _Identity_ layer,
 To update database for _Persistance_ layer,
 * **update-database -Context ApplicationDbContext**
 
-
 ### Demo
 
 Demo video to get the clear result view of above implemented module.
 
 [![Database setup](https://user-images.githubusercontent.com/80381121/131612349-fd6d0ed9-d381-4517-99b3-ec6130923091.png)](https://user-images.githubusercontent.com/80381121/134120429-24dffb45-1ab5-4a25-b831-77f5763d58da.mp4)
 
-
-### Reference Links 
-***
