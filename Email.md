@@ -163,6 +163,3 @@ Demo video to get the clear result view of above implemented module.
 
 [![Email](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/80381121/131332892-e4e1637f-8bdf-4f2e-945b-a7344025791e.mp4)
 
-
-### Reference Links 
-***
