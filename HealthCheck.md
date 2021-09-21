@@ -108,6 +108,3 @@ app.UseEndpoints(endpoints =>
 Demo video to get the clear result view of above implemented module.
 [![HealthCheck](https://user-images.githubusercontent.com/80381121/131614116-278b0caa-e280-4fe8-a274-e4c96ef2d69f.png)](https://user-images.githubusercontent.com/80381121/131440657-c25ab68a-22eb-40d3-9759-d1cdc2234da0.mp4)
 
-
-### Reference Links 
-***
