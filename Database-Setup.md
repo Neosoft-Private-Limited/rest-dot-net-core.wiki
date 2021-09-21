@@ -1,7 +1,7 @@
 
 ### Description
 
-First of all we need to add Connection Strings in **secrets.json** file. For that right click on _Project API_ and go to **Manage User Secrets** and add the connectionStrings as given below,
+First of all we need to add _Connection Strings_ in **secrets.json** file. For that right click on _Project API_ and go to **Manage User Secrets** and add the _ConnectionStrings_ as given below,
 
 ```bash
 "ConnectionStrings": {
