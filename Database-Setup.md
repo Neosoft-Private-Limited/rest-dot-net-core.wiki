@@ -16,11 +16,15 @@ First of all we need to add _Connection Strings_ in **secrets.json** file. For t
 
 Run below commands in Package manager console,
 
-To update database for _Identity_ layer,
-* **update-database -Context IdentityDbContext**
+* To update database for _Identity_ layer,
+```bash
+update-database -Context IdentityDbContext
+```
 
-To update database for _Persistance_ layer,
-* **update-database -Context ApplicationDbContext**
+* To update database for _Persistance_ layer,
+```bash
+update-database -Context ApplicationDbContext
+```
 
 ### Demo
 
