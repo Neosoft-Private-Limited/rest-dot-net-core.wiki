@@ -227,6 +227,3 @@ Demo video to get the clear result view of above implemented module.
 
 [![Authentication](https://user-images.githubusercontent.com/80381121/131614682-2d5ffdac-995c-492b-9ac0-be1383eef142.png)](https://user-images.githubusercontent.com/80381121/131446207-fefd32a4-a444-4098-8ac4-115f932a692f.mp4)
 
-
-### Reference Links 
-***
