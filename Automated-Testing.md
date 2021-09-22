@@ -11,11 +11,12 @@ The test pyramid illustrates that you should have a few **_UI tests_**, many **_
 
 **Unit Testing** involves testing of small piece of functionality in a microservices. For eg. we have a **_CreateCategory_** method in our _Category_ controller and for that we have written **_Handle_EmptyCategory_AddedToCategoriesRepo_** and **_Handle_CategoryLength_GreaterThan_10_AddedToCategoryRepository_** unit test cases to validate if category name is empty or its length is more than 10 respectively.
 
-img 
+![TestCase2](https://user-images.githubusercontent.com/80381121/134328869-f4b21b78-4ae7-4897-877a-ce86f3a89e12.png)
+
 
 **Integration testing** sits in the middle of the automated test pyramid and ensures individual modules and components in our code can be successfully connected to produce the expected behavior. For the same **_CreateCategory_** method in our _Category_ controller we have written single integration test case named **_Post_Category_ReturnsSuccessResult_**, which tests the end-to-end functionality.
 
-img
+![TestCase3](https://user-images.githubusercontent.com/80381121/134328873-cb892629-49bd-4026-a9fc-fe34d8b664ac.png)
 
 ## Unit Testing 
 **Unit testing** plays a very important role in making the software more maintainable. Unit tests involve **_testing a part of an application in isolation from its infrastructure and dependencies_**. It tests one small piece of functionality in a microservice. The unit represents a unit of work – usually a single method in our code.
