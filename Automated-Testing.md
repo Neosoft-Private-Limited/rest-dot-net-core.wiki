@@ -13,7 +13,7 @@ The test pyramid illustrates that you should have a few **_UI tests_**, many **_
 
 img 
 
-**Integration testing** sits in the middle of the automated test pyramid and ensures individual modules and components in our code can be successfully connected to produce the expected behavior. For the same **_CreateCategory_** method in our _Category_ controller we have written single integration test case which tests the end-to-end functionality.
+**Integration testing** sits in the middle of the automated test pyramid and ensures individual modules and components in our code can be successfully connected to produce the expected behavior. For the same **_CreateCategory_** method in our _Category_ controller we have written single integration test case named **_Post_Category_ReturnsSuccessResult_**, which tests the end-to-end functionality.
 
 img
 
