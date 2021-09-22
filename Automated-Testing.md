@@ -1,3 +1,5 @@
+Controllers are a central part of any ASP.NET Core API service. As such, we should have confidence they behave as intended for our application. Automated tests can provide us with this confidence and can detect errors before they reach production.
+
 ![TestCase1](https://user-images.githubusercontent.com/80381121/132640329-39cd1c6b-7e9a-4408-acbe-5c787e4e6239.png)
 
 The test pyramid illustrates that you should have a few _UI tests_, many _Integration tests_, and even more _Unit tests_.
