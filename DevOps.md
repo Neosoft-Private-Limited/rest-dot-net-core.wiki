@@ -1,4 +1,4 @@
-### Running the Application Locally
+## Running the Application Locally
 
 
 ### Description
