@@ -12,6 +12,8 @@ The **Secret Manager tool** stores _sensitive data (DB passwords, API Keys, and 
 
 First of all we need to add _Connection Strings_ in **secrets.json** file. For that right click on _Project API_ and go to **Manage User Secrets** and add the _ConnectionStrings_ as given below,
 
+![DB_SetupSecret](https://user-images.githubusercontent.com/80381121/134319610-546835cd-4e9b-403f-a0e1-75ea00eba477.png)
+
 ```bash
 "ConnectionStrings": {
 	"ApplicationConnectionString": "Server=DESKTOP-EMQ1HS5\\SQLEXPRESS;Database=Demo.ApplicationDb;Trusted_Connection=True;", //Server=ServerName;Database=CT.ApplicationDb;Trusted_Connection=True;
