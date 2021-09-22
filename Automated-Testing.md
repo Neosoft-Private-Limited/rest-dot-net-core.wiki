@@ -4,7 +4,7 @@ Controllers are a central part of any ASP.NET Core API service. As such, we shou
 
 The test pyramid illustrates that you should have a few **_UI tests_**, many **_Integration tests_**, and even more **_Unit tests_**.
 
-* **UI Testing** — These tests ensure that proper testing coverage for business logic, corner cases and component interactions with unit and integration tests
+* **UI Testing** — These tests ensure that proper testing coverage for business logic, corner cases and component interactions with unit and integration tests.
 * **Integration Testing** — These tests ensure that component interactions work as expected against external artifacts like databases and file system.
 * **Unit Testing** — These tests ensure that individual components of the application work as expected.
 
