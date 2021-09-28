@@ -1,6 +1,6 @@
 ### Description
 
-You can download **_Neosoft Clean Architecture_** extension either from [this link](https://marketplace.visualstudio.com/) or [NeoCTWizard.zip](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7244086/NeoCTWizard.1.zip)) to get extension file.
+You can download **_Neosoft Clean Architecture_** extension either from [this link](https://marketplace.visualstudio.com/) or [NeoCTWizard.zip](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7244086/NeoCTWizard.1.zip) to get extension file.
 
 [NeoCTWizard.zip](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7196013/NeoCTWizard.zip)
 
