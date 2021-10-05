@@ -52,7 +52,7 @@ public class Response<T>
 ```
 The **Response** class is of a generic type, meaning any kind of data can be passed along with it. _Data_ property will hold the actual data returned from the server. _Message_ contains any Exceptions or Info message in string type. And finally there is a boolean that denotes if the request is a _success_. 
 
-As mentioned earlier, let’s also create a custom exception. Create a new class and name it _ExceptionHandlerMiddleware.cs_ inside the Middleware folder of API as below,
+As mentioned earlier, let’s also create a Global Exception Handling Middleware. Create a new class and name it _ExceptionHandlerMiddleware.cs_ inside the Middleware folder of API as below,
 
 ```bash
 public class ExceptionHandlerMiddleware
