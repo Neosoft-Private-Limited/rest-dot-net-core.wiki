@@ -9,11 +9,15 @@ The benefit of implementing global exception handling is that you need to implem
 
 So, we need to configure _UseCustomExceptionHandler_ inside configure() of Startup.cs file.
 
+![Exception1](https://user-images.githubusercontent.com/80381121/136019424-1cef9c6c-db06-41cc-a76d-2f8317c31e03.png)
+
 ```bash
 app.UseCustomExceptionHandler();
 ```
 
 This will create a **_MiddlewareExtensions_** file inside the _Middlerware_ folder of API as below,
+
+![Exception2](https://user-images.githubusercontent.com/80381121/136019429-12b9d07b-694d-491b-bb70-0b8f1f419224.png)
 
 ```bash
 public static class MiddlewareExtensions
@@ -25,7 +29,7 @@ public static class MiddlewareExtensions
     }
 ```
 
-Create a class **Response** to send uniform responses no matter what kind of requests it gets hit with. This make the work easier for whoever is consuming the API.
+Create a class **Response** inside _Responses_ folder of _Application_ to send uniform responses no matter what kind of requests it gets hit with. This make the work easier for whoever is consuming the API.
 
 ```bash
 public class Response<T>
@@ -136,3 +140,4 @@ public class ExceptionHandlerMiddleware
         }
     }
 ```
+
