@@ -54,6 +54,10 @@ public static class UserCreator
     }
 ```
 
+The controller actions are secured with JWT using the **[Authorize]** attribute. In this scenario we likely need to do some additional validation of the user to ensure we have the right user for specific operations. 
+
+To set up up Role specific restrictions we can use the Roles parameter as shown below,
+
 ```bash
         [Authorize(Roles = "Administrator")]
         [HttpGet("all", Name = "GetAllCategories")]
