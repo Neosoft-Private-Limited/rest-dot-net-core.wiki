@@ -25,6 +25,34 @@ public static class MiddlewareExtensions
     }
 ```
 
+Create a class **Response** to send uniform responses no matter what kind of requests it gets hit with. This make the work easier for whoever is consuming the API.
+
+```bash
+public class Response<T>
+    {
+        public Response()
+        {
+        }
+        public Response(T data, string message = null)
+        {
+            Succeeded = true;
+            Message = message;
+            Data = data;
+        }
+        public Response(string message)
+        {
+            Succeeded = false;
+            Message = message;
+        }
+        public bool Succeeded { get; set; }
+        public string Message { get; set; }
+        public List<string> Errors { get; set; }
+        public T Data { get; set; }
+    }
+```
+The **Response** class is of a generic type, meaning any kind of data can be passed along with it. _Data_ property will hold the actual data returned from the server. _Message_ contains any Exceptions or Info message in string type. And finally there is a boolean that denotes if the request is a _success_. 
+
+As mentioned earlier, let’s also create a custom exception. Create a new class and name it _ExceptionHandlerMiddleware.cs_ inside the Middleware folder of API as below,
 
 ```bash
 public class ExceptionHandlerMiddleware
