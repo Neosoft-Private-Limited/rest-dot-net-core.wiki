@@ -9,3 +9,69 @@ So, a roles-based authorization attribute (like **[Authorize(Roles = "Administra
 
 ### Code Snippet
 
+```bash
+public class RoleConfiguration : IEntityTypeConfiguration<IdentityRole>
+    {
+        public void Configure(EntityTypeBuilder<IdentityRole> builder)
+        {
+            builder.HasData(
+                new IdentityRole
+                {
+                    Name = "Viewer",
+                    NormalizedName = "VIEWER"
+                },
+                new IdentityRole
+                {
+                    Name = "Administrator",
+                    NormalizedName = "ADMINISTRATOR"
+                }
+            );
+        }
+    }
+```
+
+```bash
+public static class UserCreator
+    {
+        public static async Task SeedAsync(UserManager<ApplicationUser> userManager)
+        {
+            var applicationUser = new ApplicationUser
+            {
+                FirstName = "John",
+                LastName = "Smith",
+                UserName = "johnsmith",
+                Email = "john@test.com",
+                EmailConfirmed = true
+            };
+
+            var user = await userManager.FindByEmailAsync(applicationUser.Email);
+            if (user == null)
+            {
+                await userManager.CreateAsync(applicationUser, "User123!@#");
+                await userManager.AddToRoleAsync(applicationUser, "Administrator");
+            }
+        }
+    }
+```
+
+```bash
+        [Authorize(Roles = "Administrator")]
+        [HttpGet("all", Name = "GetAllCategories")]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        public async Task<ActionResult> GetAllCategories()
+        {
+            _logger.LogInformation("GetAllCategories Initiated");
+            var dtos = await _mediator.Send(new GetCategoriesListQuery());
+            _logger.LogInformation("GetAllCategories Completed");
+            return Ok(dtos);
+        }
+```
+
+
+
+***
+
+
+```bash
+code
+```
