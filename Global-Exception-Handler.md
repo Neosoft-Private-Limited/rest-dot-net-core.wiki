@@ -141,3 +141,6 @@ public class ExceptionHandlerMiddleware
     }
 ```
 
+With that done, let’s run the application and throw the Exception in the Get method of the default controller and see how the error get’s displayed on Swagger.
+
+![Exception3](https://user-images.githubusercontent.com/80381121/136020988-cf147adb-a524-4577-ac89-1ce42ac10e51.png)
