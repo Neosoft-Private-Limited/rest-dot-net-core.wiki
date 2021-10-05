@@ -15,7 +15,7 @@ So, we need to configure _UseCustomExceptionHandler_ inside configure() of Start
 app.UseCustomExceptionHandler();
 ```
 
-This will create a **_MiddlewareExtensions_** file inside the _Middlerware_ folder of API as below,
+Now create a **_MiddlewareExtensions_** file inside the _Middlerware_ folder of API as below,
 
 ![Exception2](https://user-images.githubusercontent.com/80381121/136019429-12b9d07b-694d-491b-bb70-0b8f1f419224.png)
 
