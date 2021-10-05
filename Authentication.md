@@ -1,7 +1,9 @@
 
 ### Description
 **Authentication** is the process of validating user credentials and authorization is the process of checking privileges for a user to access specific modules in an application.
-A simple example of authentication is entering a username and password when you log in to any website. These credentials are verified from the database or any other alternative, if it exists then the user is a valid candidate for the next Process-Authorization.
+
+A _simple example of authentication_ is entering a username and password when you log in to any website. These credentials are verified from the database or any other alternative, if it exists then the user is a valid candidate for the next Process-Authorization.
+
 We have used **JWT(JSON Web Token)** Authentication. JWT is an open standard used for securely transmitting information between parties as a JSON object. JSON Web Tokens are very useful for various scenarios like authorization purposes or Information exchange using digitally signed key-value pairs.
 
 
