@@ -4,4 +4,4 @@
 
 We have used **JWT(JSON Web Token) Role-based Authorization**. Authorizing based on roles is available out-of-the-box with ASP.NET Identity. As long as the bearer token used for authentication contains a roles element, ASP.NET Core’s JWT bearer authentication middleware will use that data to populate roles for the user.
 
-So, a roles-based authorization attribute (like **_[Authorize(Roles = "Administrator")]_** to limit access to admins) can be added to APIs and work immediately.
+So, a roles-based authorization attribute (like **[Authorize(Roles = "Administrator")]** to limit access to admins) can be added to APIs and work immediately.
