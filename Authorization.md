@@ -59,16 +59,16 @@ The controller actions are secured with JWT using the **[Authorize]** attribute.
 To set up up Role specific restrictions we can use the Roles parameter as shown below,
 
 ```bash
-        [Authorize(Roles = "Administrator")]
-        [HttpGet("all", Name = "GetAllCategories")]
-        [ProducesResponseType(StatusCodes.Status200OK)]
-        public async Task<ActionResult> GetAllCategories()
-        {
-            _logger.LogInformation("GetAllCategories Initiated");
-            var dtos = await _mediator.Send(new GetCategoriesListQuery());
-            _logger.LogInformation("GetAllCategories Completed");
-            return Ok(dtos);
-        }
+[Authorize(Roles = "Administrator")]
+[HttpGet("all", Name = "GetAllCategories")]
+[ProducesResponseType(StatusCodes.Status200OK)]
+public async Task<ActionResult> GetAllCategories()
+{
+   _logger.LogInformation("GetAllCategories Initiated");
+   var dtos = await _mediator.Send(new GetCategoriesListQuery());
+   _logger.LogInformation("GetAllCategories Completed");
+   return Ok(dtos);
+}
 ```
 
 
