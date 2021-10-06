@@ -10,6 +10,8 @@ We have stored all error messages in database and retrieving it whenever require
 
 ### Code Snippet
 
+We have to create a entity class named **Message** inside Entities folder of Domain layer as shown below,
+
 ```bash
 public class Message
     {
@@ -28,14 +30,45 @@ public class Message
     }
 ```
 
+Now, we have to add table name in the GloboTicketDbContext file Persistance layer. Add following line of code there.
 
 ```bash
-
+public DbSet<Message> Messages { get; set; }
 ```
 
+Also add we have added three static rows for Messages table as shown below,
 
 ```bash
-code
+modelBuilder.Entity<Message>()
+                .Property(s => s.Type)
+                .HasConversion<string>();
+
+            modelBuilder.Entity<Message>().HasData(new Message
+            {
+                MessageId = Guid.Parse("{253C75D5-32AF-4DBF-AB63-1AF449BDE7BD}"),
+                Code = "1",
+                MessageContent = "{PropertyName} is required.",
+                Language = "en",
+                Type = Message.MessageType.Error
+            });
+
+            modelBuilder.Entity<Message>().HasData(new Message
+            {
+                MessageId = Guid.Parse("{ED0CC6B6-11F4-4512-A441-625941917502}"),
+                Code = "2",
+                MessageContent = "{PropertyName} must not exceed {MaxLength} characters.",
+                Language = "en",
+                Type = Message.MessageType.Error
+            });
+
+            modelBuilder.Entity<Message>().HasData(new Message
+            {
+                MessageId = Guid.Parse("{FAFE649A-3E2A-4153-8FD8-9DCD0B87E6D8}"),
+                Code = "3",
+                MessageContent = "An event with the same name and date already exists.",
+                Language = "en",
+                Type = Message.MessageType.Error
+            });
 ```
 
 ```bash
