@@ -30,7 +30,7 @@ public class Message
     }
 ```
 
-Now, we have to add table name in the GloboTicketDbContext file Persistance layer. Add following line of code there.
+Now, we have to add table name in the GloboTicketDbContext file Persistence layer. Add following line of code there.
 
 ```bash
 public DbSet<Message> Messages { get; set; }
@@ -69,6 +69,50 @@ modelBuilder.Entity<Message>()
                 Language = "en",
                 Type = Message.MessageType.Error
             });
+```
+Update database command : update-database -Context ApplicationDbContext 
+
+Now, create a authentication service interface named **IMessageRepository** inside Contracts folder of Application layer and implement that interface in **MessageRepository** inside Repositories folder of Persistence layer service class as below,
+
+```bash
+public interface IMessageRepository : IAsyncRepository<Message>
+    {
+        public Task<Message> GetMessage(string Code, string Lang);
+    }
+```
+
+```bash
+public class MessageRepository : BaseRepository<Message>, IMessageRepository
+    {
+        private readonly string cacheKey = $"{typeof(Message)}";
+        private readonly ILogger _logger;
+        private readonly ICacheService _cacheService;
+        public MessageRepository(GloboTicketDbContext dbContext, ILogger<Message> logger, ICacheService cacheService) : base(dbContext, logger)
+        {
+            _logger = logger;
+            _cacheService = cacheService;
+        }
+
+        public async Task<Message> GetMessage(string Code, string Lang)
+        {
+            _logger.LogInformation("GetAllNotifications Initiated");
+            if (!_cacheService.TryGet(cacheKey, out IReadOnlyList<Message> cachedList))
+            {
+                cachedList = await _dbContext.Set<Message>().ToListAsync();
+                _cacheService.Set(cacheKey, cachedList);
+            }
+            _logger.LogInformation("GetAllNotifications Completed");
+            return cachedList.FirstOrDefault(x => x.Code == Code && x.Language == Lang);
+        }
+    }
+```
+
+```bash
+code
+```
+
+```bash
+code
 ```
 
 ```bash
