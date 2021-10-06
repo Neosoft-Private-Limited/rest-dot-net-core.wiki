@@ -62,6 +62,8 @@ The controller actions are secured with JWT using the **[Authorize]** attribute.
 
 To set up up Role specific restrictions we can use the Roles parameter as shown below,
 
+![Authorization2](https://user-images.githubusercontent.com/80381121/136156153-9b4e5d0b-1d45-4ceb-889e-42f2c14963f9.png)
+
 ```bash
 [Authorize(Roles = "Administrator")]
 [HttpGet("all", Name = "GetAllCategories")]
