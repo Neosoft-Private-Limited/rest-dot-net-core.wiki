@@ -106,6 +106,15 @@ public class MessageRepository : BaseRepository<Message>, IMessageRepository
         }
     }
 ```
+We need to add **ApplicationConstants** helper class inside Helper folder of Application layer as shown below,
+
+```bash
+public static class ApplicationConstants
+    {
+        public const string LANG_ENG = "en";
+        public const string LANG_AR = "ar";
+    }
+```
 
 We have used this MessageRepository inside the **CreateCategoryCommandValidator** command of Category as shown below,
 
@@ -127,11 +136,9 @@ public class CreateCategoryCommandValidator: AbstractValidator<CreateCategoryCom
         {
             return _messageRepository.GetMessage(Code, Lang).Result.MessageContent.ToString();
         }
-    }```
-
-```bash
-code
+    }
 ```
+
 
 ```bash
 code
