@@ -32,6 +32,8 @@ public class RoleConfiguration : IEntityTypeConfiguration<IdentityRole>
     }
 ```
 
+First user data in UserCreator class in Seed folder of Identity layer. 
+
 ```bash
 public static class UserCreator
     {
