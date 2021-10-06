@@ -9,6 +9,8 @@ So, a roles-based authorization attribute (like **[Authorize(Roles = "Administra
 
 ### Code Snippet
 
+First of all, we have created a class named **RoleConfiguration.cs** in Configurations folder of Identity layer. It defines two user's role named **Viewer** and **Administrator** as shown below,
+
 ```bash
 public class RoleConfiguration : IEntityTypeConfiguration<IdentityRole>
     {
