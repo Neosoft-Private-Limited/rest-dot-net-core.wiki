@@ -107,9 +107,27 @@ public class MessageRepository : BaseRepository<Message>, IMessageRepository
     }
 ```
 
+We have used this MessageRepository inside the **CreateCategoryCommandValidator** command of Category as shown below,
+
 ```bash
-code
-```
+public class CreateCategoryCommandValidator: AbstractValidator<CreateCategoryCommand>
+    {
+        private readonly IMessageRepository _messageRepository;
+        public CreateCategoryCommandValidator(IMessageRepository messageRepository)
+        {
+            _messageRepository = messageRepository;
+
+            RuleFor(p => p.Name)
+                .NotEmpty().WithMessage(GetMessage("1", ApplicationConstants.LANG_ENG))
+                .NotNull()
+                .MaximumLength(10).WithMessage(GetMessage("2", ApplicationConstants.LANG_ENG));
+        }
+
+        private string GetMessage(string Code, string Lang)
+        {
+            return _messageRepository.GetMessage(Code, Lang).Result.MessageContent.ToString();
+        }
+    }```
 
 ```bash
 code
