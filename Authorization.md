@@ -66,15 +66,6 @@ To set up up Role specific restrictions we can use the Roles parameter as shown 
 
 ```bash
 [Authorize(Roles = "Administrator")]
-[HttpGet("all", Name = "GetAllCategories")]
-[ProducesResponseType(StatusCodes.Status200OK)]
-public async Task<ActionResult> GetAllCategories()
-{
-   _logger.LogInformation("GetAllCategories Initiated");
-   var dtos = await _mediator.Send(new GetCategoriesListQuery());
-   _logger.LogInformation("GetAllCategories Completed");
-   return Ok(dtos);
-}
 ```
 
 To enable the Authorization on our project we need to add the code snippet below in our **Startup.cs** under configure method.
