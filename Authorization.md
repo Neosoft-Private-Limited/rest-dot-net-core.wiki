@@ -78,9 +78,4 @@ public async Task<ActionResult> GetAllCategories()
 To enable the Authorization on our project we need to add the code snippet below in our **Startup.cs** under configure method.
 
 ![Authorization1](https://user-images.githubusercontent.com/80381121/136145231-c8ff5628-0b75-4cf3-bfb8-cbcff794dceb.png)
-***
 
-
-```bash
-code
-```
