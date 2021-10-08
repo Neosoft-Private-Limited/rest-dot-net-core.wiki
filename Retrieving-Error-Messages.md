@@ -70,7 +70,6 @@ modelBuilder.Entity<Message>()
                 Type = Message.MessageType.Error
             });
 ```
-Update database command : update-database -Context ApplicationDbContext 
 
 Now, create an interface named **IMessageRepository** inside Contracts folder of Application layer and implement that interface in **MessageRepository** inside Repositories folder of Persistence layer service class as below,
 
