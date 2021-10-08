@@ -106,6 +106,11 @@ public class MessageRepository : BaseRepository<Message>, IMessageRepository
         }
     }
 ```
+
+We have **localization** support in our application to serve people from any culture who use any language.
+
+**Localization** is the process to transalate the content to fulfil the demands of a particular culture / language. This does not limit to just transalting the texts, but also numbers, date and time formats, currency , symbols and so on.
+
 We need to add **ApplicationConstants** helper class inside Helper folder of Application layer as shown below,
 
 ```bash
@@ -115,6 +120,9 @@ public static class ApplicationConstants
         public const string LANG_AR = "ar";
     }
 ```
+
+Here we have support for _English_ and _Arabic_ languages.
+
 
 We have used this MessageRepository inside the **CreateCategoryCommandValidator** command of Category as shown below,
 
