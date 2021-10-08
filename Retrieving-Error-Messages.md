@@ -145,8 +145,3 @@ public class CreateCategoryCommandValidator: AbstractValidator<CreateCategoryCom
         }
     }
 ```
-
-
-```bash
-code
-```
