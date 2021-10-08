@@ -36,7 +36,7 @@ Now, we have to add table name in the GloboTicketDbContext file Persistence laye
 public DbSet<Message> Messages { get; set; }
 ```
 
-Also add we have added three static rows for Messages table as shown below,
+Also we have added three static rows for Messages table as shown below,
 
 ```bash
 modelBuilder.Entity<Message>()
@@ -94,13 +94,13 @@ public class MessageRepository : BaseRepository<Message>, IMessageRepository
 
         public async Task<Message> GetMessage(string Code, string Lang)
         {
-            _logger.LogInformation("GetAllNotifications Initiated");
+            _logger.LogInformation("GetMessage Initiated");
             if (!_cacheService.TryGet(cacheKey, out IReadOnlyList<Message> cachedList))
             {
                 cachedList = await _dbContext.Set<Message>().ToListAsync();
                 _cacheService.Set(cacheKey, cachedList);
             }
-            _logger.LogInformation("GetAllNotifications Completed");
+            _logger.LogInformation("GetMessage Completed");
             return cachedList.FirstOrDefault(x => x.Code == Code && x.Language == Lang);
         }
     }
