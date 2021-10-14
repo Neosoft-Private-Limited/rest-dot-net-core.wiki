@@ -30,6 +30,9 @@
 ### [Environment Configurations](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Environment-Configurations)
 
 
+### [Caching Mechanism](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Caching-Mechanism)
+
+
 ### [Retrieving Error Messages](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Retrieving-Error-Messages)
 *  [Retrieving Error Messages from database](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Retrieving-Error-Messages)
 *  [Retrieving Error Messages from resource file](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Retrieving-Error-Messages)
