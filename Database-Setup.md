@@ -31,12 +31,12 @@ First of all we need to add _Connection Strings_ in **secrets.json** file. For t
 
 Run below commands in Package manager console,
 
-* To update database for _Identity_ layer,
+* To update database for _Identity_ layer set _Default project_ as **GloboTicket.TicketManagement.Identity**,
 ```bash
 update-database -Context IdentityDbContext
 ```
 
-* To update database for _Persistance_ layer,
+* To update database for _Persistance_ layer set _Default project_ as **GloboTicket.TicketManagement.Persistance**,
 ```bash
 update-database -Context ApplicationDbContext
 ```
