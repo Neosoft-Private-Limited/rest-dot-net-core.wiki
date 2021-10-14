@@ -61,3 +61,34 @@ public class MemoryCacheService : ICacheService
     }
 ```
 
+We will use this caching policy to store all categories name so for that we have **CategoryRepository** which holds the implementation of the In-Memory cache as shown below,
+
+```bash
+public class CategoryRepository : BaseRepository<Category>, ICategoryRepository
+    {
+
+        private readonly ILogger _logger;
+        private readonly string cacheKey = $"{typeof(Category)}";
+        private readonly ICacheService _cacheService;
+        public CategoryRepository(GloboTicketDbContext dbContext, ILogger<Category> logger, ICacheService cacheService) : base(dbContext, logger)
+        {
+            _logger = logger;
+            _cacheService = cacheService;
+        }
+
+        public async Task<IReadOnlyList<Category>> GetAllCategories()
+        {
+            _logger.LogInformation("GetAllCategories Initiated");
+            if (!_cacheService.TryGet(cacheKey, out IReadOnlyList<Category> cachedList))
+            {
+                cachedList = await _dbContext.Set<Category>().ToListAsync();
+                _cacheService.Set(cacheKey, cachedList);
+            }
+            _logger.LogInformation("GetAllCategories Completed");
+            return cachedList;
+        }
+    
+    }
+```
+
+
