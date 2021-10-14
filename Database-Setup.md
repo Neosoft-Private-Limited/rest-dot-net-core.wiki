@@ -15,10 +15,14 @@ First of all we need to add _Connection Strings_ in **secrets.json** file. For t
 ![DB_SetupSecret](https://user-images.githubusercontent.com/80381121/134319610-546835cd-4e9b-403f-a0e1-75ea00eba477.png)
 
 ```bash
-"ConnectionStrings": {
-	"ApplicationConnectionString": "Server=DESKTOP-EMQ1HS5\\SQLEXPRESS;Database=Demo.ApplicationDb;Trusted_Connection=True;", //Server=ServerName;Database=CT.ApplicationDb;Trusted_Connection=True;
-	"IdentityConnectionString": "Server=DESKTOP-EMQ1HS5\\SQLEXPRESS;Database=Demo.IdentityDb;Trusted_Connection=True;", //ServerServerName;Database=CT.IdentityDb;Trusted_Connection=True;
-	"HealthCheckConnectionString": "Server=DESKTOP-EMQ1HS5\\SQLEXPRESS;Database=Demo.HealtchCheckDb;Trusted_Connection=True;", //Server=ServerName;Database=CT.HealtchCheckDb;Trusted_Connection=True;
+{
+	"ConnectionStrings": {
+		"GloboTicketTicketManagementConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=GloboTicketTicketManagementDb2;Trusted_Connection=True;",
+		"GloboTicketIdentityConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=GloboTicketIdentityDb;Trusted_Connection=True;",
+		"GloboTicketHealthCheckConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=HealtchCheck;Trusted_Connection=True;",
+		"TenantDbConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=TenantDb;Trusted_Connection=True;",
+		"KeyValue": "MAKV2SPBNI99212"
+	}
 }
 ```
 
