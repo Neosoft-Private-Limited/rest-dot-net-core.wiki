@@ -1,6 +1,6 @@
 ### Description
 
-Caching refers to the process of storing frequently used data so that those data can be served much faster for any future requests. So we take the most frequently used data and copy it into temporary storage so that it can be accessed much faster in future calls from the client. Caching significantly improves the performance of an application, reducing the complexity to generate content.
+**Caching** refers to the process of storing frequently used data so that those data can be served much faster for any future requests. So we take the most frequently used data and copy it into temporary storage so that it can be accessed much faster in future calls from the client. Caching significantly improves the performance of an application, reducing the complexity to generate content.
 
 ### In-memory caching
 An in-memory cache is stored in the memory of a single server hosting the application. Basically, the data is cached within the application. This is the easiest way to drastically improve application performance.
@@ -125,14 +125,14 @@ The method named **GetAllCategories()** sets data in the cache.
 
 With that done, let’s run the application and make request for GetAllCategories and see the results of this API endpoints.
 
-The first API call which takes 2084 ms.
+The first API call which takes **2084 ms**.
 
 ![Caching2](https://user-images.githubusercontent.com/80381121/137329931-1363adad-40fa-4e51-bd26-85a5fe4a4823.png)
 
-Now, theoretically, in the first call, we are directly calling the database, which may be slow depending on the traffic, connection status, size of the response, and so on. We have configured our API to parallelly store these records to the cache as well.
+Now, theoretically, in the first call, we are _directly calling the database_, which may be slow depending on the traffic, connection status, size of the response, and so on. We have configured our API to parallelly store these records to the cache as well.
 So in the second call, the response is expected at much more better time.
 
-As you can see the second API call takes only 36 ms.
+As you can see the second API call takes only **36 ms**.
 
 ![Caching3](https://user-images.githubusercontent.com/80381121/137329951-20afe6f4-4366-43cb-8adb-a0aa3047abf4.png)
 
