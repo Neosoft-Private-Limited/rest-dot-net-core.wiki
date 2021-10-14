@@ -61,6 +61,15 @@ public class MemoryCacheService : ICacheService
     }
 ```
 
+The above code snippet has consumed some methods of InMemory cache service for reading and writing the data in the cache.
+* **TryGet**
+ The TryGet() method returns a boolean value indicating whether the item was found or not. The actual item can be pulled out using an output parameter. If TryGet() returns false, Set() is used to add that entry. 
+* **Set**
+This method writes data in the cache. This method has three options - Cache Key name, data which is to be cached, and expiration option respectively.
+* **Remove**
+This method removes the data in the cache.
+
+
 We will use this caching policy to store all categories name so for that we have **CategoryRepository** which holds the implementation of the In-Memory cache as shown below,
 
 ```bash
@@ -91,4 +100,5 @@ public class CategoryRepository : BaseRepository<Category>, ICategoryRepository
     }
 ```
 
+The method named **GetAllCategories()** sets data in the cache. 
 
