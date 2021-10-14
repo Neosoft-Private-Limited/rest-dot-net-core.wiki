@@ -72,6 +72,8 @@ This method removes the data in the cache.
 
 The In-Memory caching is a service called by dependency injection in the application, so we register it in the ConfigureServices method of **InfrastructureServiceRegistration** class, as per the following code snippet.
 
+![Caching1](https://user-images.githubusercontent.com/80381121/137326830-46fc972d-f18a-444d-9a25-298d8e70b5af.png)
+
 ```bash
 public static class InfrastructureServiceRegistration
     {
