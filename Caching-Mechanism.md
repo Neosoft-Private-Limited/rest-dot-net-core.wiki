@@ -2,7 +2,7 @@
 
 **Caching** refers to the process of storing frequently used data so that those data can be served much faster for any future requests. So we take the most frequently used data and copy it into temporary storage so that it can be accessed much faster in future calls from the client. Caching significantly improves the performance of an application, reducing the complexity to generate content.
 
-![Caching4](https://user-images.githubusercontent.com/80381121/137333169-b3005322-b702-418f-9735-a477c4d26636.PNG)
+![Caching4](https://user-images.githubusercontent.com/80381121/137333952-c518003d-6b39-4a1a-8f80-bc7e5787b1c0.PNG)
 
 
 ### In-memory caching
