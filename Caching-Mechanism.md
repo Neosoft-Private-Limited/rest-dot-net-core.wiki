@@ -70,6 +70,25 @@ This method writes data in the cache. This method has three options - Cache Key 
 This method removes the data in the cache.
 
 
+The In-Memory caching is a service called by dependency injection in the application, so we register it in the ConfigureServices method of **InfrastructureServiceRegistration** class, as per the following code snippet.
+
+```bash
+public static class InfrastructureServiceRegistration
+    {
+        public static IServiceCollection AddInfrastructureServices(this IServiceCollection services, IConfiguration configuration)
+        {
+            services.Configure<EmailSettings>(configuration.GetSection("EmailSettings"));
+            services.AddTransient<ICsvExporter, CsvExporter>();
+            services.AddTransient<IEmailService, EmailService>();
+            services.Configure<CacheConfiguration>(configuration.GetSection("CacheConfiguration"));
+            services.AddMemoryCache();
+            services.AddTransient<ICacheService, MemoryCacheService>();
+            return services;
+        }
+    }
+```
+
+
 We will use this caching policy to store all categories name so for that we have **CategoryRepository** which holds the implementation of the In-Memory cache as shown below,
 
 ```bash
@@ -101,4 +120,5 @@ public class CategoryRepository : BaseRepository<Category>, ICategoryRepository
 ```
 
 The method named **GetAllCategories()** sets data in the cache. 
+
 
