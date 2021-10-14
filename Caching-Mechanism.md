@@ -123,4 +123,12 @@ public class CategoryRepository : BaseRepository<Category>, ICategoryRepository
 
 The method named **GetAllCategories()** sets data in the cache. 
 
+With that done, let’s run the application and make request for GetAllCategories and see the results of this API endpoints.
+
+The first API call which takes 2084 ms.
+
+Now, theoretically, in the first call, we are directly calling the database, which may be slow depending on the traffic, connection status, size of the response, and so on. We have configured our API to parallelly store these records to the cache as well.
+So in the second call, the response is expected at much more better time.
+
+As you can see the second API call takes only 36 ms.
 
