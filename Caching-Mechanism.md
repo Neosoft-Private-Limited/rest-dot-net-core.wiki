@@ -127,8 +127,12 @@ With that done, let’s run the application and make request for GetAllCategorie
 
 The first API call which takes 2084 ms.
 
+![Caching2](https://user-images.githubusercontent.com/80381121/137329931-1363adad-40fa-4e51-bd26-85a5fe4a4823.png)
+
 Now, theoretically, in the first call, we are directly calling the database, which may be slow depending on the traffic, connection status, size of the response, and so on. We have configured our API to parallelly store these records to the cache as well.
 So in the second call, the response is expected at much more better time.
 
 As you can see the second API call takes only 36 ms.
+
+![Caching3](https://user-images.githubusercontent.com/80381121/137329951-20afe6f4-4366-43cb-8adb-a0aa3047abf4.png)
 
