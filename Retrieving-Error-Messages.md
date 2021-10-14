@@ -192,3 +192,6 @@ public class CreateCategoryCommandValidator: AbstractValidator<CreateCategoryCom
         }
     }
 ```
+
+
+![ErrorMsg1](https://user-images.githubusercontent.com/80381121/137261713-fd4ac37a-f823-4de6-a2ad-738f25cef0c3.png)
