@@ -29,6 +29,10 @@ These are the _All Workflows_,
 
 ![CI_StagesBuild2](https://user-images.githubusercontent.com/80381121/133996681-9fe5cfaf-c5c5-4459-9207-595c5c96019d.png)
 
+**CI Build result** shows the number of unit test cases in project, 
+
+![UnitTest7(CiBuild)](https://user-images.githubusercontent.com/80381121/132665200-f6575c58-bb9c-4619-bde2-0abf38d4276b.png)
+
 ### 3. **SonarQube Analysis**
 **SonarQube** is an Open Source tool for continuous inspection of code quality. SonarQube has a collection of rules to analyze source code at compile time to identify potential vulnerabilities, bugs, anti-patterns, refactoring and poor coding practices. 
 
