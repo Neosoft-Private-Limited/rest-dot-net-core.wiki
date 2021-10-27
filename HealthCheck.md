@@ -51,7 +51,7 @@ HealthChecks UI offers several storage providers, available as different nuget p
 
 ### Code Snippet
 
-We need to write extension service class code for *AddHealthcheckExtensionService* as below,
+We need to write extension service class code for *AddHealthcheckExtensionService* inside Extensions folder of API as below,
 
 ```bash
 public static class HealthcheckExtensionRegistration
