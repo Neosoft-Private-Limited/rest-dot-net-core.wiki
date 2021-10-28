@@ -154,7 +154,7 @@ public class AuthenticationService : IAuthenticationService
 ```
 
 
-We need to write extension service class code for _IdentityServiceExtensions_ as below,
+We need to write extension service class code for _IdentityServiceExtensions_ inside Identity layer of Infrastructure folder as below,
 
 ```bash
 public static class IdentityServiceExtensions
