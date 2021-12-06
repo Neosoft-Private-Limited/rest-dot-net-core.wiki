@@ -32,7 +32,7 @@ Run below commands in Package manager console,
 
 * To update database for _Identity_ layer set _Default project_ as **GloboTicket.TicketManagement.Identity**,
 ```bash
-update-database -Context GloboTicketIdentiyDbContext
+update-database -Context GloboTicketIdentityDbContext
 ```
 
 * To update database for _Persistance_ layer set _Default project_ as **GloboTicket.TicketManagement.Persistance**,
