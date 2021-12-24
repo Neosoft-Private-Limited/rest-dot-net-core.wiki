@@ -52,5 +52,5 @@ You can create **_clean architecture project with MySQL database_** either by us
 
 ### Integration Test Result
 
-![IntegrationTestCase](https://user-images.githubusercontent.com/87525401/147362122-bd750987-80f6-4584-8bed-ec6585a445a3.jpeg)
+![IntegrationMysql](https://user-images.githubusercontent.com/87525401/147362561-5bb1ad55-1a9e-4acd-9b0b-f064bef56646.jpeg)
  
