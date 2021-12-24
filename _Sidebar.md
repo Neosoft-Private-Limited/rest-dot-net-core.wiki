@@ -31,7 +31,7 @@
 ### [Databases](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/MSSQL)
 * [MSSQL](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/MSSQL)
 * [MySQL]()
-* [Postgres Sql]()
+* [Postgres Sql](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/PostgreSql)
 
 ### [Environment Configurations](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Environment-Configurations)
 
