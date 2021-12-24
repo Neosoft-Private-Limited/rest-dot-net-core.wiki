@@ -32,7 +32,3 @@ There are four steps involved in the gRPC workflows. Here are they -
 2. Generation of gRPC code: Using the .proto file, gRPC special compilers generate the working code with the required classes and methods for the appropriate target language.
 3. Implementation of server: Taking the preferred programming language of the user, the server-side code will be implemented.
 4. Creation of client stub that is used to call the services.
-
-```bash
-code
-```
