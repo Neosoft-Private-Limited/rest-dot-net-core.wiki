@@ -21,7 +21,7 @@ Protobuf also has it owns mechanisms, unlike a usual REST API that just sends ov
 * The Greeter service defines a SayHello call.
 * SayHello sends a HelloRequest message and receives a HelloReply message:
 
-```bash
+```c#
 syntax = "proto3";
 
 option csharp_namespace = "GrpcGreeter";
