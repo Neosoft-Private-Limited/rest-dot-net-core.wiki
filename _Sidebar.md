@@ -37,7 +37,7 @@
 *  [Retrieving Error Messages from database](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Retrieving-Error-Messages)
 *  [Retrieving Error Messages from resource file](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Retrieving-Error-Messages)
 
-### [GRPC](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/GRPC)
+### [GRPC](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/GRPC-INTRODUCTION)
 
 
 
