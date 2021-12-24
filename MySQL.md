@@ -16,7 +16,7 @@ You can create **_clean architecture project with MySQL database_** either by us
 
   ![Give Project Name](https://user-images.githubusercontent.com/92291258/147340550-c0aee501-920d-44b8-b835-97de73c246c1.PNG)
 
-* Now select MySQL database from database provider dropdown and click **create**
+* Now select **MySQL** database from database provider dropdown and click **create**
 
   ![Select database](https://user-images.githubusercontent.com/92291258/147340568-1095b98d-aa45-4742-86f4-d777f900cbac.PNG)
 
