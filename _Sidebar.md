@@ -44,6 +44,7 @@
 *  [Retrieving Error Messages from resource file](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Retrieving-Error-Messages)
 
 ### [GRPC](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/GRPC-INTRODUCTION)
+* [gRPC Setup]()
 
 
 
