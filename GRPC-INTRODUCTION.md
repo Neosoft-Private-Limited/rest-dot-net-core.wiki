@@ -32,3 +32,25 @@ There are four steps involved in the gRPC workflows. Here are they -
 2. Generation of gRPC code: Using the .proto file, gRPC special compilers generate the working code with the required classes and methods for the appropriate target language.
 3. Implementation of server: Taking the preferred programming language of the user, the server-side code will be implemented.
 4. Creation of client stub that is used to call the services.
+
+`syntax = "proto3";`
+
+`option csharp_namespace = "GrpcGreeter";`
+
+`package greet;`
+
+`// The greeting service definition.`
+`service Greeter {`
+  `// Sends a greeting`
+  `rpc SayHello (HelloRequest) returns (HelloReply);`
+`}`
+
+`// The request message containing the user's name.`
+`message HelloRequest {`
+  `string name = 1;`
+`}`
+
+`// The response message containing the greetings.`
+`message HelloReply {`
+  `string message = 1;`
+`}`
