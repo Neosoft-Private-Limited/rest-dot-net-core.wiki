@@ -29,16 +29,25 @@ Your Project is created Successfully.
 
 The changes are reflected in the following file.
 
-* HealthcheckExtension.cs
+* **HealthcheckExtension.cs**
 
-* IdentityServiceExtension.cs 
+![HealthCheck](https://user-images.githubusercontent.com/87525401/147347060-ee6cd47f-736a-4b5b-b9f6-f0d81e9d462c.PNG)
 
-    Respective Migration files are also created
-
-* PersistenceServiceRegistration.cs
+* **IdentityServiceExtension.cs**
 
     Respective Migration files are also created
 
-* DbFixture
+![Identity](https://user-images.githubusercontent.com/87525401/147345514-e52292f9-af8c-4e21-ae77-8087cc088a4e.PNG)
+
+* **PersistenceServiceRegistration.cs**
+
+    Respective Migration files are also created
+
+![Persistence](https://user-images.githubusercontent.com/87525401/147345572-37d0d1fd-9c7f-4d41-a32c-aac0bf17742e.PNG)
+
+* **DbFixture**
+
+![IntegrationTest](https://user-images.githubusercontent.com/87525401/147347070-3f6e8618-873b-4c0e-9e45-d11d10c604d5.PNG)
+
 
 
