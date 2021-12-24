@@ -24,4 +24,5 @@ BloomRPC aims to provide the simplest and most efficient developer experience fo
 
 # Demo:
 
-![service](https://user-images.githubusercontent.com/42858836/147355542-ed2207c0-e0fa-491f-90b1-5883eca565ab.png)(https://user-images.githubusercontent.com/42858836/147355227-b28d540b-a777-4c50-812d-4fe397532a22.mp4)
+[
+![service](https://user-images.githubusercontent.com/42858836/147358556-fd106fd3-3512-4b98-9d20-c7fdd0b444db.png)](https://user-images.githubusercontent.com/42858836/147355227-b28d540b-a777-4c50-812d-4fe397532a22.mp4)
