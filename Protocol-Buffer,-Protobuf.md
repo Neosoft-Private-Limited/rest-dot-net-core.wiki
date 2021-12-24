@@ -46,4 +46,5 @@ message HelloReply {
 ```
 
 # Demo:
-[![proto](https://user-images.githubusercontent.com/42858836/147355563-280744ed-dcf1-4062-8ac9-5073cf254a60.png)](https://user-images.githubusercontent.com/42858836/147355200-d5f4dc1a-9375-4b4f-89ef-54abdec0fb45.mp4)
+[![proto](https://user-images.githubusercontent.com/42858836/147358576-589eb856-f146-4dfc-aa72-0a20d44f14cf.png)
+](https://user-images.githubusercontent.com/42858836/147355200-d5f4dc1a-9375-4b4f-89ef-54abdec0fb45.mp4)
