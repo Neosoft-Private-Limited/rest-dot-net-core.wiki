@@ -19,3 +19,8 @@ gRPC supports code-generation for many of the most popular programming languages
 * Tooling available for many languages to generate strongly-typed servers and clients.
 * Supports client, server, and bi-directional streaming calls.
 * Reduced network usage with Protobuf binary serialization.
+
+# These benefits make gRPC ideal for:
+* Lightweight microservices where efficiency is critical.
+* Polyglot systems where multiple languages are required for development.
+* Point-to-point real-time services that need to handle streaming requests or responses.
