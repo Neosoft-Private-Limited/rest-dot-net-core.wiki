@@ -12,6 +12,7 @@ gRPC uses HTTP/2 under the covers as its transfer protocol and makes use of the 
 gRPC uses Protocol Buffers (Protobuf), Google’s mature open source mechanism for serializing structured data (although it can be used with other data formats such as JSON). Since HTTP/2 relies on the transferred data being binary encoded protobuf plays a very important role for gRPC.
 
 gRPC supports code-generation for many of the most popular programming languages. This can be done as we can easily define services using Protobuf and generate client-side and server-side code based on that definition. In microservices, we may have one service written in Java (the server) and the other one in Python (the client), with gRPC’s code generation we can define our service in Protobuf and generate the stub for both Python and Java easily and we do not have to worry about the contract and the communication between the two application, we can just make use of the generated code and access the methods on server-side as if it was a method defined in client’s codebase. This feature makes gRPC a great option to consider for microservices architecture where polyglot architectures are usually chosen.
+
 ![grpc](https://user-images.githubusercontent.com/42858836/147329770-eaad63c8-f8c4-43f2-94e7-98d1a4a2a8cc.png)
 # The main benefits of gRPC are:
 * Modern, high-performance, lightweight RPC framework.
