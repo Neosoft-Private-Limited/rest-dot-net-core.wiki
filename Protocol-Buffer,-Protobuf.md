@@ -5,7 +5,7 @@ Protocol Buffers offer typed variables where JSON does not, this simply helps pr
 
 Protocol Buffers represent data in the binary format while JSON is a text-based format. This means compromising on human-readability for the sake of better encoding/decoding performance. Since the payload takes much less space in binary format this also helps with the bandwidth. 
 
-```bash
+```c#
 message Person {
     required string name = 1;
     required int32 id = 2;
