@@ -32,3 +32,8 @@ There are four steps involved in the gRPC workflows. Here are they -
 2. Generation of gRPC code: Using the .proto file, gRPC special compilers generate the working code with the required classes and methods for the appropriate target language.
 3. Implementation of server: Taking the preferred programming language of the user, the server-side code will be implemented.
 4. Creation of client stub that is used to call the services.
+
+# Protobuff
+gRPC uses a contract-first approach to API development. Protocol buffers (protobuf) are used as the Interface Definition Language (IDL) by default. The *.proto file contains:
+* The definition of the gRPC service.
+* The messages sent between clients and servers.
