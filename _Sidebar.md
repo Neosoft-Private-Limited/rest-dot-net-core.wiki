@@ -45,7 +45,7 @@
 
 ### [GRPC](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/GRPC-INTRODUCTION)
 * [gRPC Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/gRPC-Setup)
-* [Protocol Buffer](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Protocol-Buffer,-Protobuf)
+* [Protocol Buffer](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Protocol-Buffer%20(Protobuf))
 * [Services](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Services)
 * [Client consuming server in grpc](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Client-Consuming-Grpc-Server)
 
