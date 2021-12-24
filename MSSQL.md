@@ -47,3 +47,6 @@ The changes are reflected in the following files-
 
   ![apiIntegrationtest(DbFixture)](https://user-images.githubusercontent.com/92291258/147346587-130c5444-c4e1-484c-adad-245278edb621.png)
 
+### HealthCheckUI
+
+  ![HealthCheckUI1](https://user-images.githubusercontent.com/80381121/147356687-2e4e1985-00fe-4764-9389-20bc4d96cadd.png)
