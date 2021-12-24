@@ -42,7 +42,7 @@ You can create **_clean architecture project with MySQL database_** either by us
 
   ![persistanceServiceRegistration](https://user-images.githubusercontent.com/92291258/147344017-34775351-2269-414c-840f-44a31064b10f.png)
 
-* **ApiIntegrationTest**
+* **DbFixture**
 
   ![apiIntegrationTest](https://user-images.githubusercontent.com/92291258/147344018-f3eab5e4-5259-4c49-ba14-942dd04c6cd2.png)
 
