@@ -18,3 +18,7 @@ public class GreeterService : Greeter.GreeterBase
     }
 }
 ```
+
+# Demo:
+
+(https://user-images.githubusercontent.com/42858836/147355227-b28d540b-a777-4c50-812d-4fe397532a22.mp4)
