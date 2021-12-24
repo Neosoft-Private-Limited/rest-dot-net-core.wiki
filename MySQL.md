@@ -1,7 +1,7 @@
 ### Description
 You can create **_clean architecture project with MySQL database_** either by using CLI or Visual Studio 2022
 #### By Using CLI
-* In the command prompt head over to the folder where you want to create project and enter the following command => ```dotnet new neotech-ca -db MySQL```
+* In the command prompt head over to the folder where you want to create project and enter the following command => **```dotnet new neotech-ca -db MySQL```**
 
   ![Create command With MySQL](https://user-images.githubusercontent.com/92291258/147340240-86849092-f585-4266-80e5-3ada133cb3a0.png)
 
@@ -46,5 +46,8 @@ You can create **_clean architecture project with MySQL database_** either by us
 
   ![apiIntegrationTest](https://user-images.githubusercontent.com/92291258/147344018-f3eab5e4-5259-4c49-ba14-942dd04c6cd2.png)
 
+### HealthCheckUI
+
+  ![HealthCheckUI](https://user-images.githubusercontent.com/80381121/147356686-eba2d105-7287-4062-bacc-bed1f732a6cc.jpeg)
 
  
