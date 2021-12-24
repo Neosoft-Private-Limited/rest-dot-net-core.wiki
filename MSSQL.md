@@ -50,3 +50,8 @@ The changes are reflected in the following files-
 ### HealthCheckUI
 
   ![HealthCheckUI1](https://user-images.githubusercontent.com/80381121/147356687-2e4e1985-00fe-4764-9389-20bc4d96cadd.png)
+
+### Integration Test Case Result
+
+  ![IntegrationTestCase](https://user-images.githubusercontent.com/87525401/147362122-bd750987-80f6-4584-8bed-ec6585a445a3.jpeg)
+
