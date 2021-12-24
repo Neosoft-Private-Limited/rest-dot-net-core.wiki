@@ -50,4 +50,7 @@ You can create **_clean architecture project with MySQL database_** either by us
 
   ![HealthCheckUI](https://user-images.githubusercontent.com/80381121/147356686-eba2d105-7287-4062-bacc-bed1f732a6cc.jpeg)
 
+### Integration Test Result
+
+![IntegrationTestCase](https://user-images.githubusercontent.com/87525401/147362122-bd750987-80f6-4584-8bed-ec6585a445a3.jpeg)
  
