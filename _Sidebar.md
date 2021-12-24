@@ -45,7 +45,7 @@
 
 ### [GRPC](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/GRPC-INTRODUCTION)
 * [gRPC Setup]()
-* [Protobuff]()
+* [Protocol Buffer]()
 * [Services]()
 
 
