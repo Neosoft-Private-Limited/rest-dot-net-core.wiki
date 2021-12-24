@@ -18,6 +18,9 @@ public class GreeterService : Greeter.GreeterBase
     }
 }
 ```
+#BloomRPC
+
+BloomRPC aims to provide the simplest and most efficient developer experience for exploring and querying your GRPC services. Install the client, select your protobuf files and start making requests! No extra steps or configuration needed.
 
 # Demo:
 
