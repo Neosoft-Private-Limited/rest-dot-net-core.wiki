@@ -33,3 +33,6 @@ There are four steps involved in the gRPC workflows. Here are they -
 3. Implementation of server: Taking the preferred programming language of the user, the server-side code will be implemented.
 4. Creation of client stub that is used to call the services.
 
+```bash
+code
+```
