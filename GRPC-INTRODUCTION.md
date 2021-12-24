@@ -24,3 +24,10 @@ gRPC supports code-generation for many of the most popular programming languages
 * Lightweight microservices where efficiency is critical.
 * Polyglot systems where multiple languages are required for development.
 * Point-to-point real-time services that need to handle streaming requests or responses.
+
+#GRPC WORKFLOWS
+There are four steps involved in the gRPC workflows. Here are they -
+1. Definition of the service contract: In the first step, the communicating service has to be set up with the basic input parameters and return types which can be utilized to call remotely.
+2. Generation of gRPC code: Using the .proto file, gRPC special compilers generate the working code with the required classes and methods for the appropriate target language.
+3. Implementation of server: Taking the preferred programming language of the user, the server-side code will be implemented.
+4. Creation of client stub that is used to call the services.
