@@ -2,10 +2,19 @@
 
 You can create the **_Clean Architecture Project with PostgreSql Database_** either by CLI or by Visual Studio 2022
 
+First we need to install **_clean architecture template_** using CLI and the command for the same is 
+
+    dotnet new --install Neosoft.Technologies.Templates::1.1.0
+
+![templateInstall](https://user-images.githubusercontent.com/92291258/147443335-59652d3f-de28-4f62-81a4-4370b69d804e.png)
+
+  The template is successfully installed.
+
 #### CLI
 * Step 1:- Open the PowerShell in the folder where you need to create the project.
-* Step 2:- Write this command:
-  ``` dotnet new neotech-ca -db PGSQL ```
+* Step 2:- Write this command:- 
+
+   **```dotnet new neotech-ca -db PGSQL```**
 
 
 ![PS](https://user-images.githubusercontent.com/87525401/147341020-a180bb8a-8b9c-4b9f-aafd-d8dc312c7be2.PNG)
