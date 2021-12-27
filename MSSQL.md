@@ -1,6 +1,12 @@
 ### Description
 You can create clean architecture project with **_MSSQL_** database either by using CLI or Visual Studio 2022
 
+First We need to install **_clean architecture template_** using CLI and the command for the same is => **```dotnet new --install Neosoft.Technologies.Templates::1.1.0```**
+
+  ![templateInstall](https://user-images.githubusercontent.com/92291258/147443335-59652d3f-de28-4f62-81a4-4370b69d804e.png)
+
+  The template is successfully installed.
+
 #### By using CLI
 * In the command prompt head over to the folder where you want to create project and enter the following command => ```dotnet new neotech-ca -db MSSQL```
 
