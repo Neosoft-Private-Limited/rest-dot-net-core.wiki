@@ -5,14 +5,10 @@ First We need to install **_clean architecture template_** using CLI and the com
 
      dotnet new --install Neosoft.Technologies.Templates::1.1.3
 
-  ![templateInstall](https://user-images.githubusercontent.com/92291258/147443335-59652d3f-de28-4f62-81a4-4370b69d804e.png)
-
   The template is successfully installed.
 
 #### Creating project using CLI
 * In the command prompt head over to the folder where you want to create project and enter the following command => ```dotnet new neotech-ca -db MSSQL -com GRPC```
-
-  ![CreateProject](https://user-images.githubusercontent.com/92291258/147346578-50362851-5545-4b1f-a002-114a0e851f24.png)
   
   Your project is created successfully.
 
