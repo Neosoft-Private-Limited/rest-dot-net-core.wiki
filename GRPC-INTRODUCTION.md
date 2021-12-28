@@ -26,6 +26,19 @@ gRPC supports code-generation for many of the most popular programming languages
 * Polyglot systems where multiple languages are required for development.
 * Point-to-point real-time services that need to handle streaming requests or responses.
 
+
+# REST API vs gRPC API
+|REST    | gRPC |
+|--------|------|
+|1. REST is the most popular architectural style for building APIs, particularly for web-based applications and microservices-based infrastructures.| 1.  gRPC is an open-source RPC architecture designed by Google to achieve high-speed communication between microservices.  Message transmission can be 7 to 10 times faster. |
+|2. REST API can receive and return messages written in a variety of formats, the most common format used is JSON.|2. gRPC uses the Protobuf (protocol buffers) messaging format, which is a highly-packed, highly-efficient messaging format for serializing structured data.|
+|3. It uses HTTP 1.1 protocol.|3. It uses HTTP 2 protocol.|
+|4. It uses Native Protoc Compiler for code generation.|4. It uses Native Protoc Compiler for code generation.|
+|5. It handles only Client-Requests.|5. It handles Unary Client-Request or Bidirectional/Streaming.|
+|6. Implementation time could be approx. 20 minutes.| 6. Implementation time could be approx. 1 hour.|
+
+
+
 # GRPC WORKFLOWS
 There are four steps involved in the gRPC workflows. Here are they -
 1. Definition of the service contract: In the first step, the communicating service has to be set up with the basic input parameters and return types which can be utilized to call remotely.
