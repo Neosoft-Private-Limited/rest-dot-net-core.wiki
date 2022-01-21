@@ -82,3 +82,5 @@ The changes are reflected in the following file.
 ### Load Testing Result
 
 ![Postgres](https://user-images.githubusercontent.com/80381121/150533251-73b2ccce-ada9-45ee-97a9-3800b15ba79e.png)
+
+To get the JMeter result [click here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7914843/PostgresLoadTestingJmeterResult.docx).
