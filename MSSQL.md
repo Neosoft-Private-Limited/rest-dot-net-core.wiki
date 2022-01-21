@@ -68,4 +68,4 @@ The changes are reflected in the following files-
 
 ![MsSql](https://user-images.githubusercontent.com/80381121/150533234-f537d68e-f757-49dd-8a9f-4de7ee1d5b75.png)
 
-You can get the JMeter result from [this](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7913908/LoadTesting-Jmeter.Results.docx) file.
+To get the JMeter result [click here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7914704/MsSqlLoadTestingJmeterResult.docx).
