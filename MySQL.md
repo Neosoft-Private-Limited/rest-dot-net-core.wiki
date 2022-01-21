@@ -66,4 +66,4 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 ![MySql](https://user-images.githubusercontent.com/80381121/150533166-61761847-5b97-4de5-979f-f696189418ea.png)
 
-To get the JMeter result [click here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7914927/MySqlLoadTestingJmeterResult.docx).
+**To get the JMeter result [click here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7914927/MySqlLoadTestingJmeterResult.docx).**
