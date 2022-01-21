@@ -62,3 +62,6 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 ![IntegrationMysql](https://user-images.githubusercontent.com/87525401/147362561-5bb1ad55-1a9e-4acd-9b0b-f064bef56646.jpeg)
  
+### Load Testing Result
+
+![MySql](https://user-images.githubusercontent.com/80381121/150533166-61761847-5b97-4de5-979f-f696189418ea.png)
