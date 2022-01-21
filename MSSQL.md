@@ -63,3 +63,7 @@ The changes are reflected in the following files-
 
   ![IntegrationTestCase](https://user-images.githubusercontent.com/87525401/147362122-bd750987-80f6-4584-8bed-ec6585a445a3.jpeg)
 
+
+### Load Testing Result
+
+![MsSql](https://user-images.githubusercontent.com/80381121/150533234-f537d68e-f757-49dd-8a9f-4de7ee1d5b75.png)
