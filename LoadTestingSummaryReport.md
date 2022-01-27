@@ -1,6 +1,6 @@
 ### Summary Report
 
-We have performed the load testing for different number of requests using **MSSQL**, **MySQL** and **PostgresSQL** databases. We have used following quality attributes to compare the performance of the database,
+We have performed the load testing for different number of requests using **MSSQL**, **MySQL** and **PostgreSQL** databases. We have used following quality attributes to compare the performance of the database,
 
 * **Number of Request**
 * **Number of Repetition**
@@ -15,4 +15,4 @@ We have performed the load testing for different number of requests using **MSSQ
 
 We can get load testing summary report of **MSSQL**, **MySQL** and **PostgresSQL** databases from [here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/files/7914029/LoadTestingResult.xlsx).
 
-As per this report, we can say that **PostgresSQL Database performs better than other two databases**.
+As per this report, we can say that **PostgreSQL Database performs better than other two databases**.
