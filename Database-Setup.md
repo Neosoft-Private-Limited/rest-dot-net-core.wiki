@@ -19,7 +19,7 @@ First of all we need to add _Connection Strings_ in **secrets.json** file. For t
 "ConnectionStrings": {
     "ApplicationConnectionString": "Server=DESKTOP-DJ09U91\\SQLEXPRESS01;Database=cleanDemo.ApplicationDb;Trusted_Connection=True;",
     "IdentityConnectionString": "Server=DESKTOP-DJ09U91\\SQLEXPRESS01;Database=cleanDemo.IdentityDb;Trusted_Connection=True;", 
-    "HealthCheckConnectionString": "Server=DESKTOP-DJ09U91\\SQLEXPRESS01;Database=cleanDemo.HealtchCheckDb;Trusted_Connection=True;", 
+    "HealthCheckConnectionString": "Server=DESKTOP-DJ09U91\\SQLEXPRESS01;Database=cleanDemo.HealthCheckDb;Trusted_Connection=True;", 
     "KeyValue": "MAKV2SPBNI99212"
   }
 ```
