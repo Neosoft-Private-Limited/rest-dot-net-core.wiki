@@ -7,7 +7,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 If you want to install the specific version of this template then you can refer [this](https://www.nuget.org/packages/Neosoft.Technologies.Templates) link.
 
-  ![templateInstall](https://user-images.githubusercontent.com/92291258/147443335-59652d3f-de28-4f62-81a4-4370b69d804e.png)
+  ![Template3 1](https://user-images.githubusercontent.com/87525401/152146308-189c4170-d8bf-461a-95e4-7917058003ac.PNG)
 
   The template is successfully installed.
 
