@@ -40,4 +40,4 @@ If you want to install the specific version of this template then you can refer 
 
 Demo video to get the clear result view of above implemented module.
 
-[![Setup Demo](https://user-images.githubusercontent.com/80381121/131613698-630e7eb2-a7f5-4d5d-8cab-c37cf6822f1e.png)](https://user-images.githubusercontent.com/80381121/132301809-1cb8aee4-54a2-40c1-8aa0-c0394b731bd2.mp4)
+[![Thumbnail](https://user-images.githubusercontent.com/80381121/152143263-677002ff-5642-4a49-811a-77f15e89d7fd.png)](https://user-images.githubusercontent.com/80381121/132301809-1cb8aee4-54a2-40c1-8aa0-c0394b731bd2.mp4)
