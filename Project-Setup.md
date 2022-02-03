@@ -9,7 +9,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 If you want to install the specific version of this template then you can refer [this](https://www.nuget.org/packages/Neosoft.Technologies.Templates) link.
 
-  ![templateInstall](https://user-images.githubusercontent.com/92291258/147443335-59652d3f-de28-4f62-81a4-4370b69d804e.png)
+  ![Template](https://user-images.githubusercontent.com/80381121/152287129-275249a9-797e-4eca-97ca-4d86e67cba0c.png)
 
   The template is successfully installed.
 
@@ -40,4 +40,4 @@ If you want to install the specific version of this template then you can refer 
 
 Demo video to get the clear result view of above implemented module.
 
-[![Thumbnail](https://user-images.githubusercontent.com/80381121/152143263-677002ff-5642-4a49-811a-77f15e89d7fd.png)](https://user-images.githubusercontent.com/80381121/132301809-1cb8aee4-54a2-40c1-8aa0-c0394b731bd2.mp4)
+[![Thumbnail](https://user-images.githubusercontent.com/80381121/152287009-123ffb89-cab5-4711-ae62-7f834223be2c.png)](https://user-images.githubusercontent.com/80381121/132301809-1cb8aee4-54a2-40c1-8aa0-c0394b731bd2.mp4)
