@@ -23,7 +23,7 @@ If you want to install the specific version of this template then you can refer 
 #### By using Visual Studio 2022
 * In the visual studio select **_Neosoft Technologies Clean Architecture (Neosoft Technologies)_** template and click **next**
 
-  ![Select Template](https://user-images.githubusercontent.com/92291258/147340536-cbad4b15-bd94-461e-8647-5f6cdc8ad1db.PNG)
+  ![Template](https://user-images.githubusercontent.com/80381121/152287129-275249a9-797e-4eca-97ca-4d86e67cba0c.png)
 
 * Give a name to your project and click **next**
 
