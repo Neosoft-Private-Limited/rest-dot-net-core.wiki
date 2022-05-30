@@ -39,6 +39,8 @@ update-database -Context IdentityDbContext
 update-database -Context ApplicationDbContext
 ```
 
+**Note: Add jwt values for authentication in appsettings.json as explained here in [Authentication](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Authentication#code-snippet) section.**
+
 ### Demo
 
 Demo video to get the clear result view of above implemented module.
