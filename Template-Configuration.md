@@ -10,3 +10,11 @@ Configurations can be added by creating the **.template.config** folder in the r
 1. template.json
 2. dotnetcli.host.json
 3. ide.host.json
+
+## template.json
+Reference file: [template.json](https://github.com/NeoSOFT-Technologies/netcore3-1-template/blob/main/Content/.template.config/template.json)
+Some of the important properties:
+* sourceName: Should be the same as sln file name
+* guids: GUIDs(right hand side ones) of each project to be created from sln file
+* symbols: Project attributes that can be selected while creating the solution using this template which will be used for conditions within the solution
+* sources: Contains modifiers for adding/removing projects based on attributes selected while creating the solution
