@@ -66,5 +66,5 @@
 * [Continuous Integration](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Continuous-Integration)
 
 
-### [Template](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Template)
+### [Template](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Make-Solution-Template-Ready)
 * [Make Solution Template Ready](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Make-Solution-Template-Ready)
