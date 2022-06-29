@@ -34,3 +34,13 @@ Following command will create .nupkg file in C:\Packages\NuGet folder
 ```bash
 nuget pack Neosoft.Technologies.Templates.nuspec -OutputDirectory C:\Packages\NuGet
 ```
+
+## Installing the template locally
+* Add local folder to NuGet sources to install local NuGet packages
+```bash
+nuget source add -Name LocalPackages -Source C:\Packages\NuGet
+```
+* Install local package
+```bash
+dotnet new --install Neosoft.Technologies.Templates.2.0.3.nupkg
+```
