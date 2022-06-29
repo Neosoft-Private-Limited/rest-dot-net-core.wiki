@@ -13,8 +13,14 @@ In order to convert our solution to template, we need to make some changes to ou
 * Remove user secrets and drive connection strings from appsettings
 * Change names of context classes and connection strings in all the appsettings files
 
-![image](https://user-images.githubusercontent.com/80379995/176361553-bb7106f6-f46f-42fa-a33b-070e92fd1626.png)
-
+![Context classes](https://user-images.githubusercontent.com/80379995/176361553-bb7106f6-f46f-42fa-a33b-070e92fd1626.png)
+```bash
+"ConnectionStrings": {
+    "ApplicationConnectionString": "",
+    "IdentityConnectionString": "",
+    "HealthCheckConnectionString": ""
+  }
+```
 * Remove dbProvider from appsettings
 * Remove dbProvider switch case from HealthCheckExtensions, IdentityExtensions, PersistenceExtensions and DbFixture
 * Add if else in .csproj for database related packages if not present
