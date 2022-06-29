@@ -217,7 +217,7 @@ services.AddHealthChecks()
 * Delete bin, obj folders from all the projects
 * Add if else in docker-compose if not present
 ```bash
-##if (Database == "MSSQL")
+  ##if (Database == "MSSQL")
   mssql:
     image: "mcr.microsoft.com/mssql/server"
     ports:
@@ -260,7 +260,24 @@ services.AddHealthChecks()
       - ./test/NeoCA.API.IntegrationTests/./db:/root/db/
   ##endif
 ```
-* Add if else in sln to add/remove projects if needed
+* Add if else in sln to add/remove projects if needed. Keep GUIDs from your sln file as they are. Also, add if else wherever you find GUIDs(right hand side ones) for the following projects.
+```bash
+//#if (Communication == "REST")
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{153F204B-20E6-46A6-BB73-BAD48B580CC4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoCA.Api", "src\API\NeoCA.Api\NeoCA.Api.csproj", "{17B7B793-4B9F-4040-8722-6BF5E8ED6FFB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoCA.API.IntegrationTests", "test\NeoCA.API.IntegrationTests\NeoCA.API.IntegrationTests.csproj", "{93AE446B-39C0-49BE-BA11-85293B15C929}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoCA.API.UnitTests", "test\NeoCA.API.UnitTests\NeoCA.API.UnitTests.csproj", "{6559162B-B5AE-499B-9850-9D556E7B54C8}"
+EndProject
+//#endif
+//#if (Communication == "gRPC")
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "gRPC", "gRPC", "{DF730924-E57B-4551-8F91-C8AA5A4274A7}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoCA.gRPC", "src\gRPC\NeoCA.gRPC\NeoCA.gRPC.csproj", "{C6B70E88-F7FB-47C1-8A78-E5064DEED58F}"
+//#endif
+```
 * Change the last step in Integration Testing.yml workflow to following
 ```bash
  - name: Test
