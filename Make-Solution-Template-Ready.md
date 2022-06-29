@@ -283,3 +283,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoCA.gRPC", "src\gRPC\NeoC
  - name: Test
        run: dotnet test --filter FullyQualifiedName~IntegrationTests --no-build --verbosity normal
 ```
+
+## Reference project
+https://github.com/NeoSOFT-Technologies/netcore3-1-template/tree/main/Content
