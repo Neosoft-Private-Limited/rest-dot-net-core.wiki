@@ -59,7 +59,7 @@ In order to convert our solution to template, we need to make some changes to ou
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="3.1.2" />
 		<!--#endif-->
 ```
-2. NeoCA.Persistence.csproj
+3. NeoCA.Persistence.csproj
 ```bash
                 <!--#if (Database == "MSSQL")-->
 		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.10" />
@@ -74,7 +74,145 @@ In order to convert our solution to template, we need to make some changes to ou
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="3.1.2" />
 		<!--#endif-->
 ```
-* Add if else in HealthCheckExtensions, IdentityExtensions, PersistenceExtensions and DbFixture for database
+* Add if else in HealthCheckExtensions, IdentityExtensions, PersistenceServiceRegistration and DbFixture for database
+1. HealthCheckExtensions.cs
+```bash
+services.AddHealthChecks()
+                //#if (Database == "MSSQL")
+                .AddSqlServer(configuration["ConnectionStrings:IdentityConnectionString"], tags: new[] {
+                    "db",
+                    "all"})
+                //#endif
+                //#if (Database == "PGSQL")
+                .AddNpgSql(configuration["ConnectionStrings:IdentityConnectionString"], tags: new[] {
+                    "db",
+                    "all"})
+                //#endif
+                //#if (Database == "MySQL")
+                .AddMySql(configuration["ConnectionStrings:IdentityConnectionString"], tags: new[] {
+                    "db",
+                    "all"})
+                //#endif
+                //#if (Database == "SQLite")
+                .AddSqlite(configuration["ConnectionStrings:IdentityConnectionString"], tags: new[] {
+                    "db",
+                    "all"})
+                //#endif
+                .AddUrlGroup(new Uri(configuration["API:WeatertherInfo"]), tags: new[] {
+                    "testdemoUrl",
+                    "all"
+                });
+            //#if (Database == "MSSQL")
+            services.AddHealthChecksUI(opt =>
+            {
+                opt.SetEvaluationTimeInSeconds(15); //time in seconds between check
+                opt.MaximumHistoryEntriesPerEndpoint(60); //maximum history of checks
+                opt.SetApiMaxActiveRequests(1); //api requests concurrency
+                opt.AddHealthCheckEndpoint("API", "/healthz"); //map health check api
+            }).AddSqlServerStorage(configuration["ConnectionStrings:HealthCheckConnectionString"]);
+            //#endif
+            //#if (Database == "PGSQL")
+            services.AddHealthChecksUI(opt =>
+            {
+                opt.SetEvaluationTimeInSeconds(15); //time in seconds between check
+                opt.MaximumHistoryEntriesPerEndpoint(60); //maximum history of checks
+                opt.SetApiMaxActiveRequests(1); //api requests concurrency
+                opt.AddHealthCheckEndpoint("API", "/healthz"); //map health check api
+            }).AddPostgreSqlStorage(configuration["ConnectionStrings:HealthCheckConnectionString"]);
+            //#endif
+            //#if (Database == "MySQL")
+            services.AddHealthChecksUI(opt =>
+            {
+                opt.SetEvaluationTimeInSeconds(15); //time in seconds between check
+                opt.MaximumHistoryEntriesPerEndpoint(60); //maximum history of checks
+                opt.SetApiMaxActiveRequests(1); //api requests concurrency
+                opt.AddHealthCheckEndpoint("API", "/healthz"); //map health check api
+            }).AddMySqlStorage(configuration["ConnectionStrings:HealthCheckConnectionString"]);
+            //#endif
+            //#if (Database == "SQLite")
+            services.AddHealthChecksUI(opt =>
+            {
+                opt.SetEvaluationTimeInSeconds(15); //time in seconds between check
+                opt.MaximumHistoryEntriesPerEndpoint(60); //maximum history of checks
+                opt.SetApiMaxActiveRequests(1); //api requests concurrency
+                opt.AddHealthCheckEndpoint("API", "/healthz"); //map health check api
+            }).AddSqliteStorage(configuration["ConnectionStrings:HealthCheckConnectionString"]);
+            //#endif
+            return services;
+```
+2. IdentityExtensions.cs
+```bash
+            //#if (Database == "MSSQL")
+            services.AddDbContext<IdentityDbContext>(
+                options => options.UseSqlServer(configuration.GetConnectionString("IdentityConnectionString"),
+                b => b.MigrationsAssembly(typeof(IdentityDbContext).Assembly.FullName)));
+            //#endif
+            //#if (Database == "PGSQL")
+            services.AddDbContext<IdentityDbContext>(
+                options => options.UseNpgsql(configuration.GetConnectionString("IdentityConnectionString"),
+                b => b.MigrationsAssembly(typeof(IdentityDbContext).Assembly.FullName)));
+            //#endif
+            //#if (Database == "MySQL")
+            services.AddDbContext<IdentityDbContext>(
+                options => options.UseMySql(configuration.GetConnectionString("IdentityConnectionString"),
+                b => b.MigrationsAssembly(typeof(IdentityDbContext).Assembly.FullName)));
+            //#endif
+            //#if (Database == "SQLite")
+            services.AddDbContext<IdentityDbContext>(
+                options => options.UseSqlite(configuration.GetConnectionString("IdentityConnectionString"),
+                b => b.MigrationsAssembly(typeof(IdentityDbContext).Assembly.FullName)));
+            //#endif
+```
+3. PersistenceServiceRegistration.cs
+```bash
+            //#if (Database == "MSSQL")
+            services.AddDbContext<ApplicationDbContext>(options =>
+                options.UseSqlServer(configuration.GetConnectionString("ApplicationConnectionString")));
+            //#endif
+            //#if (Database == "PGSQL")
+            services.AddDbContext<ApplicationDbContext>(options =>
+                options.UseNpgsql(configuration.GetConnectionString("ApplicationConnectionString")));
+            //#endif
+            //#if (Database == "MySQL")
+            services.AddDbContext<ApplicationDbContext>(options =>
+                options.UseMySql(configuration.GetConnectionString("ApplicationConnectionString")));
+            //#endif
+            //#if (Database == "SQLite")
+            services.AddDbContext<ApplicationDbContext>(options =>
+                options.UseSqlite(configuration.GetConnectionString("ApplicationConnectionString")));
+            //#endif
+```
+4. DbFixture.cs
+```bash
+            //#if (Database == "MSSQL")
+            ApplicationConnString = $"Server=localhost,1433;Database={ApplicationDbName};User=sa;Password=2@LaiNw)PDvs^t>L!Ybt]6H^%h3U>M";
+            IdentityConnString = $"Server=localhost,1433;Database={IdentityDbName};User=sa;Password=2@LaiNw)PDvs^t>L!Ybt]6H^%h3U>M";
+            HealthCheckConnString = $"Server=localhost,1433;Database={HealthCheckDbName};User=sa;Password=2@LaiNw)PDvs^t>L!Ybt]6H^%h3U>M";
+            applicationBuilder.UseSqlServer(ApplicationConnString);
+            identityBuilder.UseSqlServer(IdentityConnString);
+            //#endif
+            //#if (Database == "PGSQL")
+            ApplicationConnString = $"Server=localhost;Port=5432;Database={ApplicationDbName};User Id=root;Password=root;";
+            IdentityConnString = $"Server=localhost;Port=5432;Database={IdentityDbName};User Id=root;Password=root;";
+            HealthCheckConnString = $"Server=localhost;Port=5432;Database={HealthCheckDbName};User Id=root;Password=root;";
+            applicationBuilder.UseNpgsql(ApplicationConnString);
+            identityBuilder.UseNpgsql(IdentityConnString);
+            //#endif
+            //#if (Database == "MySQL")
+            ApplicationConnString = $"Server=localhost;Port=3306;Database={ApplicationDbName};Userid=root;Password=root;";
+            IdentityConnString = $"Server=localhost;Port=3306;Database={IdentityDbName};Userid=root;Password=root;";
+            HealthCheckConnString = $"Server=localhost;Port=3306;Database={HealthCheckDbName};Userid=root;Password=root;";
+            applicationBuilder.UseMySql(ApplicationConnString);
+            identityBuilder.UseMySql(IdentityConnString);
+            //#endif
+            //#if (Database == "SQLite")
+			ApplicationConnString = $"Data Source=..//..//..//db//{ApplicationDbName}";
+			IdentityConnString = $"Data Source=..//..//..//db//{IdentityDbName}";
+			HealthCheckConnString = $"Data Source=..//..//..//db//{HealthCheckDbName}";
+            applicationBuilder.UseSqlite(ApplicationConnString);
+            identityBuilder.UseSqlite(IdentityConnString);
+            //#endif
+```
 * Delete UI Project if present
 * Delete bin, obj folders from all the projects
 * Add if else in docker-compose if not present
