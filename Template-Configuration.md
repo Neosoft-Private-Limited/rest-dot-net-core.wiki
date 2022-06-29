@@ -18,3 +18,9 @@ Some of the important properties:
 * guids: GUIDs(right hand side ones) of each project to be created from sln file
 * symbols: Project attributes that can be selected while creating the solution using this template which will be used for conditions within the solution
 * sources: Contains modifiers for adding/removing projects based on attributes selected while creating the solution
+
+## dotnetcli.host.json
+This file is used to specify long names and short names for project attributes specified in template.json which can be used while creating the solution using dotnet cli.
+
+## ide.host.json
+This file is used to specify properties for project attributes specified in template.json which can be used while creating the solution from Visual Studio.
