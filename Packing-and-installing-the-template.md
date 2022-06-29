@@ -46,4 +46,4 @@ dotnet new --install Neosoft.Technologies.Templates.2.0.3.nupkg
 ```
 
 ## Testing the installed template
-[Follow instructions from here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup#creating-project-using-cli)
+[Follow instructions from here to create the solution using installed template](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup#creating-project-using-cli)
