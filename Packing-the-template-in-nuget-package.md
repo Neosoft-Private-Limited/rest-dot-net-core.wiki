@@ -44,3 +44,6 @@ nuget source add -Name LocalPackages -Source C:\Packages\NuGet
 ```bash
 dotnet new --install Neosoft.Technologies.Templates.2.0.3.nupkg
 ```
+
+## Testing the installed template
+[Follow instructions from here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup#creating-project-using-cli)
