@@ -1,4 +1,5 @@
 ### Description
+In order to convert our solution to template we need to make some changes in our existing solution.
 
 ### Steps to make solution template-ready
 * Change solution, project and folder names to simpler ones like NeoCA
