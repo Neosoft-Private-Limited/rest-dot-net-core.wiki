@@ -1,3 +1,3 @@
-## Description
+### Description
 
-## Steps to make solution template-ready:
+### Steps to make solution template-ready:
