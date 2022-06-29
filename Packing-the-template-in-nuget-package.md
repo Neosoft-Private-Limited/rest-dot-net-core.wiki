@@ -28,3 +28,9 @@ In order to install and use the template we first need to pack it in the NuGet p
   </files>  
 </package>
 ```
+
+##  Packing the template
+Following command will create .nupkg file in C:\Packages\NuGet folder
+```bash
+nuget pack Neosoft.Technologies.Templates.nuspec -OutputDirectory C:\Packages\NuGet
+```
