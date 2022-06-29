@@ -1,1 +1,27 @@
-.
+## Description
+In order to install and use the template we first need to pack it in the NuGet package. For this, .nuspec file should be created which is a XML file containing package-related information.
+
+## Neosoft.Technologies.Templates.nuspec
+* id: Should be as file name
+* version: Should be incremented everytime template is changed. Minor-Major versions pattern must be followed.
+
+```bash
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Neosoft.Technologies.Templates</id>
+    <version>2.0.3</version>
+    <description>
+      Template for creating an ASP.NET Core Solution with Clean Architecture
+    </description>
+    <authors>Neosoft Technologies</authors>
+    <license type="expression">MIT</license>
+    <packageTypes>
+      <packageType name="Template" />
+    </packageTypes>
+  </metadata>
+  <files>
+    <file src="Content\**\*.*" exclude="Content\**\bin\**\*.*;Content\**\obj\**\*.*;Content\.vs\**" target="Content" />
+  </files>  
+</package>
+```
