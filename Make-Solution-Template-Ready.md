@@ -10,8 +10,11 @@ In order to convert our solution to template, we need to make some changes to ou
 
 ![.vs hidden](https://user-images.githubusercontent.com/80379995/176361145-5a2b7764-0514-4f0c-91bd-816937c60216.png)
 
-* Change names of context classes and connection strings
 * Remove user secrets and drive connection strings from appsettings
+* Change names of context classes and connection strings in all the appsettings files
+
+![image](https://user-images.githubusercontent.com/80379995/176361553-bb7106f6-f46f-42fa-a33b-070e92fd1626.png)
+
 * Remove dbProvider from appsettings
 * Remove dbProvider switch case from HealthCheckExtensions, IdentityExtensions, PersistenceExtensions and DbFixture
 * Add if else in .csproj for database related packages if not present
