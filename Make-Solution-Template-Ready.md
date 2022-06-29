@@ -1,6 +1,6 @@
 ### Description
-When you create a new .NET Core project with dotnet new command it is possible to select from a list of predefined templates. This is a very handy feature, but out of the box templates are not really convenient, additional changes are required afterward to make the project fit for purpose. In a situation where many projects with similar structures are created, such as many micro-services, a custom template is very helpful. Users can define a custom template and easily create new projects out of it.
-In order to convert our solution to template we need to make some changes in our existing solution.
+When you create a new .NET Core project with **dotnet new** command it is possible to select from a list of predefined templates. This is a very handy feature, but out-of-the-box templates are not really convenient, additional changes are required afterwards to make the project fit for its purpose. In a situation where many projects with similar structures are created, such as many micro-services, a custom template is very helpful. Users can define a custom template and easily create new projects out of it.
+In order to convert our solution to template, we need to make some changes to our existing solution.
 
 ### Steps to make solution template-ready
 * Change solution, project and folder names to simpler ones like NeoCA
