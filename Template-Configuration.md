@@ -13,6 +13,7 @@ Configurations can be added by creating the **.template.config** folder in the r
 
 ## template.json
 Reference file: [template.json](https://github.com/NeoSOFT-Technologies/netcore3-1-template/blob/main/Content/.template.config/template.json)
+
 Some of the important properties:
 * $schema: Sets the json schema and gives us intellisense for our json file.
 * author: Sets the author of the template.
