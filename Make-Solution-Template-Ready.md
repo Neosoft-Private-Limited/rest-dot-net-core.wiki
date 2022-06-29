@@ -216,6 +216,50 @@ services.AddHealthChecks()
 * Delete UI Project if present
 * Delete bin, obj folders from all the projects
 * Add if else in docker-compose if not present
+```bash
+##if (Database == "MSSQL")
+  mssql:
+    image: "mcr.microsoft.com/mssql/server"
+    ports:
+      - "1433:1433"
+    environment:
+        SA_PASSWORD: "2@LaiNw)PDvs^t>L!Ybt]6H^%h3U>M"
+        ACCEPT_EULA: "Y"
+    networks:
+      - clean-network
+  ##endif
+  ##if (Database == "PGSQL")
+  postgres:
+    image: postgres
+    environment:
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: root
+    ports:
+      - "5432:5432"
+    networks:
+      - clean-network
+  ##endif
+  ##if (Database == "MySQL")
+  mysql:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - '3306:3306'
+    networks:
+      - clean-network
+  ##endif
+  ##if (Database == "SQLite")
+  sqlite:
+    image: nouchka/sqlite3:latest
+    stdin_open: true
+    tty: true
+    networks:
+      - clean-network
+    volumes:
+      - ./test/NeoCA.API.IntegrationTests/./db:/root/db/
+  ##endif
+```
 * Add if else in sln to add/remove projects if needed
 * Change the last step in Integration Testing.yml workflow to following
 ```bash
