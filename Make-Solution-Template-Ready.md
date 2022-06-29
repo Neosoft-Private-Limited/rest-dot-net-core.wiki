@@ -24,7 +24,7 @@ In order to convert our solution to template, we need to make some changes to ou
 * Remove dbProvider from appsettings
 * Remove dbProvider switch case from HealthCheckExtensions, IdentityExtensions, PersistenceExtensions and DbFixture
 * Add if else in .csproj for database related packages if not present
-
+1. NeoCA.Api.csproj
 ```bash
 		<!--#if (Database == "MSSQL")-->
 		<PackageReference Include="AspNetCore.HealthChecks.SqlServer" Version="3.1.1" />
@@ -44,7 +44,21 @@ In order to convert our solution to template, we need to make some changes to ou
 		<PackageReference Include="AspNetCore.HealthChecks.UI.SQLite.Storage" Version="3.1.1" />
 		<!--#endif-->
 ```
-
+2. NeoCA.Identity.csproj
+```bash
+<!--#if (Database == "MSSQL")-->
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.10" />
+		<!--#endif-->
+		<!--#if (Database == "PGSQL")-->
+		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="3.1.1" />
+		<!--#endif-->
+		<!--#if (Database == "MySQL")-->
+		<PackageReference Include="Pomelo.EntityFrameworkCore.MySql" Version="3.1.1" />
+		<!--#endif-->
+		<!--#if (Database == "SQLite")-->
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="3.1.2" />
+		<!--#endif-->
+```
 * Add if else in HealthCheckExtensions, IdentityExtensions, PersistenceExtensions and DbFixture for database
 * Delete UI Project if present
 * Delete bin, obj folders from all the projects
