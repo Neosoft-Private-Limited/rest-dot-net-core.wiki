@@ -1,5 +1,5 @@
 ## Description
-In order to install and use the template we first need to pack it in the NuGet package. For this, a .nuspec file should be created outside the root folder which is an XML file containing package-related information.
+To install and use the template we first need to pack it in the NuGet package. For this, a .nuspec file should be created outside the root folder which is an XML file containing package-related information.
 
 ## Neosoft.Technologies.Templates.nuspec
 [Reference file](https://github.com/NeoSOFT-Technologies/netcore3-1-template/blob/main/Neosoft.Technologies.Templates.nuspec)
@@ -46,4 +46,4 @@ dotnet new --install Neosoft.Technologies.Templates.2.0.3.nupkg
 ```
 
 ## Testing the installed template
-Follow instructions from [here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup#creating-project-using-cli) to create the solution using installed template
+Follow instructions from [here](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup#creating-project-using-cli) to create the solution using the installed template
