@@ -16,5 +16,5 @@ In order to convert our solution to template, we need to make some changes to ou
 * Add if else in docker-compose if not present
 * Add if else in sln to add/remove projects if needed
 * Change the last step in Integration Testing.yml workflow to following
-* - name: Test
-*       run: dotnet test --filter FullyQualifiedName~IntegrationTests --no-build --verbosity normal
+` - name: Test`
+       `run: dotnet test --filter FullyQualifiedName~IntegrationTests --no-build --verbosity normal`
