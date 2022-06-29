@@ -69,4 +69,4 @@
 ### [Template](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Make-Solution-Template-Ready)
 * [Make Solution Template Ready](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Make-Solution-Template-Ready)
 * [Template Configuration](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Template-Configuration)
-* [Packing-the-template-in-nuget-package](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Packing-the-template-in-nuget-package)
+* [Packing the template in nuget package](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Packing-the-template-in-nuget-package)
