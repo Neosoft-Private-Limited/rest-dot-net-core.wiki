@@ -30,10 +30,12 @@ Some of the important properties:
 
 ## dotnetcli.host.json
 Reference file: [dotnetcli.host.json](https://github.com/NeoSOFT-Technologies/netcore3-1-template/blob/main/Content/.template.config/dotnetcli.host.json)
+
 This file is used to specify long names and short names for project attributes specified in template.json which can be used while creating the solution using dotnet cli.
 
 ## ide.host.json
 Reference file: [ide.host.json](https://github.com/NeoSOFT-Technologies/netcore3-1-template/blob/main/Content/.template.config/ide.host.json)
+
 This file is used to specify properties for project attributes specified in template.json which can be used while creating the solution from Visual Studio.
 
 ## References:
