@@ -24,6 +24,27 @@ In order to convert our solution to template, we need to make some changes to ou
 * Remove dbProvider from appsettings
 * Remove dbProvider switch case from HealthCheckExtensions, IdentityExtensions, PersistenceExtensions and DbFixture
 * Add if else in .csproj for database related packages if not present
+
+```bash
+		<!--#if (Database == "MSSQL")-->
+		<PackageReference Include="AspNetCore.HealthChecks.SqlServer" Version="3.1.1" />
+		<PackageReference Include="AspNetCore.HealthChecks.UI.SqlServer.Storage" Version="3.1.2" />
+		<!--#endif-->
+		<!--#if (Database == "PGSQL")-->
+		<PackageReference Include="AspNetCore.HealthChecks.NpgSql" Version="3.1.1" />
+		<PackageReference Include="AspNetCore.HealthChecks.UI.PostgreSQL.Storage" Version="3.1.2" />
+		<!--#endif-->
+		<!--#if (Database == "MySQL")-->
+		<PackageReference Include="AspNetCore.HealthChecks.MySql" Version="3.1.1" />
+		<PackageReference Include="AspNetCore.HealthChecks.UI.MySql.Storage" Version="3.1.2" />
+		<!--#endif-->
+
+		<!--#if (Database == "SQLite")-->
+		<PackageReference Include="AspNetCore.HealthChecks.Sqlite" Version="3.1.1" />
+		<PackageReference Include="AspNetCore.HealthChecks.UI.SQLite.Storage" Version="3.1.1" />
+		<!--#endif-->
+```
+
 * Add if else in HealthCheckExtensions, IdentityExtensions, PersistenceExtensions and DbFixture for database
 * Delete UI Project if present
 * Delete bin, obj folders from all the projects
