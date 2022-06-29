@@ -1,9 +1,9 @@
 ## Description
-In order to install and use the template we first need to pack it in the NuGet package. For this, .nuspec file should be created which is a XML file containing package-related information.
+In order to install and use the template we first need to pack it in the NuGet package. For this, a .nuspec file should be created which is an XML file containing package-related information.
 
 ## Neosoft.Technologies.Templates.nuspec
 * id: Should be as file name
-* version: Should be incremented everytime template is changed. Minor-Major versions pattern must be followed.
+* version: Should be incremented every time template is changed. Minor-Major versions pattern must be followed.
 * files: Files to be excluded from the resulting solution created by using the template
 
 ```bash
