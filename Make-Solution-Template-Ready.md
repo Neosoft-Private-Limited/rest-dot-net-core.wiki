@@ -4,7 +4,7 @@ In order to convert our solution to template, we need to make some changes to ou
 
 ### Steps to make solution template-ready
 * Change solution, project and folder names to simpler ones like NeoCA
-![image](https://user-images.githubusercontent.com/80379995/176360698-a4a40162-7dcb-45ea-8a70-64270445ab2b.png)
+![Solution, Projects and Folders name](https://user-images.githubusercontent.com/80379995/176360698-a4a40162-7dcb-45ea-8a70-64270445ab2b.png)
 * Hide the .vs folder if not hidden already
 * Change names of context classes and connection strings
 * Remove user secrets and drive connection strings from appsettings
