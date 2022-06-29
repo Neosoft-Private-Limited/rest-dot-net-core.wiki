@@ -4,6 +4,7 @@ In order to install and use the template we first need to pack it in the NuGet p
 ## Neosoft.Technologies.Templates.nuspec
 * id: Should be as file name
 * version: Should be incremented everytime template is changed. Minor-Major versions pattern must be followed.
+* files: Files to be excluded from the resulting solution created by using the template
 
 ```bash
 <?xml version="1.0" encoding="utf-8"?>
