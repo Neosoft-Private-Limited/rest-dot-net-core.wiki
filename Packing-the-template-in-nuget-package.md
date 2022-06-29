@@ -1,5 +1,5 @@
 ## Description
-In order to install and use the template we first need to pack it in the NuGet package. For this, a .nuspec file should be created which is an XML file containing package-related information.
+In order to install and use the template we first need to pack it in the NuGet package. For this, a .nuspec file should be created outside the root folder which is an XML file containing package-related information.
 
 ## Neosoft.Technologies.Templates.nuspec
 * id: Should be as file name
