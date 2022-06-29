@@ -67,5 +67,4 @@
 
 
 ### [Template](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Template)
-
-
+* [Make Solution Template Ready](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Make-Solution-Template-Ready)
