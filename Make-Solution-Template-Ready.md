@@ -7,6 +7,9 @@ In order to convert our solution to template, we need to make some changes to ou
 
 ![Solution, Projects and Folders name](https://user-images.githubusercontent.com/80379995/176360698-a4a40162-7dcb-45ea-8a70-64270445ab2b.png)
 * Hide the .vs folder if not hidden already
+
+![.vs hidden](https://user-images.githubusercontent.com/80379995/176361145-5a2b7764-0514-4f0c-91bd-816937c60216.png)
+
 * Change names of context classes and connection strings
 * Remove user secrets and drive connection strings from appsettings
 * Remove dbProvider from appsettings
