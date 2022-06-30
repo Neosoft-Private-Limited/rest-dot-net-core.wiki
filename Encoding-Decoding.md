@@ -29,6 +29,10 @@ The purpose of encryption is to transform data in order to keep it secret from o
 
 ### Code Snippet
 
+We need to add _AddDataProtection()_ inside ConfigureServices.
+
+![EncodingDecoding](https://user-images.githubusercontent.com/80381121/176607356-0d725f66-bc92-4c83-bd5b-1e6088fdb40f.png)
+
 Use of Data protection is really simple, we just need to import **AspNetCore.DataProtection** namesapce, and to protect the data we need to use **Protect()** method as shown below,
 
 ![Security1](https://user-images.githubusercontent.com/80381121/133088149-d1878ff7-9b18-4a92-b795-55f4e851c1d8.png)
