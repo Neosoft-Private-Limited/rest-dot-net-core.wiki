@@ -29,6 +29,13 @@ To install and use the template we first need to pack it in the NuGet package. F
 </package>
 ```
 
+## Install nuget cli windows
+* Download nuget.exe for windows from [here](https://www.nuget.org/downloads)
+* Move nuget.exe to C:\Users\user\AppData\Local\NuGet directory
+* Add path C:\Users\user\AppData\Local\NuGet to the system environment variables
+
+![Path variable](https://user-images.githubusercontent.com/80379995/176821312-826bd858-81fa-4348-acee-bd62751afd10.png)
+
 ##  Packing the template
 Following command will create .nupkg file in C:\Packages\NuGet folder
 ```bash
