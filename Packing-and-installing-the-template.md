@@ -4,7 +4,7 @@ To install and use the template we first need to pack it in the NuGet package. F
 ## Neosoft.Technologies.Templates.nuspec
 [Reference file](https://github.com/NeoSOFT-Technologies/netcore3-1-template/blob/main/Neosoft.Technologies.Templates.nuspec)
 
-* id: Should be as file name
+* id: Should be unique
 * version: Should be incremented every time template is changed. Minor-Major versions pattern must be followed.
 * files: Files to be excluded from the resulting solution created by using the template
 
