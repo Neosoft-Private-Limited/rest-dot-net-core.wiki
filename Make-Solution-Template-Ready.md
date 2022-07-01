@@ -74,7 +74,7 @@ In order to convert our solution to template, we need to make some changes to ou
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="3.1.2" />
 		<!--#endif-->
 ```
-* Remove switch case and add if else in HealthCheckExtensions, IdentityExtensions, PersistenceServiceRegistration and DbFixture for database
+* Add if else in HealthCheckExtensions, IdentityExtensions, PersistenceServiceRegistration and DbFixture for database
 1. HealthCheckExtensions.cs
 ```bash
 services.AddHealthChecks()
